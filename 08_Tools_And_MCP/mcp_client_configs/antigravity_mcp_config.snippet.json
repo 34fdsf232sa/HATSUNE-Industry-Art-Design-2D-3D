@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "magpie": {
+      "serverUrl": "http://127.0.0.1:3425/mcp/magpie/hub/agy"
+    },
+    "photoshop": {
+      "command": "C:\\Python314\\python.exe",
+      "args": [
+        "C:\\Users\\Administrator\\.gemini\\mcp-servers\\photoshop-mcp\\server.py"
+      ]
+    },
+    "merch-tools": {
+      "command": "C:\\Python314\\python.exe",
+      "args": [
+        "C:\\Users\\Administrator\\.gemini\\mcp-servers\\merch-tools-mcp\\server.py"
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="154mm"
+     height="216mm"
+     viewBox="0 0 154.000 216.000"
+     data-preset="sticker_sheet_a5"
+     data-trim-mm="148x210"
+     data-bleed-mm="3"
+     data-safe-mm="6"
+     data-canvas-mm="154x216"
+     data-dpi="300"
+     data-canvas-px="1819x2551">
+  <title>A5 Kiss-Cut Sticker Sheet (A5 模切貼紙套組 148x210mm)</title>
+  <desc>A5 (148x210mm) vinyl sticker sheet with 3mm outer bleed and 2mm kiss-cut spacing between decals.</desc>
+
+  <!-- NON-PRINTING GUIDE LAYERS: Hide before final factory export (keep CUTLINE & WHITE_INK for acrylic) -->
+  <g id="BLEED_AREA" inkscape:label="BLEED_AREA" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
+    <rect x="0.15" y="0.15" width="153.700" height="215.700" fill="none" stroke="#FF00FF" stroke-width="0.3" stroke-dasharray="2.5,1.5" />
+  </g>
+
+  <g id="TRIM_LINE" inkscape:label="TRIM_LINE" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
+    <rect x="3.000" y="3.000" width="148.000" height="210.000" fill="none" stroke="#E60012" stroke-width="0.35" />
+  </g>
+
+  <g id="SAFE_AREA" inkscape:label="SAFE_AREA" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
+    <rect x="9.000" y="9.000" width="136.000" height="198.000" fill="none" stroke="#00B050" stroke-width="0.3" stroke-dasharray="1.8,1.2" />
+  </g>
+
+  <g id="SPECIAL_FEATURES" inkscape:label="SPECIAL_FEATURES" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
+    <rect x="11.000" y="11.000" width="132.000" height="26.000" rx="4" ry="4" fill="rgba(0,174,239,0.06)" stroke="#00AEEF" stroke-width="0.35" />
+    <rect x="11.000" y="43.000" width="63.000" height="68.000" rx="8" ry="8" fill="rgba(0,174,239,0.06)" stroke="#00AEEF" stroke-width="0.35" />
+    <rect x="80.000" y="43.000" width="63.000" height="68.000" rx="8" ry="8" fill="rgba(0,174,239,0.06)" stroke="#00AEEF" stroke-width="0.35" />
+    <circle cx="32.000" cy="137.000" r="20.000" fill="rgba(0,174,239,0.06)" stroke="#00AEEF" stroke-width="0.35" />
+    <circle cx="77.000" cy="137.000" r="20.000" fill="rgba(0,174,239,0.06)" stroke="#00AEEF" stroke-width="0.35" />
+    <circle cx="122.000" cy="137.000" r="20.000" fill="rgba(0,174,239,0.06)" stroke="#00AEEF" stroke-width="0.35" />
+    <rect x="11.000" y="163.000" width="63.000" height="38.000" rx="4" ry="4" fill="rgba(0,174,239,0.06)" stroke="#00AEEF" stroke-width="0.35" />
+    <rect x="80.000" y="163.000" width="63.000" height="38.000" rx="4" ry="4" fill="rgba(0,174,239,0.06)" stroke="#00AEEF" stroke-width="0.35" />
+    <line x1="0.000" y1="3.000" x2="2.400" y2="3.000" stroke="#222222" stroke-width="0.2" />
+    <line x1="3.000" y1="0.000" x2="3.000" y2="2.400" stroke="#222222" stroke-width="0.2" />
+    <line x1="151.600" y1="3.000" x2="154.000" y2="3.000" stroke="#222222" stroke-width="0.2" />
+    <line x1="151.000" y1="0.000" x2="151.000" y2="2.400" stroke="#222222" stroke-width="0.2" />
+    <line x1="0.000" y1="213.000" x2="2.400" y2="213.000" stroke="#222222" stroke-width="0.2" />
+    <line x1="3.000" y1="213.600" x2="3.000" y2="216.000" stroke="#222222" stroke-width="0.2" />
+    <line x1="151.600" y1="213.000" x2="154.000" y2="213.000" stroke="#222222" stroke-width="0.2" />
+    <line x1="151.000" y1="213.600" x2="151.000" y2="216.000" stroke="#222222" stroke-width="0.2" />
+  </g>
+
+  <g id="DIMENSIONS_AND_SPECS" inkscape:label="DIMENSIONS_AND_SPECS" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" opacity="0.85">
+    <text x="77.000" y="108.862" font-family="Arial, Microsoft YaHei, sans-serif" font-size="4.31" font-weight="bold" fill="#222222" text-anchor="middle">A5 Kiss-Cut Sticker Sheet (A5 模切貼紙套組 148x210mm)</text>
+    <text x="77.000" y="114.899" font-family="Arial, sans-serif" font-size="3.36" fill="#444444" text-anchor="middle">Trim: 148x210mm | Bleed: +3mm (154x216mm) | Safe: -6mm</text>
+    <text x="77.000" y="119.858" font-family="Arial, sans-serif" font-size="3.10" fill="#666666" text-anchor="middle">300 DPI Canvas: 1819 x 2551 px | Magenta=Bleed, Red=Trim/Cut, Green=Safe</text>
+  </g>
+</svg>

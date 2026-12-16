@@ -1,0 +1,13 @@
+[blender2dkits] keyframe_check PASS 0 channel(s), no stop-and-go between keys in frames 1-10
+[blender2dkits] renderer 未初始化，保持 GPU
+[blender2dkits] devices cycles=unused compositor=GPU threads=AUTO engine=BLENDER_EEVEE
+[blender2dkits] renderer 未初始化，保持 GPU
+[blender2dkits] devices cycles=unused compositor=GPU threads=AUTO engine=BLENDER_EEVEE
+00:01.531  render           | Saved: 'E:\RoboMaster-GoodSmilingRacing-image\08_Tools_And_MCP\Kits_Test\out\01\F0001.png'
+[blender2dkits] frame 1 0.68s
+[blender2dkits] devices cycles=unused compositor=GPU threads=AUTO engine=BLENDER_EEVEE
+00:01.641  render           | Saved: 'E:\RoboMaster-GoodSmilingRacing-image\08_Tools_And_MCP\Kits_Test\out\01\F0010.png'
+[blender2dkits] frame 10 0.11s
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+PASS frame 1 centre = bg: got (16, 20, 24), want (16, 20, 24)
+PASS frame 10 centre = card: got (54, 197, 240), want (54, 197, 240)

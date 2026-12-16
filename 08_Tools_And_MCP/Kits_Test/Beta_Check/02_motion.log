@@ -1,0 +1,25 @@
+[blender2dkits] keyframe_check PASS 3 channel(s), no stop-and-go between keys in frames 1-30
+[blender2dkits] renderer 未初始化，保持 GPU
+[blender2dkits] devices cycles=unused compositor=GPU threads=AUTO engine=BLENDER_EEVEE
+[blender2dkits] renderer 未初始化，保持 GPU
+[blender2dkits] devices cycles=unused compositor=GPU threads=AUTO engine=BLENDER_EEVEE
+00:02.391  render           | Saved: 'E:\RoboMaster-GoodSmilingRacing-image\08_Tools_And_MCP\Kits_Test\Beta_Check\repo\blender2dkits\examples\out\02\F0001.png'
+[blender2dkits] frame 1 0.51s
+[blender2dkits] devices cycles=unused compositor=GPU threads=AUTO engine=BLENDER_EEVEE
+00:02.532  render           | Saved: 'E:\RoboMaster-GoodSmilingRacing-image\08_Tools_And_MCP\Kits_Test\Beta_Check\repo\blender2dkits\examples\out\02\F0006.png'
+[blender2dkits] frame 6 0.14s
+[blender2dkits] devices cycles=unused compositor=GPU threads=AUTO engine=BLENDER_EEVEE
+00:02.657  render           | Saved: 'E:\RoboMaster-GoodSmilingRacing-image\08_Tools_And_MCP\Kits_Test\Beta_Check\repo\blender2dkits\examples\out\02\F0012.png'
+[blender2dkits] frame 12 0.13s
+[blender2dkits] devices cycles=unused compositor=GPU threads=AUTO engine=BLENDER_EEVEE
+00:02.797  render           | Saved: 'E:\RoboMaster-GoodSmilingRacing-image\08_Tools_And_MCP\Kits_Test\Beta_Check\repo\blender2dkits\examples\out\02\F0016.png'
+[blender2dkits] frame 16 0.13s
+[blender2dkits] devices cycles=unused compositor=GPU threads=AUTO engine=BLENDER_EEVEE
+00:02.922  render           | Saved: 'E:\RoboMaster-GoodSmilingRacing-image\08_Tools_And_MCP\Kits_Test\Beta_Check\repo\blender2dkits\examples\out\02\F0030.png'
+[blender2dkits] frame 30 0.13s
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+Info: Saved as "motion.blend"
+PASS frame 1: panel not drawn yet
+PASS frame 30: panel drawn
+PASS frame 30: ellipse cut shows background
+PASS frame 6: panel partly grown (right end not reached)

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="920mm"
+     height="420mm"
+     viewBox="0 0 920.000 420.000"
+     data-preset="mousepad_900x400"
+     data-trim-mm="900x400"
+     data-bleed-mm="10"
+     data-safe-mm="15"
+     data-canvas-mm="920x420"
+     data-dpi="300"
+     data-canvas-px="10866x4961">
+  <title>900x400mm Desk Mat / Mousepad (900x400mm 鎖邊桌墊 / 滑鼠墊)</title>
+  <desc>900x400mm stitched desk mat; 10mm bleed all sides (920x420mm); 15mm safe margin clear of overlock stitch; 300 DPI ideal (150 DPI minimum for large-format sublimation).</desc>
+
+  <!-- NON-PRINTING GUIDE LAYERS: Hide before final factory export (keep CUTLINE & WHITE_INK for acrylic) -->
+  <g id="BLEED_AREA" inkscape:label="BLEED_AREA" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
+    <rect x="0.750" y="0.750" width="918.500" height="418.500" rx="16.000" ry="16.000" fill="none" stroke="#FF00FF" stroke-width="1.50" stroke-dasharray="9.0,4.5" />
+  </g>
+
+  <g id="TRIM_LINE" inkscape:label="TRIM_LINE" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
+    <rect x="10.000" y="10.000" width="900.000" height="400.000" rx="12.000" ry="12.000" fill="none" stroke="#E60012" stroke-width="1.72" />
+  </g>
+
+  <g id="SAFE_AREA" inkscape:label="SAFE_AREA" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
+    <rect x="25.000" y="25.000" width="870.000" height="370.000" rx="9.000" ry="9.000" fill="none" stroke="#00B050" stroke-width="1.50" stroke-dasharray="6.0,3.8" />
+  </g>
+
+  <g id="SPECIAL_FEATURES" inkscape:label="SPECIAL_FEATURES" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
+    <line x1="0.000" y1="10.000" x2="9.400" y2="10.000" stroke="#222222" stroke-width="0.2" />
+    <line x1="10.000" y1="0.000" x2="10.000" y2="9.400" stroke="#222222" stroke-width="0.2" />
+    <line x1="910.600" y1="10.000" x2="920.000" y2="10.000" stroke="#222222" stroke-width="0.2" />
+    <line x1="910.000" y1="0.000" x2="910.000" y2="9.400" stroke="#222222" stroke-width="0.2" />
+    <line x1="0.000" y1="410.000" x2="9.400" y2="410.000" stroke="#222222" stroke-width="0.2" />
+    <line x1="10.000" y1="410.600" x2="10.000" y2="420.000" stroke="#222222" stroke-width="0.2" />
+    <line x1="910.600" y1="410.000" x2="920.000" y2="410.000" stroke="#222222" stroke-width="0.2" />
+    <line x1="910.000" y1="410.600" x2="910.000" y2="420.000" stroke="#222222" stroke-width="0.2" />
+  </g>
+
+  <g id="DIMENSIONS_AND_SPECS" inkscape:label="DIMENSIONS_AND_SPECS" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" opacity="0.85">
+    <text x="460.000" y="212.352" font-family="Arial, Microsoft YaHei, sans-serif" font-size="11.76" font-weight="bold" fill="#222222" text-anchor="middle">900x400mm Desk Mat / Mousepad (900x400mm 鎖邊桌墊 / 滑鼠墊)</text>
+    <text x="460.000" y="228.816" font-family="Arial, sans-serif" font-size="9.17" fill="#444444" text-anchor="middle">Trim: 900x400mm | Bleed: +10mm (920x420mm) | Safe: -15mm</text>
+    <text x="460.000" y="242.340" font-family="Arial, sans-serif" font-size="8.47" fill="#666666" text-anchor="middle">300 DPI Canvas: 10866 x 4961 px | Magenta=Bleed, Red=Trim/Cut, Green=Safe</text>
+  </g>
+</svg>

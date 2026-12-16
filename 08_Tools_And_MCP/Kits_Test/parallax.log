@@ -1,0 +1,15 @@
+[blender2dkits] keyframe_check PASS 27 channel(s), no stop-and-go between keys in frames 1-60
+[blender2dkits] renderer 未初始化，保持 GPU
+[blender2dkits] devices cycles=unused compositor=GPU threads=AUTO engine=BLENDER_EEVEE
+[blender2dkits] renderer 未初始化，保持 GPU
+[blender2dkits] devices cycles=unused compositor=GPU threads=AUTO engine=BLENDER_EEVEE
+00:01.484  render           | Saved: 'E:\RoboMaster-GoodSmilingRacing-image\08_Tools_And_MCP\Kits_Test\out\03\F0001.png'
+[blender2dkits] frame 1 0.72s
+[blender2dkits] devices cycles=unused compositor=GPU threads=AUTO engine=BLENDER_EEVEE
+00:01.562  render           | Saved: 'E:\RoboMaster-GoodSmilingRacing-image\08_Tools_And_MCP\Kits_Test\out\03\F0030.png'
+[blender2dkits] frame 30 0.08s
+[blender2dkits] devices cycles=unused compositor=GPU threads=AUTO engine=BLENDER_EEVEE
+00:01.640  render           | Saved: 'E:\RoboMaster-GoodSmilingRacing-image\08_Tools_And_MCP\Kits_Test\out\03\F0060.png'
+[blender2dkits] frame 60 0.07s
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+PASS frame 60: hero moved by the camera to x ~ 660

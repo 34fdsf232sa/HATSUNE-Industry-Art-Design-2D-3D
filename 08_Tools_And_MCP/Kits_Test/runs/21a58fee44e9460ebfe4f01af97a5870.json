@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "run_id": "21a58fee44e9460ebfe4f01af97a5870",
+  "status": "success",
+  "script": "motion.py",
+  "script_digest": "sha256:10eeb82aa09cc38924b4e867914cdcf5d8b4ddee9c00f58bae55ed7c46d33bfb",
+  "started_at": "2026-12-13T16:04:14.177201+00:00",
+  "core_revision": null,
+  "core_dirty": null,
+  "core_version": "0.1.0",
+  "backend": "farm",
+  "duration_seconds": 8.042114,
+  "exit_code": 0,
+  "assets": [],
+  "render_settings": {},
+  "cache_hits": null,
+  "parameters": {},
+  "plugins": [],
+  "outputs": [],
+  "git_commit": null,
+  "git_dirty": null,
+  "project_inputs_dirty": null,
+  "git_reason": "No readable Git revision or working tree",
+  "blender_version": "5.2.2",
+  "lock": {
+    "path": "runs/21a58fee44e9460ebfe4f01af97a5870/b2d.lock.json",
+    "digest": "sha256:69b66b999cde7bf71959d5293a05ce21c2aaf5da5f78b35a184f8572643fd1aa"
+  }
+}

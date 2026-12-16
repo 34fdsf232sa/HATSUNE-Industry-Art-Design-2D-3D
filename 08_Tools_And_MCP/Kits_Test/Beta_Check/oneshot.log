@@ -1,0 +1,13 @@
+test_blend_modes_match_core_over_opaque_and_translucent_backdrops (tools.test_motion_draft_helper.MotionDraftHelperTests.test_blend_modes_match_core_over_opaque_and_translucent_backdrops) ... ok
+test_canvas_layer_space_avoids_double_crop_with_reframed_pivot (tools.test_motion_draft_helper.MotionDraftHelperTests.test_canvas_layer_space_avoids_double_crop_with_reframed_pivot) ... ok
+test_compare_draft_uses_true_native_1to1_hero_crop (tools.test_motion_draft_helper.MotionDraftHelperTests.test_compare_draft_uses_true_native_1to1_hero_crop) ... ok
+test_easing_endpoints_monotonic_and_asymmetric_peak (tools.test_motion_draft_helper.MotionDraftHelperTests.test_easing_endpoints_monotonic_and_asymmetric_peak) ... ok
+test_rigid_group_inheritance_and_mismatch_rejection (tools.test_motion_draft_helper.MotionDraftHelperTests.test_rigid_group_inheritance_and_mismatch_rejection) ... ok
+test_rotation_and_bbox_consistency (tools.test_motion_draft_helper.MotionDraftHelperTests.test_rotation_and_bbox_consistency) ... ok
+test_tracks_storyboard_video_and_eval_share_coordinates (tools.test_motion_draft_helper.MotionDraftHelperTests.test_tracks_storyboard_video_and_eval_share_coordinates) ... ok
+test_wipe_layer_space_reveals_target_region (tools.test_motion_draft_helper.MotionDraftHelperTests.test_wipe_layer_space_reveals_target_region) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.625s
+
+OK

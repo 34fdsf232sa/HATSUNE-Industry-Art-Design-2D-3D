@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="66mm"
+     height="66mm"
+     viewBox="0 0 66.000 66.000"
+     data-preset="keychain_60mm"
+     data-trim-mm="60x60"
+     data-bleed-mm="3"
+     data-safe-mm="4"
+     data-canvas-mm="66x66"
+     data-dpi="300"
+     data-canvas-px="780x780">
+  <title>60mm Acrylic Keychain (60mm 壓克力鑰匙圈 / 吊飾)</title>
+  <desc>60x60mm die-cut acrylic charm; transparent background + WHITE_INK + CUTLINE; top hanging lug with 3.5mm diameter keyring hole.</desc>
+
+  <!-- NON-PRINTING GUIDE LAYERS: Hide before final factory export (keep CUTLINE & WHITE_INK for acrylic) -->
+  <g id="BLEED_AREA" inkscape:label="BLEED_AREA" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
+    <rect x="0.15" y="0.15" width="65.700" height="65.700" rx="6" ry="6" fill="none" stroke="#FF00FF" stroke-width="0.3" stroke-dasharray="2.5,1.5" />
+  </g>
+
+  <g id="TRIM_LINE" inkscape:label="TRIM_LINE" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
+    <rect x="3.000" y="8.000" width="60.000" height="55.000" rx="8" ry="8" fill="none" stroke="#E60012" stroke-width="0.35" />
+    <circle cx="33.000" cy="7.250" r="4.250" fill="none" stroke="#E60012" stroke-width="0.35" />
+  </g>
+
+  <g id="SAFE_AREA" inkscape:label="SAFE_AREA" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
+    <rect x="7.000" y="12.000" width="52.000" height="47.000" rx="4" ry="4" fill="none" stroke="#00B050" stroke-width="0.3" stroke-dasharray="1.8,1.2" />
+  </g>
+
+  <g id="WHITE_INK_GUIDE" inkscape:label="WHITE_INK_GUIDE" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
+    <rect x="5.000" y="10.000" width="56.000" height="51.000" rx="6" ry="6" fill="rgba(0,174,239,0.06)" stroke="#00AEEF" stroke-width="0.25" stroke-dasharray="2.5,1.2" />
+  </g>
+
+  <g id="SPECIAL_FEATURES" inkscape:label="SPECIAL_FEATURES" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
+    <circle cx="33.000" cy="7.250" r="1.750" fill="rgba(230,0,18,0.1)" stroke="#E60012" stroke-width="0.3" />
+  </g>
+
+  <g id="DIMENSIONS_AND_SPECS" inkscape:label="DIMENSIONS_AND_SPECS" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" opacity="0.85">
+    <text x="33.000" y="33.400" font-family="Arial, Microsoft YaHei, sans-serif" font-size="2.00" font-weight="bold" fill="#222222" text-anchor="middle">60mm Acrylic Keychain (60mm 壓克力鑰匙圈 / 吊飾)</text>
+    <text x="33.000" y="36.200" font-family="Arial, sans-serif" font-size="1.56" fill="#444444" text-anchor="middle">Trim: 60x60mm | Bleed: +3mm (66x66mm) | Safe: -4mm</text>
+    <text x="33.000" y="38.500" font-family="Arial, sans-serif" font-size="1.44" fill="#666666" text-anchor="middle">300 DPI Canvas: 780 x 780 px | Magenta=Bleed, Red=Trim/Cut, Green=Safe</text>
+  </g>
+</svg>

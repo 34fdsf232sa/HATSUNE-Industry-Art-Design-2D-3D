@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="70mm"
+     height="70mm"
+     viewBox="0 0 70.000 70.000"
+     data-preset="badge_58mm"
+     data-trim-mm="58x58"
+     data-bleed-mm="6"
+     data-safe-mm="3"
+     data-canvas-mm="70x70"
+     data-dpi="300"
+     data-canvas-px="827x827">
+  <title>58mm Tinplate Badge (58mm 馬口鐵徽章 / 吧唧)</title>
+  <desc>58mm finished face; 70mm outer wrap bleed; keep logos/text inside 52mm safe circle.</desc>
+
+  <!-- NON-PRINTING GUIDE LAYERS: Hide before final factory export (keep CUTLINE & WHITE_INK for acrylic) -->
+  <g id="BLEED_AREA" inkscape:label="BLEED_AREA" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
+    <circle cx="35.000" cy="35.000" r="34.850" fill="none" stroke="#FF00FF" stroke-width="0.3" stroke-dasharray="2.5,1.5" />
+  </g>
+
+  <g id="TRIM_LINE" inkscape:label="TRIM_LINE" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
+    <circle cx="35.000" cy="35.000" r="29.000" fill="none" stroke="#E60012" stroke-width="0.35" />
+  </g>
+
+  <g id="SAFE_AREA" inkscape:label="SAFE_AREA" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
+    <circle cx="35.000" cy="35.000" r="26.000" fill="none" stroke="#00B050" stroke-width="0.3" stroke-dasharray="1.8,1.2" />
+  </g>
+
+  <g id="SPECIAL_FEATURES" inkscape:label="SPECIAL_FEATURES" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
+    <line x1="32.000" y1="35.000" x2="38.000" y2="35.000" stroke="#00AEEF" stroke-width="0.2" />
+    <line x1="35.000" y1="32.000" x2="35.000" y2="38.000" stroke="#00AEEF" stroke-width="0.2" />
+  </g>
+
+  <g id="DIMENSIONS_AND_SPECS" inkscape:label="DIMENSIONS_AND_SPECS" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" opacity="0.85">
+    <text x="35.000" y="44.960" font-family="Arial, Microsoft YaHei, sans-serif" font-size="2.00" font-weight="bold" fill="#222222" text-anchor="middle">58mm Tinplate Badge (58mm 馬口鐵徽章 / 吧唧)</text>
+    <text x="35.000" y="47.760" font-family="Arial, sans-serif" font-size="1.56" fill="#444444" text-anchor="middle">Trim: 58x58mm | Bleed: +6mm (70x70mm) | Safe: -3mm</text>
+    <text x="35.000" y="50.060" font-family="Arial, sans-serif" font-size="1.44" fill="#666666" text-anchor="middle">300 DPI Canvas: 827 x 827 px | Magenta=Bleed, Red=Trim/Cut, Green=Safe</text>
+  </g>
+</svg>
