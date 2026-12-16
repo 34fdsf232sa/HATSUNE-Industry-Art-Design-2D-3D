@@ -1,0 +1,2498 @@
+[
+  {
+    "id": "RacingMiku_2016_KV",
+    "psd": "RacingMiku_2016_KV.psd",
+    "src": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\HD_Originals\\RacingMiku_2016_KV_HD.jpg",
+    "source_url": "https://static.zerochan.net/Hatsune.Miku.full.2016725.jpg",
+    "width": 1630,
+    "height": 850,
+    "native_hd_width": 1630,
+    "native_hd_height": 850,
+    "old_width": 1920,
+    "old_height": 1080,
+    "has_native_alpha": false,
+    "upscaled_2x_clean": false,
+    "matting_method": "isnet-anime+birefnet-general+pymatting_decontamination+qa_refined",
+    "fg_coverage_pct": 32.64,
+    "char_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2016_KV\\Character_Full_Cutout_mask.png",
+    "bg_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2016_KV\\Background_Extracted_mask.png",
+    "qa_proof": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\qa_proofs\\RacingMiku_2016_KV_QA.png",
+    "psd_size_mb": 18.93,
+    "layer_hierarchy": [
+      "Costume_Parts/",
+      "Character_Full_Cutout",
+      "Background_Extracted",
+      "Original_HD"
+    ],
+    "parts": [
+      {
+        "name": "01_Head_Twintails_Headphones",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2016_KV\\01_Head_Twintails_Headphones_mask.png",
+        "px": [
+          548,
+          112,
+          1629,
+          557
+        ],
+        "box": [
+          132,
+          336,
+          655,
+          999
+        ],
+        "pixels": 154645
+      },
+      {
+        "name": "02_Upper_WhiteRedJacket_LongGlove",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2016_KV\\02_Upper_WhiteRedJacket_LongGlove_mask.png",
+        "px": [
+          424,
+          199,
+          981,
+          568
+        ],
+        "box": [
+          234,
+          260,
+          668,
+          602
+        ],
+        "pixels": 53480
+      },
+      {
+        "name": "03_Lower_RainbowTrimMiniskirt",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2016_KV\\03_Lower_RainbowTrimMiniskirt_mask.png",
+        "px": [
+          522,
+          529,
+          832,
+          768
+        ],
+        "box": [
+          622,
+          320,
+          904,
+          510
+        ],
+        "pixels": 46584
+      },
+      {
+        "name": "04_Legwear_RedThighhighs_OrangeBoots",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2016_KV\\04_Legwear_RedThighhighs_OrangeBoots_mask.png",
+        "px": [
+          5,
+          358,
+          652,
+          812
+        ],
+        "box": [
+          421,
+          3,
+          955,
+          400
+        ],
+        "pixels": 82379
+      },
+      {
+        "name": "05_Prop_RainbowFlagCape_Staff_Ribbon",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2016_KV\\05_Prop_RainbowFlagCape_Staff_Ribbon_mask.png",
+        "px": [
+          257,
+          48,
+          1629,
+          667
+        ],
+        "box": [
+          56,
+          158,
+          785,
+          999
+        ],
+        "pixels": 132166
+      }
+    ]
+  },
+  {
+    "id": "RacingMiku_2018_KV",
+    "psd": "RacingMiku_2018_KV.psd",
+    "src": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\HD_Originals\\RacingMiku_2018_KV_HD.jpg",
+    "source_url": "https://cdn.donmai.us/original/8a/ce/8ace24736705911b1c5ea5d8bf870e9d.jpg",
+    "width": 1131,
+    "height": 1600,
+    "native_hd_width": 1131,
+    "native_hd_height": 1600,
+    "old_width": 1920,
+    "old_height": 1080,
+    "has_native_alpha": false,
+    "upscaled_2x_clean": false,
+    "matting_method": "isnet-anime+birefnet-general+pymatting_decontamination+qa_refined",
+    "fg_coverage_pct": 29.92,
+    "char_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2018_KV\\Character_Full_Cutout_mask.png",
+    "bg_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2018_KV\\Background_Extracted_mask.png",
+    "qa_proof": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\qa_proofs\\RacingMiku_2018_KV_QA.png",
+    "psd_size_mb": 21.94,
+    "layer_hierarchy": [
+      "Costume_Parts/",
+      "Character_Full_Cutout",
+      "Background_Extracted",
+      "Original_HD"
+    ],
+    "parts": [
+      {
+        "name": "01_Head_StarCrown_Pompoms_Twintails",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2018_KV\\01_Head_StarCrown_Pompoms_Twintails_mask.png",
+        "px": [
+          24,
+          35,
+          1121,
+          1180
+        ],
+        "box": [
+          22,
+          21,
+          738,
+          991
+        ],
+        "pixels": 200548
+      },
+      {
+        "name": "02_Upper_NavyBustier_FurCollar_Sleeves",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2018_KV\\02_Upper_NavyBustier_FurCollar_Sleeves_mask.png",
+        "px": [
+          38,
+          261,
+          619,
+          747
+        ],
+        "box": [
+          163,
+          34,
+          467,
+          547
+        ],
+        "pixels": 114054
+      },
+      {
+        "name": "03_Lower_PleatedSkirt_HipEmblem",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2018_KV\\03_Lower_PleatedSkirt_HipEmblem_mask.png",
+        "px": [
+          190,
+          572,
+          563,
+          908
+        ],
+        "box": [
+          358,
+          168,
+          568,
+          498
+        ],
+        "pixels": 83354
+      },
+      {
+        "name": "04_Legwear_NavyThighhighs_Boots",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2018_KV\\04_Legwear_NavyThighhighs_Boots_mask.png",
+        "px": [
+          236,
+          806,
+          659,
+          1540
+        ],
+        "box": [
+          504,
+          209,
+          962,
+          583
+        ],
+        "pixels": 100150
+      },
+      {
+        "name": "05_Prop_GoldenGSRStaff",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2018_KV\\05_Prop_GoldenGSRStaff_mask.png",
+        "px": [
+          510,
+          99,
+          767,
+          1074
+        ],
+        "box": [
+          62,
+          451,
+          671,
+          678
+        ],
+        "pixels": 57845
+      }
+    ]
+  },
+  {
+    "id": "RacingMiku_2020_KV",
+    "psd": "RacingMiku_2020_KV.psd",
+    "src": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\HD_Originals\\RacingMiku_2020_KV_HD.jpg",
+    "source_url": "https://cdn.donmai.us/original/35/90/35900178b2f36a1a365319d0272eed02.jpg",
+    "width": 1769,
+    "height": 2048,
+    "native_hd_width": 1769,
+    "native_hd_height": 2048,
+    "old_width": 1920,
+    "old_height": 1080,
+    "has_native_alpha": false,
+    "upscaled_2x_clean": false,
+    "matting_method": "isnet-anime+birefnet-general+pymatting_decontamination+qa_refined",
+    "fg_coverage_pct": 16.19,
+    "char_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2020_KV\\Character_Full_Cutout_mask.png",
+    "bg_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2020_KV\\Background_Extracted_mask.png",
+    "qa_proof": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\qa_proofs\\RacingMiku_2020_KV_QA.png",
+    "psd_size_mb": 27.3,
+    "layer_hierarchy": [
+      "Costume_Parts/",
+      "Character_Full_Cutout",
+      "Background_Extracted",
+      "Original_HD"
+    ],
+    "parts": [
+      {
+        "name": "01_Head_Twintails_RedHeadphones",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2020_KV\\01_Head_Twintails_RedHeadphones_mask.png",
+        "px": [
+          395,
+          304,
+          1390,
+          925
+        ],
+        "box": [
+          148,
+          223,
+          452,
+          786
+        ],
+        "pixels": 161716
+      },
+      {
+        "name": "02_Upper_BlackBustier_WhiteCollar_Gloves",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2020_KV\\02_Upper_BlackBustier_WhiteCollar_Gloves_mask.png",
+        "px": [
+          572,
+          421,
+          1219,
+          912
+        ],
+        "box": [
+          206,
+          323,
+          445,
+          689
+        ],
+        "pixels": 130179
+      },
+      {
+        "name": "03_Lower_SkirtWithHoles_RedBelt",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2020_KV\\03_Lower_SkirtWithHoles_RedBelt_mask.png",
+        "px": [
+          664,
+          879,
+          1284,
+          1207
+        ],
+        "box": [
+          429,
+          375,
+          589,
+          726
+        ],
+        "pixels": 86409
+      },
+      {
+        "name": "04_Legwear_MechaBoots_TireHeels",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2020_KV\\04_Legwear_MechaBoots_TireHeels_mask.png",
+        "px": [
+          667,
+          1102,
+          1248,
+          1827
+        ],
+        "box": [
+          538,
+          377,
+          892,
+          705
+        ],
+        "pixels": 168057
+      },
+      {
+        "name": "05_Prop_ImpactWrench_TealCable",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2020_KV\\05_Prop_ImpactWrench_TealCable_mask.png",
+        "px": [
+          296,
+          190,
+          826,
+          1180
+        ],
+        "box": [
+          93,
+          167,
+          576,
+          467
+        ],
+        "pixels": 49273
+      }
+    ]
+  },
+  {
+    "id": "RacingMiku_2022_KV",
+    "psd": "RacingMiku_2022_KV.psd",
+    "src": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\HD_Originals\\RacingMiku_2022_KV_HD.jpg",
+    "source_url": "https://cdn.donmai.us/original/93/2d/932dc33ddf99d51fdd5d438a22b89cc3.jpg",
+    "width": 2580,
+    "height": 2976,
+    "native_hd_width": 1290,
+    "native_hd_height": 1488,
+    "old_width": 1920,
+    "old_height": 1080,
+    "has_native_alpha": false,
+    "upscaled_2x_clean": true,
+    "matting_method": "isnet-anime+birefnet-general+pymatting_decontamination+qa_refined",
+    "fg_coverage_pct": 30.99,
+    "char_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2022_KV\\Character_Full_Cutout_mask.png",
+    "bg_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2022_KV\\Background_Extracted_mask.png",
+    "qa_proof": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\qa_proofs\\RacingMiku_2022_KV_QA.png",
+    "psd_size_mb": 69.38,
+    "layer_hierarchy": [
+      "Costume_Parts/",
+      "Character_Full_Cutout",
+      "Background_Extracted",
+      "Original_HD"
+    ],
+    "parts": [
+      {
+        "name": "01_Head_Twintails_Headset",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2022_KV\\01_Head_Twintails_Headset_mask.png",
+        "px": [
+          248,
+          624,
+          2533,
+          1850
+        ],
+        "box": [
+          210,
+          96,
+          622,
+          982
+        ],
+        "pixels": 717227
+      },
+      {
+        "name": "02_Upper_WhiteCroppedJacket_Sleeves",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2022_KV\\02_Upper_WhiteCroppedJacket_Sleeves_mask.png",
+        "px": [
+          745,
+          865,
+          1934,
+          1654
+        ],
+        "box": [
+          291,
+          289,
+          556,
+          750
+        ],
+        "pixels": 284905
+      },
+      {
+        "name": "03_Lower_BlackBodysuit_YellowStrap",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2022_KV\\03_Lower_BlackBodysuit_YellowStrap_mask.png",
+        "px": [
+          1134,
+          1209,
+          1537,
+          1647
+        ],
+        "box": [
+          406,
+          440,
+          553,
+          596
+        ],
+        "pixels": 111148
+      },
+      {
+        "name": "04_Legwear_SingleThighhigh_PlatformBoots",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2022_KV\\04_Legwear_SingleThighhigh_PlatformBoots_mask.png",
+        "px": [
+          1145,
+          1600,
+          1513,
+          2802
+        ],
+        "box": [
+          538,
+          444,
+          942,
+          586
+        ],
+        "pixels": 189997
+      },
+      {
+        "name": "05_Prop_RacingFlag_Flagpole",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2022_KV\\05_Prop_RacingFlag_Flagpole_mask.png",
+        "px": [
+          36,
+          192,
+          2459,
+          2615
+        ],
+        "box": [
+          65,
+          14,
+          879,
+          953
+        ],
+        "pixels": 1134718
+      }
+    ]
+  },
+  {
+    "id": "RacingMiku_2023_KV",
+    "psd": "RacingMiku_2023_KV.psd",
+    "src": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\HD_Originals\\RacingMiku_2023_KV_HD.jpg",
+    "source_url": "https://cdn.donmai.us/original/d9/99/d999a6319720d99721530c7b2998b00c.jpg",
+    "width": 2160,
+    "height": 2160,
+    "native_hd_width": 1080,
+    "native_hd_height": 1080,
+    "old_width": 1920,
+    "old_height": 1080,
+    "has_native_alpha": false,
+    "upscaled_2x_clean": true,
+    "matting_method": "isnet-anime+birefnet-general+pymatting_decontamination+qa_refined",
+    "fg_coverage_pct": 21.58,
+    "char_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2023_KV\\Character_Full_Cutout_mask.png",
+    "bg_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2023_KV\\Background_Extracted_mask.png",
+    "qa_proof": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\qa_proofs\\RacingMiku_2023_KV_QA.png",
+    "psd_size_mb": 69.53,
+    "layer_hierarchy": [
+      "Costume_Parts/",
+      "Character_Full_Cutout",
+      "Background_Extracted",
+      "Original_HD"
+    ],
+    "parts": [
+      {
+        "name": "01_Head_WhiteBeret_StarHairclips",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2023_KV\\01_Head_WhiteBeret_StarHairclips_mask.png",
+        "px": [
+          77,
+          261,
+          2108,
+          1681
+        ],
+        "box": [
+          121,
+          36,
+          778,
+          976
+        ],
+        "pixels": 450052
+      },
+      {
+        "name": "02_Upper_SidelessHalterTop_Bolero",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2023_KV\\02_Upper_SidelessHalterTop_Bolero_mask.png",
+        "px": [
+          547,
+          476,
+          1384,
+          1032
+        ],
+        "box": [
+          220,
+          253,
+          478,
+          641
+        ],
+        "pixels": 191950
+      },
+      {
+        "name": "03_Lower_MicroShorts_RedSeatbeltStrap",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2023_KV\\03_Lower_MicroShorts_RedSeatbeltStrap_mask.png",
+        "px": [
+          863,
+          941,
+          1272,
+          1111
+        ],
+        "box": [
+          436,
+          400,
+          514,
+          589
+        ],
+        "pixels": 53169
+      },
+      {
+        "name": "04_Legwear_WhiteStockings_Boots",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2023_KV\\04_Legwear_WhiteStockings_Boots_mask.png",
+        "px": [
+          859,
+          1093,
+          1219,
+          2041
+        ],
+        "box": [
+          506,
+          398,
+          945,
+          564
+        ],
+        "pixels": 165633
+      },
+      {
+        "name": "05_Mascot_AquaDuck_CheckeredFlag_Left",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2023_KV\\05_Mascot_AquaDuck_CheckeredFlag_Left_mask.png",
+        "px": [
+          439,
+          1073,
+          854,
+          1395
+        ],
+        "box": [
+          497,
+          203,
+          646,
+          395
+        ],
+        "pixels": 42600
+      },
+      {
+        "name": "06_Mascot_AquaDuck_GSRFlag_Right",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2023_KV\\06_Mascot_AquaDuck_GSRFlag_Right_mask.png",
+        "px": [
+          1224,
+          826,
+          1736,
+          1449
+        ],
+        "box": [
+          382,
+          567,
+          671,
+          804
+        ],
+        "pixels": 105975
+      }
+    ]
+  },
+  {
+    "id": "RacingMiku_2024_KV",
+    "psd": "RacingMiku_2024_KV.psd",
+    "src": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\HD_Originals\\RacingMiku_2024_KV_HD.jpg",
+    "source_url": "https://cdn.donmai.us/original/ff/42/ff4275d7b5d663a816ded893aaf66e13.jpg",
+    "width": 2398,
+    "height": 1348,
+    "native_hd_width": 1199,
+    "native_hd_height": 674,
+    "old_width": 1920,
+    "old_height": 1080,
+    "has_native_alpha": false,
+    "upscaled_2x_clean": true,
+    "matting_method": "isnet-anime+birefnet-general+pymatting_decontamination+qa_refined",
+    "fg_coverage_pct": 23.87,
+    "char_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2024_KV\\Character_Full_Cutout_mask.png",
+    "bg_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2024_KV\\Background_Extracted_mask.png",
+    "qa_proof": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\qa_proofs\\RacingMiku_2024_KV_QA.png",
+    "psd_size_mb": 38.02,
+    "layer_hierarchy": [
+      "Costume_Parts/",
+      "Character_Full_Cutout",
+      "Background_Extracted",
+      "Original_HD"
+    ],
+    "parts": [
+      {
+        "name": "01_Head_FuturisticWitchHat_Twintails",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2024_KV\\01_Head_FuturisticWitchHat_Twintails_mask.png",
+        "px": [
+          422,
+          35,
+          1905,
+          1176
+        ],
+        "box": [
+          26,
+          176,
+          872,
+          794
+        ],
+        "pixels": 346481
+      },
+      {
+        "name": "02_Upper_WhiteLeotard_ShoulderCape_Gloves",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2024_KV\\02_Upper_WhiteLeotard_ShoulderCape_Gloves_mask.png",
+        "px": [
+          717,
+          284,
+          1628,
+          1122
+        ],
+        "box": [
+          211,
+          299,
+          832,
+          679
+        ],
+        "pixels": 232116
+      },
+      {
+        "name": "03_Lower_HipBelt_Waist",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2024_KV\\03_Lower_HipBelt_Waist_mask.png",
+        "px": [
+          976,
+          493,
+          1318,
+          629
+        ],
+        "box": [
+          366,
+          407,
+          467,
+          550
+        ],
+        "pixels": 34182
+      },
+      {
+        "name": "04_Legwear_WhiteThighhighs_HighHeelBoots",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2024_KV\\04_Legwear_WhiteThighhighs_HighHeelBoots_mask.png",
+        "px": [
+          1007,
+          609,
+          1306,
+          1286
+        ],
+        "box": [
+          452,
+          420,
+          954,
+          545
+        ],
+        "pixels": 85288
+      },
+      {
+        "name": "05_Prop_MechanicalBroom_GasPump",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2024_KV\\05_Prop_MechanicalBroom_GasPump_mask.png",
+        "px": [
+          499,
+          289,
+          1527,
+          1144
+        ],
+        "box": [
+          214,
+          208,
+          849,
+          637
+        ],
+        "pixels": 87355
+      }
+    ]
+  },
+  {
+    "id": "RacingMiku_2025_KV",
+    "psd": "RacingMiku_2025_KV.psd",
+    "src": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\HD_Originals\\RacingMiku_2025_KV_HD.jpg",
+    "source_url": "https://prcdn.freetls.fastly.net/release_image/34991/126/34991-126-711eac4839a294bac0fef8fe73ab1438-1200x1200.jpg",
+    "width": 2400,
+    "height": 2400,
+    "native_hd_width": 1200,
+    "native_hd_height": 1200,
+    "old_width": 1920,
+    "old_height": 1080,
+    "has_native_alpha": false,
+    "upscaled_2x_clean": true,
+    "matting_method": "isnet-anime+birefnet-general+pymatting_decontamination+qa_refined",
+    "fg_coverage_pct": 30.1,
+    "char_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2025_KV\\Character_Full_Cutout_mask.png",
+    "bg_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2025_KV\\Background_Extracted_mask.png",
+    "qa_proof": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\qa_proofs\\RacingMiku_2025_KV_QA.png",
+    "psd_size_mb": 75.7,
+    "layer_hierarchy": [
+      "Costume_Parts/",
+      "Character_Full_Cutout",
+      "Background_Extracted",
+      "Original_HD"
+    ],
+    "parts": [
+      {
+        "name": "01_Head_Twintails_BearHairclip",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2025_KV\\01_Head_Twintails_BearHairclip_mask.png",
+        "px": [
+          221,
+          221,
+          2320,
+          2110
+        ],
+        "box": [
+          92,
+          92,
+          879,
+          967
+        ],
+        "pixels": 682469
+      },
+      {
+        "name": "02_Upper_CroppedJacket_CropTop_Tie",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2025_KV\\02_Upper_CroppedJacket_CropTop_Tie_mask.png",
+        "px": [
+          768,
+          396,
+          1734,
+          1057
+        ],
+        "box": [
+          165,
+          320,
+          440,
+          722
+        ],
+        "pixels": 170668
+      },
+      {
+        "name": "03_Lower_PleatedSkirt_HarnessBelt",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2025_KV\\03_Lower_PleatedSkirt_HarnessBelt_mask.png",
+        "px": [
+          984,
+          892,
+          1930,
+          1787
+        ],
+        "box": [
+          372,
+          410,
+          745,
+          804
+        ],
+        "pixels": 189227
+      },
+      {
+        "name": "04_Legwear_AsymStockings_PlatformBoots",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2025_KV\\04_Legwear_AsymStockings_PlatformBoots_mask.png",
+        "px": [
+          744,
+          1061,
+          1668,
+          2171
+        ],
+        "box": [
+          442,
+          310,
+          905,
+          695
+        ],
+        "pixels": 218921
+      },
+      {
+        "name": "05_Prop_Megaphone_BearMascots",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\RacingMiku_2025_KV\\05_Prop_Megaphone_BearMascots_mask.png",
+        "px": [
+          228,
+          73,
+          1748,
+          2123
+        ],
+        "box": [
+          30,
+          95,
+          885,
+          728
+        ],
+        "pixels": 463749
+      }
+    ]
+  },
+  {
+    "id": "Rmiku2025_01",
+    "psd": "Rmiku2025_01.psd",
+    "src": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\HD_Originals\\Rmiku2025_01_HD.jpg",
+    "source_url": "https://prcdn.freetls.fastly.net/release_image/34991/126/34991-126-711eac4839a294bac0fef8fe73ab1438-1200x1200.jpg",
+    "width": 2400,
+    "height": 2400,
+    "native_hd_width": 1200,
+    "native_hd_height": 1200,
+    "old_width": 800,
+    "old_height": 796,
+    "has_native_alpha": false,
+    "upscaled_2x_clean": true,
+    "matting_method": "isnet-anime+birefnet-general+pymatting_decontamination+qa_refined",
+    "fg_coverage_pct": 30.1,
+    "char_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_01\\Character_Full_Cutout_mask.png",
+    "bg_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_01\\Background_Extracted_mask.png",
+    "qa_proof": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\qa_proofs\\Rmiku2025_01_QA.png",
+    "psd_size_mb": 85.11,
+    "layer_hierarchy": [
+      "Costume_Parts/",
+      "Character_Full_Cutout",
+      "Background_Extracted",
+      "Original_HD"
+    ],
+    "parts": [
+      {
+        "name": "01_Head_Twintails_CheckeredClip",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_01\\01_Head_Twintails_CheckeredClip_mask.png",
+        "px": [
+          221,
+          221,
+          2320,
+          2110
+        ],
+        "box": [
+          92,
+          92,
+          879,
+          967
+        ],
+        "pixels": 682256
+      },
+      {
+        "name": "02_Upper_WhiteCroppedJacket_BlackSleeves",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_01\\02_Upper_WhiteCroppedJacket_BlackSleeves_mask.png",
+        "px": [
+          768,
+          396,
+          1734,
+          1003
+        ],
+        "box": [
+          165,
+          320,
+          418,
+          722
+        ],
+        "pixels": 169401
+      },
+      {
+        "name": "03_Lower_PleatedMiniSkirt_SilverBuckleBelt",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_01\\03_Lower_PleatedMiniSkirt_SilverBuckleBelt_mask.png",
+        "px": [
+          984,
+          892,
+          1930,
+          1787
+        ],
+        "box": [
+          372,
+          410,
+          745,
+          804
+        ],
+        "pixels": 189227
+      },
+      {
+        "name": "04_Legwear_RacingStockings_LaceUpBoots",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_01\\04_Legwear_RacingStockings_LaceUpBoots_mask.png",
+        "px": [
+          744,
+          1061,
+          1668,
+          2171
+        ],
+        "box": [
+          442,
+          310,
+          905,
+          695
+        ],
+        "pixels": 213801
+      },
+      {
+        "name": "05_Prop_GSRMegaphone_BearPlushes",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_01\\05_Prop_GSRMegaphone_BearPlushes_mask.png",
+        "px": [
+          228,
+          73,
+          1748,
+          1032
+        ],
+        "box": [
+          30,
+          95,
+          430,
+          728
+        ],
+        "pixels": 380178
+      },
+      {
+        "name": "06_Prop_TripodStand_SparkPlug",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_01\\06_Prop_TripodStand_SparkPlug_mask.png",
+        "px": [
+          696,
+          912,
+          1198,
+          2123
+        ],
+        "box": [
+          380,
+          290,
+          885,
+          499
+        ],
+        "pixels": 90146
+      }
+    ]
+  },
+  {
+    "id": "Rmiku2025_02",
+    "psd": "Rmiku2025_02.psd",
+    "src": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\HD_Originals\\Rmiku2025_02_HD.jpg",
+    "source_url": "https://prcdn.freetls.fastly.net/release_image/75261/149/75261-149-6d033ab05a8068e7d39e2717da70b52d-1201x675.jpg",
+    "width": 2402,
+    "height": 1350,
+    "native_hd_width": 1201,
+    "native_hd_height": 675,
+    "old_width": 800,
+    "old_height": 568,
+    "has_native_alpha": false,
+    "upscaled_2x_clean": true,
+    "matting_method": "isnet-anime+birefnet-general+pymatting_decontamination+qa_refined",
+    "fg_coverage_pct": 25.32,
+    "char_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_02\\Character_Full_Cutout_mask.png",
+    "bg_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_02\\Background_Extracted_mask.png",
+    "qa_proof": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\qa_proofs\\Rmiku2025_02_QA.png",
+    "psd_size_mb": 47.66,
+    "layer_hierarchy": [
+      "Costume_Parts/",
+      "Character_Full_Cutout",
+      "Background_Extracted",
+      "Original_HD"
+    ],
+    "parts": [
+      {
+        "name": "01_Head_Twintails_HairOrnaments",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_02\\01_Head_Twintails_HairOrnaments_mask.png",
+        "px": [
+          669,
+          84,
+          2339,
+          976
+        ],
+        "box": [
+          62,
+          279,
+          723,
+          974
+        ],
+        "pixels": 321668
+      },
+      {
+        "name": "02_Upper_WhiteCroppedJacket_Choker_Gloves",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_02\\02_Upper_WhiteCroppedJacket_Choker_Gloves_mask.png",
+        "px": [
+          970,
+          182,
+          1459,
+          515
+        ],
+        "box": [
+          135,
+          404,
+          381,
+          607
+        ],
+        "pixels": 63827
+      },
+      {
+        "name": "03_Lower_RuffledSkirt_BuckleBelt",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_02\\03_Lower_RuffledSkirt_BuckleBelt_mask.png",
+        "px": [
+          1170,
+          471,
+          1921,
+          844
+        ],
+        "box": [
+          349,
+          487,
+          625,
+          800
+        ],
+        "pixels": 96559
+      },
+      {
+        "name": "04_Legwear_LaceStockings_PinkSoleBoots",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_02\\04_Legwear_LaceStockings_PinkSoleBoots_mask.png",
+        "px": [
+          960,
+          560,
+          1407,
+          1308
+        ],
+        "box": [
+          415,
+          400,
+          969,
+          586
+        ],
+        "pixels": 73612
+      },
+      {
+        "name": "05_Prop_Megaphone_LeftBear",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_02\\05_Prop_Megaphone_LeftBear_mask.png",
+        "px": [
+          564,
+          45,
+          1374,
+          1185
+        ],
+        "box": [
+          33,
+          235,
+          878,
+          572
+        ],
+        "pixels": 216541
+      },
+      {
+        "name": "06_Prop_RightBearMascot",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_02\\06_Prop_RightBearMascot_mask.png",
+        "px": [
+          1464,
+          108,
+          1729,
+          404
+        ],
+        "box": [
+          80,
+          609,
+          299,
+          720
+        ],
+        "pixels": 44503
+      }
+    ]
+  },
+  {
+    "id": "Rmiku2025_03",
+    "psd": "Rmiku2025_03.psd",
+    "src": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\HD_Originals\\Rmiku2025_03_HD.jpg",
+    "source_url": "local_official_gsr_gallery:00_Raw_Source_Rmiku2025\\Rmiku2025_03.jpg",
+    "width": 2000,
+    "height": 1420,
+    "native_hd_width": 800,
+    "native_hd_height": 568,
+    "old_width": 800,
+    "old_height": 568,
+    "has_native_alpha": false,
+    "upscaled_2x_clean": true,
+    "matting_method": "isnet-anime+birefnet-general+pymatting_decontamination+qa_refined",
+    "fg_coverage_pct": 32.88,
+    "char_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_03\\Character_Full_Cutout_mask.png",
+    "bg_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_03\\Background_Extracted_mask.png",
+    "qa_proof": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\qa_proofs\\Rmiku2025_03_QA.png",
+    "psd_size_mb": 46.54,
+    "layer_hierarchy": [
+      "Costume_Parts/",
+      "Character_Full_Cutout",
+      "Background_Extracted",
+      "Original_HD"
+    ],
+    "parts": [
+      {
+        "name": "01_Head_Twintails",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_03\\01_Head_Twintails_mask.png",
+        "px": [
+          48,
+          57,
+          1870,
+          1034
+        ],
+        "box": [
+          40,
+          24,
+          728,
+          935
+        ],
+        "pixels": 401718
+      },
+      {
+        "name": "02_Upper_WhitePinkJacket_CropTop",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_03\\02_Upper_WhitePinkJacket_CropTop_mask.png",
+        "px": [
+          997,
+          178,
+          1610,
+          515
+        ],
+        "box": [
+          125,
+          498,
+          363,
+          805
+        ],
+        "pixels": 74914
+      },
+      {
+        "name": "03_Lower_WhiteSkirt_Belt",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_03\\03_Lower_WhiteSkirt_Belt_mask.png",
+        "px": [
+          700,
+          484,
+          1440,
+          868
+        ],
+        "box": [
+          341,
+          350,
+          611,
+          720
+        ],
+        "pixels": 80237
+      },
+      {
+        "name": "04_Legwear_CryptonStockings_HeelBoots",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_03\\04_Legwear_CryptonStockings_HeelBoots_mask.png",
+        "px": [
+          1090,
+          623,
+          1536,
+          1397
+        ],
+        "box": [
+          439,
+          545,
+          984,
+          768
+        ],
+        "pixels": 84469
+      },
+      {
+        "name": "05_Prop_BearMascot_UpperLeft",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_03\\05_Prop_BearMascot_UpperLeft_mask.png",
+        "px": [
+          733,
+          85,
+          1063,
+          362
+        ],
+        "box": [
+          60,
+          366,
+          255,
+          532
+        ],
+        "pixels": 42256
+      },
+      {
+        "name": "06_Prop_MegaphoneCamera_FuelNozzle",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_03\\06_Prop_MegaphoneCamera_FuelNozzle_mask.png",
+        "px": [
+          997,
+          17,
+          1984,
+          1261
+        ],
+        "box": [
+          12,
+          498,
+          888,
+          992
+        ],
+        "pixels": 247239
+      }
+    ]
+  },
+  {
+    "id": "Rmiku2025_04",
+    "psd": "Rmiku2025_04.psd",
+    "src": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\HD_Originals\\Rmiku2025_04_HD.jpg",
+    "source_url": "https://static.zerochan.net/Hatsune.Miku.full.4682401.jpg",
+    "width": 1920,
+    "height": 1079,
+    "native_hd_width": 1920,
+    "native_hd_height": 1079,
+    "old_width": 628,
+    "old_height": 800,
+    "has_native_alpha": false,
+    "upscaled_2x_clean": false,
+    "matting_method": "isnet-anime+birefnet-general+pymatting_decontamination+qa_refined",
+    "fg_coverage_pct": 14.46,
+    "char_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_04\\Character_Full_Cutout_mask.png",
+    "bg_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_04\\Background_Extracted_mask.png",
+    "qa_proof": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\qa_proofs\\Rmiku2025_04_QA.png",
+    "psd_size_mb": 20.51,
+    "layer_hierarchy": [
+      "Costume_Parts/",
+      "Character_Full_Cutout",
+      "Background_Extracted",
+      "Original_HD"
+    ],
+    "parts": [
+      {
+        "name": "01_Head_TwinBraids_RedBow",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_04\\01_Head_TwinBraids_RedBow_mask.png",
+        "px": [
+          600,
+          30,
+          1314,
+          661
+        ],
+        "box": [
+          28,
+          312,
+          613,
+          684
+        ],
+        "pixels": 92616
+      },
+      {
+        "name": "02_Upper_TeamUKYO_CyclingJersey_Sleeves",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_04\\02_Upper_TeamUKYO_CyclingJersey_Sleeves_mask.png",
+        "px": [
+          601,
+          194,
+          1329,
+          546
+        ],
+        "box": [
+          180,
+          313,
+          506,
+          692
+        ],
+        "pixels": 86239
+      },
+      {
+        "name": "03_Lower_BlackBibShorts",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_04\\03_Lower_BlackBibShorts_mask.png",
+        "px": [
+          864,
+          383,
+          1057,
+          519
+        ],
+        "box": [
+          355,
+          450,
+          481,
+          551
+        ],
+        "pixels": 14386
+      },
+      {
+        "name": "04_Footwear_CyclingShoes",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_04\\04_Footwear_CyclingShoes_mask.png",
+        "px": [
+          727,
+          579,
+          1194,
+          1027
+        ],
+        "box": [
+          537,
+          379,
+          952,
+          622
+        ],
+        "pixels": 33243
+      },
+      {
+        "name": "05_Prop_Yokohama_UnicycleWheel",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_04\\05_Prop_Yokohama_UnicycleWheel_mask.png",
+        "px": [
+          726,
+          501,
+          1194,
+          971
+        ],
+        "box": [
+          464,
+          378,
+          900,
+          622
+        ],
+        "pixels": 72451
+      }
+    ]
+  },
+  {
+    "id": "Rmiku2025_06",
+    "psd": "Rmiku2025_06.psd",
+    "src": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\HD_Originals\\Rmiku2025_06_HD.png",
+    "source_url": "https://info.goodsmile.com/sp/scale_racing_miku_15th_rhapsody/images/illust.png",
+    "width": 1531,
+    "height": 2000,
+    "native_hd_width": 734,
+    "native_hd_height": 959,
+    "old_width": 536,
+    "old_height": 800,
+    "has_native_alpha": true,
+    "upscaled_2x_clean": true,
+    "matting_method": "native_lossless_alpha",
+    "fg_coverage_pct": 38.41,
+    "char_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_06\\Character_Full_Cutout_mask.png",
+    "bg_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_06\\Background_Extracted_mask.png",
+    "qa_proof": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\qa_proofs\\Rmiku2025_06_QA.png",
+    "psd_size_mb": 35.29,
+    "layer_hierarchy": [
+      "Costume_Parts/",
+      "Character_Full_Cutout",
+      "Background_Extracted",
+      "Original_HD"
+    ],
+    "parts": [
+      {
+        "name": "01_Head_Crown_WhiteBow_Twintails",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_06\\01_Head_Crown_WhiteBow_Twintails_mask.png",
+        "px": [
+          122,
+          0,
+          1030,
+          1441
+        ],
+        "box": [
+          0,
+          80,
+          720,
+          673
+        ],
+        "pixels": 306050
+      },
+      {
+        "name": "02_Upper_WhiteFrilledBodice_SheerSleeves",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_06\\02_Upper_WhiteFrilledBodice_SheerSleeves_mask.png",
+        "px": [
+          218,
+          89,
+          628,
+          952
+        ],
+        "box": [
+          44,
+          142,
+          476,
+          410
+        ],
+        "pixels": 113228
+      },
+      {
+        "name": "03_Lower_15thAnniv_RuffledDress_Garter",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_06\\03_Lower_15thAnniv_RuffledDress_Garter_mask.png",
+        "px": [
+          93,
+          520,
+          1150,
+          1999
+        ],
+        "box": [
+          260,
+          61,
+          1000,
+          751
+        ],
+        "pixels": 362097
+      },
+      {
+        "name": "04_Legwear_ThighHighBoots_PinkHeels",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_06\\04_Legwear_ThighHighBoots_PinkHeels_mask.png",
+        "px": [
+          339,
+          906,
+          793,
+          1868
+        ],
+        "box": [
+          453,
+          221,
+          934,
+          518
+        ],
+        "pixels": 159739
+      },
+      {
+        "name": "05_Prop_15Years_RainbowRibbons_Rose",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_06\\05_Prop_15Years_RainbowRibbons_Rose_mask.png",
+        "px": [
+          238,
+          539,
+          1435,
+          1995
+        ],
+        "box": [
+          270,
+          155,
+          998,
+          937
+        ],
+        "pixels": 260384
+      }
+    ]
+  },
+  {
+    "id": "Rmiku2025_c01",
+    "psd": "Rmiku2025_c01.psd",
+    "src": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\HD_Originals\\Rmiku2025_c01_HD.jpg",
+    "source_url": "local_official_gsr_gallery:00_Raw_Source_Rmiku2025\\Rmiku2025_c01.jpg",
+    "width": 2000,
+    "height": 1640,
+    "native_hd_width": 800,
+    "native_hd_height": 656,
+    "old_width": 800,
+    "old_height": 656,
+    "has_native_alpha": false,
+    "upscaled_2x_clean": true,
+    "matting_method": "isnet-anime+birefnet-general+pymatting_decontamination+qa_refined",
+    "fg_coverage_pct": 42.12,
+    "char_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_c01\\Character_Full_Cutout_mask.png",
+    "bg_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_c01\\Background_Extracted_mask.png",
+    "qa_proof": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\qa_proofs\\Rmiku2025_c01_QA.png",
+    "psd_size_mb": 43.99,
+    "layer_hierarchy": [
+      "Costume_Parts/",
+      "Character_Full_Cutout",
+      "Background_Extracted",
+      "Original_HD"
+    ],
+    "parts": [
+      {
+        "name": "01_Head_ChibiTwintails",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_c01\\01_Head_ChibiTwintails_mask.png",
+        "px": [
+          57,
+          182,
+          1942,
+          1437
+        ],
+        "box": [
+          111,
+          28,
+          876,
+          971
+        ],
+        "pixels": 827720
+      },
+      {
+        "name": "02_Upper_WhiteCropTop",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_c01\\02_Upper_WhiteCropTop_mask.png",
+        "px": [
+          674,
+          778,
+          1214,
+          1268
+        ],
+        "box": [
+          474,
+          337,
+          773,
+          607
+        ],
+        "pixels": 98350
+      },
+      {
+        "name": "03_Lower_Skirt_Belt",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_c01\\03_Lower_Skirt_Belt_mask.png",
+        "px": [
+          679,
+          1074,
+          1367,
+          1446
+        ],
+        "box": [
+          655,
+          340,
+          882,
+          684
+        ],
+        "pixels": 62262
+      },
+      {
+        "name": "04_Legwear_WhiteBoots",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_c01\\04_Legwear_WhiteBoots_mask.png",
+        "px": [
+          799,
+          1155,
+          1170,
+          1492
+        ],
+        "box": [
+          704,
+          400,
+          910,
+          585
+        ],
+        "pixels": 62902
+      },
+      {
+        "name": "05_Prop_GSRMegaphone_BearMascots",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_c01\\05_Prop_GSRMegaphone_BearMascots_mask.png",
+        "px": [
+          62,
+          243,
+          1003,
+          1484
+        ],
+        "box": [
+          148,
+          31,
+          905,
+          502
+        ],
+        "pixels": 338566
+      }
+    ]
+  },
+  {
+    "id": "Rmiku2025_rd0",
+    "psd": "Rmiku2025_rd0.psd",
+    "src": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\HD_Originals\\Rmiku2025_rd0_HD.jpg",
+    "source_url": "https://cdn.donmai.us/original/a1/6a/a16a5c5a68476749d969d8a2152c3516.jpg",
+    "width": 1771,
+    "height": 3052,
+    "native_hd_width": 1771,
+    "native_hd_height": 3052,
+    "old_width": 464,
+    "old_height": 800,
+    "has_native_alpha": false,
+    "upscaled_2x_clean": false,
+    "matting_method": "isnet-anime+birefnet-general+pymatting_decontamination+qa_refined",
+    "fg_coverage_pct": 81.9,
+    "char_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd0\\Character_Full_Cutout_mask.png",
+    "bg_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd0\\Background_Extracted_mask.png",
+    "qa_proof": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\qa_proofs\\Rmiku2025_rd0_QA.png",
+    "psd_size_mb": 61.59,
+    "layer_hierarchy": [
+      "Costume_Parts/",
+      "Character_Full_Cutout",
+      "Background_Extracted",
+      "Original_HD"
+    ],
+    "parts": [
+      {
+        "name": "01_Head_Twintails_RedScrunchie",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd0\\01_Head_Twintails_RedScrunchie_mask.png",
+        "px": [
+          0,
+          0,
+          1770,
+          2107
+        ],
+        "box": [
+          0,
+          0,
+          690,
+          999
+        ],
+        "pixels": 1247035
+      },
+      {
+        "name": "02_Upper_CropTop_CollarTie_DetachedSleeve",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd0\\02_Upper_CropTop_CollarTie_DetachedSleeve_mask.png",
+        "px": [
+          0,
+          252,
+          1686,
+          2442
+        ],
+        "box": [
+          83,
+          0,
+          800,
+          952
+        ],
+        "pixels": 1530115
+      },
+      {
+        "name": "03_Lower_WhiteShorts_FlapSkirt_ChainBelt",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd0\\03_Lower_WhiteShorts_FlapSkirt_ChainBelt_mask.png",
+        "px": [
+          0,
+          852,
+          1770,
+          3051
+        ],
+        "box": [
+          279,
+          0,
+          1000,
+          999
+        ],
+        "pixels": 1570613
+      },
+      {
+        "name": "04_Prop_HipHandcuffs",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd0\\04_Prop_HipHandcuffs_mask.png",
+        "px": [
+          842,
+          2400,
+          1218,
+          2967
+        ],
+        "box": [
+          786,
+          475,
+          972,
+          688
+        ],
+        "pixels": 90893
+      }
+    ]
+  },
+  {
+    "id": "Rmiku2025_rd1",
+    "psd": "Rmiku2025_rd1.psd",
+    "src": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\HD_Originals\\Rmiku2025_rd1_HD.jpg",
+    "source_url": "https://cdn.donmai.us/original/1a/44/1a446bee17f7a2a88fda99d5a75e1962.jpg",
+    "width": 1771,
+    "height": 2712,
+    "native_hd_width": 1771,
+    "native_hd_height": 2712,
+    "old_width": 522,
+    "old_height": 800,
+    "has_native_alpha": false,
+    "upscaled_2x_clean": false,
+    "matting_method": "isnet-anime+birefnet-general+pymatting_decontamination+qa_refined",
+    "fg_coverage_pct": 74.24,
+    "char_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd1\\Character_Full_Cutout_mask.png",
+    "bg_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd1\\Background_Extracted_mask.png",
+    "qa_proof": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\qa_proofs\\Rmiku2025_rd1_QA.png",
+    "psd_size_mb": 80.41,
+    "layer_hierarchy": [
+      "Costume_Parts/",
+      "Character_Full_Cutout",
+      "Background_Extracted",
+      "Original_HD"
+    ],
+    "parts": [
+      {
+        "name": "01_Head_Twintails_CloudHairpin",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd1\\01_Head_Twintails_CloudHairpin_mask.png",
+        "px": [
+          0,
+          0,
+          1770,
+          2711
+        ],
+        "box": [
+          0,
+          0,
+          1000,
+          999
+        ],
+        "pixels": 1052297
+      },
+      {
+        "name": "02_Upper_OpenJacket_Harness_Necktie",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd1\\02_Upper_OpenJacket_Harness_Necktie_mask.png",
+        "px": [
+          227,
+          576,
+          1319,
+          2205
+        ],
+        "box": [
+          212,
+          128,
+          813,
+          745
+        ],
+        "pixels": 662708
+      },
+      {
+        "name": "03_Lower_PleatedSkirt_Sash",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd1\\03_Lower_PleatedSkirt_Sash_mask.png",
+        "px": [
+          437,
+          1106,
+          1413,
+          1911
+        ],
+        "box": [
+          408,
+          247,
+          705,
+          798
+        ],
+        "pixels": 202684
+      },
+      {
+        "name": "04_Legwear_PolkaStockings_WhiteBoots",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd1\\04_Legwear_PolkaStockings_WhiteBoots_mask.png",
+        "px": [
+          0,
+          478,
+          1770,
+          2711
+        ],
+        "box": [
+          176,
+          0,
+          1000,
+          999
+        ],
+        "pixels": 946734
+      },
+      {
+        "name": "05_Prop_WhiteBlade_SparkPlug",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd1\\05_Prop_WhiteBlade_SparkPlug_mask.png",
+        "px": [
+          0,
+          394,
+          1440,
+          2307
+        ],
+        "box": [
+          145,
+          0,
+          851,
+          813
+        ],
+        "pixels": 329438
+      },
+      {
+        "name": "06_Mascot_PinkBearPlushes",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd1\\06_Mascot_PinkBearPlushes_mask.png",
+        "px": [
+          0,
+          1070,
+          1770,
+          2398
+        ],
+        "box": [
+          395,
+          0,
+          884,
+          999
+        ],
+        "pixels": 396217
+      }
+    ]
+  },
+  {
+    "id": "Rmiku2025_rd2",
+    "psd": "Rmiku2025_rd2.psd",
+    "src": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\HD_Originals\\Rmiku2025_rd2_HD.jpg",
+    "source_url": "local_official_gsr_gallery:00_Raw_Source_Rmiku2025\\Rmiku2025_rd2.jpg",
+    "width": 1400,
+    "height": 2000,
+    "native_hd_width": 560,
+    "native_hd_height": 800,
+    "old_width": 560,
+    "old_height": 800,
+    "has_native_alpha": false,
+    "upscaled_2x_clean": true,
+    "matting_method": "isnet-anime+birefnet-general+pymatting_decontamination+qa_refined",
+    "fg_coverage_pct": 76.39,
+    "char_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd2\\Character_Full_Cutout_mask.png",
+    "bg_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd2\\Background_Extracted_mask.png",
+    "qa_proof": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\qa_proofs\\Rmiku2025_rd2_QA.png",
+    "psd_size_mb": 61.46,
+    "layer_hierarchy": [
+      "Costume_Parts/",
+      "Character_Full_Cutout",
+      "Background_Extracted",
+      "Original_HD"
+    ],
+    "parts": [
+      {
+        "name": "01_Head_Miku_Len_Rin_Headwear",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd2\\01_Head_Miku_Len_Rin_Headwear_mask.png",
+        "px": [
+          0,
+          0,
+          1399,
+          1882
+        ],
+        "box": [
+          0,
+          0,
+          941,
+          999
+        ],
+        "pixels": 914575
+      },
+      {
+        "name": "02_Upper_RacingJackets_MikuTop",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd2\\02_Upper_RacingJackets_MikuTop_mask.png",
+        "px": [
+          16,
+          23,
+          1396,
+          1818
+        ],
+        "box": [
+          12,
+          11,
+          909,
+          997
+        ],
+        "pixels": 686506
+      },
+      {
+        "name": "03_Lower_Belts_RacingTrousers",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd2\\03_Lower_Belts_RacingTrousers_mask.png",
+        "px": [
+          0,
+          630,
+          1399,
+          1999
+        ],
+        "box": [
+          315,
+          0,
+          1000,
+          999
+        ],
+        "pixels": 458481
+      },
+      {
+        "name": "04_Footwear_Sneakers",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd2\\04_Footwear_Sneakers_mask.png",
+        "px": [
+          230,
+          1632,
+          1110,
+          1999
+        ],
+        "box": [
+          816,
+          164,
+          1000,
+          793
+        ],
+        "pixels": 33041
+      },
+      {
+        "name": "05_Prop_RacingHelmet",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd2\\05_Prop_RacingHelmet_mask.png",
+        "px": [
+          689,
+          1221,
+          989,
+          1569
+        ],
+        "box": [
+          610,
+          492,
+          784,
+          706
+        ],
+        "pixels": 63342
+      }
+    ]
+  },
+  {
+    "id": "Rmiku2025_rd3",
+    "psd": "Rmiku2025_rd3.psd",
+    "src": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\HD_Originals\\Rmiku2025_rd3_HD.jpg",
+    "source_url": "https://cdn.donmai.us/original/3d/62/3d6209af1f41c5dca21d048e39dd672a.jpg",
+    "width": 2313,
+    "height": 3178,
+    "native_hd_width": 2313,
+    "native_hd_height": 3178,
+    "old_width": 582,
+    "old_height": 800,
+    "has_native_alpha": false,
+    "upscaled_2x_clean": false,
+    "matting_method": "isnet-anime+birefnet-general+pymatting_decontamination+qa_refined",
+    "fg_coverage_pct": 77.84,
+    "char_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd3\\Character_Full_Cutout_mask.png",
+    "bg_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd3\\Background_Extracted_mask.png",
+    "qa_proof": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\qa_proofs\\Rmiku2025_rd3_QA.png",
+    "psd_size_mb": 80.05,
+    "layer_hierarchy": [
+      "Costume_Parts/",
+      "Character_Full_Cutout",
+      "Background_Extracted",
+      "Original_HD"
+    ],
+    "parts": [
+      {
+        "name": "01_Head_FlowerSunglasses_XMikuLukaClips",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd3\\01_Head_FlowerSunglasses_XMikuLukaClips_mask.png",
+        "px": [
+          0,
+          0,
+          2312,
+          2890
+        ],
+        "box": [
+          0,
+          0,
+          909,
+          1000
+        ],
+        "pixels": 1857002
+      },
+      {
+        "name": "02_Upper_SummerSwimTop_Bandeau_Choker",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd3\\02_Upper_SummerSwimTop_Bandeau_Choker_mask.png",
+        "px": [
+          0,
+          514,
+          2312,
+          2539
+        ],
+        "box": [
+          162,
+          0,
+          799,
+          1000
+        ],
+        "pixels": 1525379
+      },
+      {
+        "name": "03_Lower_BeachSkirt_Shorts_StuddedBelt",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd3\\03_Lower_BeachSkirt_Shorts_StuddedBelt_mask.png",
+        "px": [
+          0,
+          2010,
+          2266,
+          3177
+        ],
+        "box": [
+          632,
+          0,
+          1000,
+          980
+        ],
+        "pixels": 1210104
+      },
+      {
+        "name": "04_Prop_BearKeychain_CrossbodyBag_Parasol",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd3\\04_Prop_BearKeychain_CrossbodyBag_Parasol_mask.png",
+        "px": [
+          0,
+          0,
+          2312,
+          3177
+        ],
+        "box": [
+          0,
+          0,
+          1000,
+          1000
+        ],
+        "pixels": 1184444
+      }
+    ]
+  },
+  {
+    "id": "Rmiku2025_rd4",
+    "psd": "Rmiku2025_rd4.psd",
+    "src": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\HD_Originals\\Rmiku2025_rd4_HD.jpg",
+    "source_url": "local_official_gsr_gallery:00_Raw_Source_Rmiku2025\\Rmiku2025_rd4.jpg",
+    "width": 1410,
+    "height": 2000,
+    "native_hd_width": 564,
+    "native_hd_height": 800,
+    "old_width": 564,
+    "old_height": 800,
+    "has_native_alpha": false,
+    "upscaled_2x_clean": true,
+    "matting_method": "isnet-anime+birefnet-general+pymatting_decontamination+qa_refined",
+    "fg_coverage_pct": 79.18,
+    "char_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd4\\Character_Full_Cutout_mask.png",
+    "bg_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd4\\Background_Extracted_mask.png",
+    "qa_proof": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\qa_proofs\\Rmiku2025_rd4_QA.png",
+    "psd_size_mb": 51.97,
+    "layer_hierarchy": [
+      "Costume_Parts/",
+      "Character_Full_Cutout",
+      "Background_Extracted",
+      "Original_HD"
+    ],
+    "parts": [
+      {
+        "name": "01_Head_Twintails_Braid",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd4\\01_Head_Twintails_Braid_mask.png",
+        "px": [
+          0,
+          589,
+          1409,
+          1999
+        ],
+        "box": [
+          294,
+          0,
+          1000,
+          999
+        ],
+        "pixels": 661997
+      },
+      {
+        "name": "02_Upper_WhiteLaceBodice_RedRibbon",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd4\\02_Upper_WhiteLaceBodice_RedRibbon_mask.png",
+        "px": [
+          194,
+          735,
+          1397,
+          1985
+        ],
+        "box": [
+          368,
+          138,
+          992,
+          991
+        ],
+        "pixels": 520048
+      },
+      {
+        "name": "03_Lower_RuffledLaceSkirt_GarterTrim",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd4\\03_Lower_RuffledLaceSkirt_GarterTrim_mask.png",
+        "px": [
+          0,
+          374,
+          1409,
+          1286
+        ],
+        "box": [
+          187,
+          0,
+          643,
+          999
+        ],
+        "pixels": 521472
+      },
+      {
+        "name": "04_Footwear_WhiteLaceUpBoots",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd4\\04_Footwear_WhiteLaceUpBoots_mask.png",
+        "px": [
+          14,
+          38,
+          1371,
+          705
+        ],
+        "box": [
+          19,
+          10,
+          352,
+          972
+        ],
+        "pixels": 288511
+      },
+      {
+        "name": "05_Prop_RedBearMascot_Rose_Ribbon",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd4\\05_Prop_RedBearMascot_Rose_Ribbon_mask.png",
+        "px": [
+          0,
+          41,
+          1337,
+          1999
+        ],
+        "box": [
+          20,
+          0,
+          1000,
+          948
+        ],
+        "pixels": 264566
+      }
+    ]
+  },
+  {
+    "id": "Rmiku2025_rd5",
+    "psd": "Rmiku2025_rd5.psd",
+    "src": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\HD_Originals\\Rmiku2025_rd5_HD.jpg",
+    "source_url": "local_official_gsr_gallery:00_Raw_Source_Rmiku2025\\Rmiku2025_rd5.jpg",
+    "width": 1645,
+    "height": 2000,
+    "native_hd_width": 658,
+    "native_hd_height": 800,
+    "old_width": 658,
+    "old_height": 800,
+    "has_native_alpha": false,
+    "upscaled_2x_clean": true,
+    "matting_method": "isnet-anime+birefnet-general+pymatting_decontamination+qa_refined",
+    "fg_coverage_pct": 85.65,
+    "char_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd5\\Character_Full_Cutout_mask.png",
+    "bg_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd5\\Background_Extracted_mask.png",
+    "qa_proof": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\qa_proofs\\Rmiku2025_rd5_QA.png",
+    "psd_size_mb": 60.89,
+    "layer_hierarchy": [
+      "Costume_Parts/",
+      "Character_Full_Cutout",
+      "Background_Extracted",
+      "Original_HD"
+    ],
+    "parts": [
+      {
+        "name": "01_Head_Miku_Kaito_Headwear",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd5\\01_Head_Miku_Kaito_Headwear_mask.png",
+        "px": [
+          0,
+          0,
+          1431,
+          1410
+        ],
+        "box": [
+          0,
+          0,
+          705,
+          870
+        ],
+        "pixels": 633169
+      },
+      {
+        "name": "02_Upper_PuffySleeveTop_BlackTee_Armband",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd5\\02_Upper_PuffySleeveTop_BlackTee_Armband_mask.png",
+        "px": [
+          119,
+          581,
+          1644,
+          1593
+        ],
+        "box": [
+          290,
+          72,
+          796,
+          999
+        ],
+        "pixels": 830441
+      },
+      {
+        "name": "03_Lower_Shorts_Belt_WorkPants",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd5\\03_Lower_Shorts_Belt_WorkPants_mask.png",
+        "px": [
+          0,
+          1231,
+          1644,
+          1999
+        ],
+        "box": [
+          616,
+          0,
+          1000,
+          999
+        ],
+        "pixels": 409420
+      },
+      {
+        "name": "04_Legwear_PolkaDotStockings_Boots",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd5\\04_Legwear_PolkaDotStockings_Boots_mask.png",
+        "px": [
+          0,
+          1265,
+          806,
+          1999
+        ],
+        "box": [
+          632,
+          0,
+          1000,
+          490
+        ],
+        "pixels": 422039
+      },
+      {
+        "name": "05_Prop_CryptonImpactWrench_TireStack",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd5\\05_Prop_CryptonImpactWrench_TireStack_mask.png",
+        "px": [
+          0,
+          0,
+          966,
+          1999
+        ],
+        "box": [
+          0,
+          0,
+          1000,
+          587
+        ],
+        "pixels": 542527
+      }
+    ]
+  },
+  {
+    "id": "Rmiku2025_rd6",
+    "psd": "Rmiku2025_rd6.psd",
+    "src": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\HD_Originals\\Rmiku2025_rd6_HD.jpg",
+    "source_url": "https://cdn.donmai.us/original/ed/9c/ed9c77ac07373ac536b73fc4e832159f.jpg",
+    "width": 2069,
+    "height": 2883,
+    "native_hd_width": 2069,
+    "native_hd_height": 2883,
+    "old_width": 574,
+    "old_height": 800,
+    "has_native_alpha": false,
+    "upscaled_2x_clean": false,
+    "matting_method": "isnet-anime+birefnet-general+pymatting_decontamination+qa_refined",
+    "fg_coverage_pct": 76.77,
+    "char_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd6\\Character_Full_Cutout_mask.png",
+    "bg_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd6\\Background_Extracted_mask.png",
+    "qa_proof": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\qa_proofs\\Rmiku2025_rd6_QA.png",
+    "psd_size_mb": 70.8,
+    "layer_hierarchy": [
+      "Costume_Parts/",
+      "Character_Full_Cutout",
+      "Background_Extracted",
+      "Original_HD"
+    ],
+    "parts": [
+      {
+        "name": "01_Head_Miku_Meiko_BoomHeadset",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd6\\01_Head_Miku_Meiko_BoomHeadset_mask.png",
+        "px": [
+          0,
+          0,
+          2068,
+          2412
+        ],
+        "box": [
+          0,
+          0,
+          837,
+          1000
+        ],
+        "pixels": 1686697
+      },
+      {
+        "name": "02_Upper_Bandeau_BlackLongSleeveTop_Armband",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd6\\02_Upper_Bandeau_BlackLongSleeveTop_Armband_mask.png",
+        "px": [
+          0,
+          209,
+          1999,
+          2585
+        ],
+        "box": [
+          72,
+          0,
+          897,
+          966
+        ],
+        "pixels": 1610779
+      },
+      {
+        "name": "03_Lower_RacingShorts_DenimShorts_UtilityBelt",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd6\\03_Lower_RacingShorts_DenimShorts_UtilityBelt_mask.png",
+        "px": [
+          0,
+          1210,
+          1641,
+          2882
+        ],
+        "box": [
+          420,
+          0,
+          1000,
+          793
+        ],
+        "pixels": 961284
+      },
+      {
+        "name": "04_Prop_MechanicalPitArms_SignPole",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd6\\04_Prop_MechanicalPitArms_SignPole_mask.png",
+        "px": [
+          0,
+          846,
+          2068,
+          2882
+        ],
+        "box": [
+          293,
+          0,
+          1000,
+          1000
+        ],
+        "pixels": 347688
+      }
+    ]
+  },
+  {
+    "id": "Rmiku2025_rd7",
+    "psd": "Rmiku2025_rd7.psd",
+    "src": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\HD_Originals\\Rmiku2025_rd7_HD.jpg",
+    "source_url": "https://cdn.donmai.us/original/42/db/42db068403d21c40d3629b506ae7c780.jpg",
+    "width": 2296,
+    "height": 3284,
+    "native_hd_width": 2296,
+    "native_hd_height": 3284,
+    "old_width": 560,
+    "old_height": 800,
+    "has_native_alpha": false,
+    "upscaled_2x_clean": false,
+    "matting_method": "isnet-anime+birefnet-general+pymatting_decontamination+qa_refined",
+    "fg_coverage_pct": 78.13,
+    "char_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd7\\Character_Full_Cutout_mask.png",
+    "bg_mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd7\\Background_Extracted_mask.png",
+    "qa_proof": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\qa_proofs\\Rmiku2025_rd7_QA.png",
+    "psd_size_mb": 90.75,
+    "layer_hierarchy": [
+      "Costume_Parts/",
+      "Character_Full_Cutout",
+      "Background_Extracted",
+      "Original_HD"
+    ],
+    "parts": [
+      {
+        "name": "01_Head_Twintails_HeadAccessories",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd7\\01_Head_Twintails_HeadAccessories_mask.png",
+        "px": [
+          0,
+          0,
+          2295,
+          2672
+        ],
+        "box": [
+          0,
+          0,
+          814,
+          1000
+        ],
+        "pixels": 1524135
+      },
+      {
+        "name": "02_Upper_OpenHoodedJacket_CropTop_Necktie",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd7\\02_Upper_OpenHoodedJacket_CropTop_Necktie_mask.png",
+        "px": [
+          124,
+          870,
+          1597,
+          2603
+        ],
+        "box": [
+          265,
+          54,
+          793,
+          696
+        ],
+        "pixels": 1578012
+      },
+      {
+        "name": "03_Lower_WhiteShorts_BuckleBelt",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd7\\03_Lower_WhiteShorts_BuckleBelt_mask.png",
+        "px": [
+          231,
+          2513,
+          2295,
+          3283
+        ],
+        "box": [
+          765,
+          101,
+          1000,
+          1000
+        ],
+        "pixels": 630128
+      },
+      {
+        "name": "04_Prop_LongBlackGloves_Sleeve",
+        "mask_type": "non_destructive_photoshop_layer_mask",
+        "mask_path": "E:\\RoboMaster-GoodSmilingRacing-image\\03_PS_Layered_Costumes\\masks\\Rmiku2025_rd7\\04_Prop_LongBlackGloves_Sleeve_mask.png",
+        "px": [
+          0,
+          0,
+          2279,
+          3283
+        ],
+        "box": [
+          0,
+          0,
+          1000,
+          993
+        ],
+        "pixels": 2196295
+      }
+    ]
+  }
+]

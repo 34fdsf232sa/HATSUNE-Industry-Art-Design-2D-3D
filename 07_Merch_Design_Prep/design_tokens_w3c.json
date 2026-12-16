@@ -1,0 +1,1619 @@
+{
+  "$description": "RoboMaster x GOODSMILE RACING (Racing Miku) Master Design Tokens (W3C DTCG format for Figma Tokens Studio & Web Sync)",
+  "color": {
+    "robomaster_gsr_fusion": {
+      "$description": "RoboMaster x GSR Merch Core Fusion — RoboMaster × GSR 聯名周邊核心主色組",
+      "fusion_miku_teal_2025": {
+        "$type": "color",
+        "$value": "#26A197",
+        "$description": "GSR Miku Teal 2025 (2025 初音青綠主色) | Role: primary_brand | CMYK approx: 76/0/6/37 | 主視覺底色、應援主調、與碳黑裝甲形成高辨識度對比",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              38,
+              161,
+              151
+            ],
+            "cmyk_approx": [
+              76,
+              0,
+              6,
+              37
+            ],
+            "source": "02_Recent4Years_ColorArchive/2025"
+          }
+        }
+      },
+      "fusion_neon_magenta_2025": {
+        "$type": "color",
+        "$value": "#FC036E",
+        "$description": "GSR Cheer Magenta 2025 (2025 街頭應援桃紅) | Role: primary_accent | CMYK approx: 0/99/56/1 | 潑漆撞色高光、徽章描邊、潮牌印花視覺焦點",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              252,
+              3,
+              110
+            ],
+            "cmyk_approx": [
+              0,
+              99,
+              56,
+              1
+            ],
+            "source": "02_Recent4Years_ColorArchive/2025"
+          }
+        }
+      },
+      "fusion_rm_red_alliance": {
+        "$type": "color",
+        "$value": "#FF2A3C",
+        "$description": "RoboMaster Red Alliance (RM 紅方陣營裝甲紅) | Role: alliance_red | CMYK approx: 0/84/76/0 | 紅方機器人裝甲燈條、紅隊戰袍版本、警告標示",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              255,
+              42,
+              60
+            ],
+            "cmyk_approx": [
+              0,
+              84,
+              76,
+              0
+            ],
+            "source": "RoboMaster Official Accent"
+          }
+        }
+      },
+      "fusion_rm_blue_alliance": {
+        "$type": "color",
+        "$value": "#00A8FF",
+        "$description": "RoboMaster Blue Alliance (RM 藍方陣營裝甲藍) | Role: alliance_blue | CMYK approx: 100/34/0/0 | 藍方機器人裝甲燈條、藍隊戰袍版本、賽博 HUD 導引線",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              0,
+              168,
+              255
+            ],
+            "cmyk_approx": [
+              100,
+              34,
+              0,
+              0
+            ],
+            "source": "RoboMaster Official Accent"
+          }
+        }
+      },
+      "fusion_arena_carbon": {
+        "$type": "color",
+        "$value": "#10141C",
+        "$description": "RM Arena Carbon Black (賽場碳纖深黑) | Role: neutral_dark | CMYK approx: 43/29/0/89 | AVIREX 隊服底色、滑鼠墊主背景、裝甲貼紙碳纖基底",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              16,
+              20,
+              28
+            ],
+            "cmyk_approx": [
+              43,
+              29,
+              0,
+              89
+            ],
+            "source": "RoboMaster Official Accent"
+          }
+        }
+      },
+      "fusion_gsr_pure_white": {
+        "$type": "color",
+        "$value": "#FCFCFC",
+        "$description": "GSR Racing White (GSR 賽車純白) | Role: neutral_light | CMYK approx: 0/0/0/1 | 車手服基底、反白文字、壓克力白墨視覺留白",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              252,
+              252,
+              252
+            ],
+            "cmyk_approx": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "source": "04_GSR_Official_Racing_Suits"
+          }
+        }
+      },
+      "fusion_hud_cyan": {
+        "$type": "color",
+        "$value": "#00E5FF",
+        "$description": "RM Tactical HUD Cyan (RM 戰術光學青) | Role: tech_accent | CMYK approx: 100/10/0/0 | 機甲標線、雷射瞄準刻度、夜光/反光油墨建議色",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              0,
+              229,
+              255
+            ],
+            "cmyk_approx": [
+              100,
+              10,
+              0,
+              0
+            ],
+            "source": "RoboMaster Official Accent"
+          }
+        }
+      },
+      "fusion_caution_amber": {
+        "$type": "color",
+        "$value": "#FFB800",
+        "$description": "RM Pit Caution Amber (維修區警示琥珀黃) | Role: warning_accent | CMYK approx: 0/28/100/0 | 維修區斜紋警示帶、電容能量條、賽道編號強調",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              255,
+              184,
+              0
+            ],
+            "cmyk_approx": [
+              0,
+              28,
+              100,
+              0
+            ],
+            "source": "RoboMaster Official Accent"
+          }
+        }
+      }
+    },
+    "robomaster_accents": {
+      "$description": "RoboMaster Arena & Armor Accents — RoboMaster 賽場與裝甲系統輔助色",
+      "rm_red_core": {
+        "$type": "color",
+        "$value": "#E5243B",
+        "$description": "RM Red Core (RM 核心紅) | Role: alliance_red_print | CMYK approx: 0/84/74/10 | 印刷 CMYK 友善版紅方主色（避免過曝溢色）",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              229,
+              36,
+              59
+            ],
+            "cmyk_approx": [
+              0,
+              84,
+              74,
+              10
+            ],
+            "source": "RoboMaster Official Accent"
+          }
+        }
+      },
+      "rm_blue_core": {
+        "$type": "color",
+        "$value": "#0078FF",
+        "$description": "RM Blue Core (RM 核心藍) | Role: alliance_blue_print | CMYK approx: 100/53/0/0 | 印刷 CMYK 友善版藍方主色",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              0,
+              120,
+              255
+            ],
+            "cmyk_approx": [
+              100,
+              53,
+              0,
+              0
+            ],
+            "source": "RoboMaster Official Accent"
+          }
+        }
+      },
+      "rm_chassis_gunmetal": {
+        "$type": "color",
+        "$value": "#232B38",
+        "$description": "RM Chassis Gunmetal (機甲底盤槍灰) | Role: neutral_surface | CMYK approx: 38/23/0/78 | 結構分塊、科技感背景網格、卡片容器底色",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              35,
+              43,
+              56
+            ],
+            "cmyk_approx": [
+              38,
+              23,
+              0,
+              78
+            ],
+            "source": "RoboMaster Official Accent"
+          }
+        }
+      },
+      "rm_armor_slate": {
+        "$type": "color",
+        "$value": "#4A5C6D",
+        "$description": "RM Armor Slate (裝甲中灰) | Role: neutral_mid | CMYK approx: 32/16/0/57 | 與 2025 Miku 輔色完全吻合的工業石板灰，極適合連接二次元與硬核機甲",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              74,
+              92,
+              109
+            ],
+            "cmyk_approx": [
+              32,
+              16,
+              0,
+              57
+            ],
+            "source": "02_Recent4Years_ColorArchive/2025 + RM"
+          }
+        }
+      },
+      "rm_alloy_silver": {
+        "$type": "color",
+        "$value": "#CBD5E1",
+        "$description": "RM Alloy Silver (鋁合金銀灰) | Role: neutral_metallic | CMYK approx: 10/5/0/12 | 金屬拉絲、CNC 結構線、刺繡銀線參考",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              203,
+              213,
+              225
+            ],
+            "cmyk_approx": [
+              10,
+              5,
+              0,
+              12
+            ],
+            "source": "RoboMaster Official Accent"
+          }
+        }
+      },
+      "rm_energy_violet": {
+        "$type": "color",
+        "$value": "#7C3AED",
+        "$description": "RM Energy Rune Violet (大能量機關紫) | Role: special_accent | CMYK approx: 48/76/0/7 | 能量機關激活狀態、限定版電鍍/雷射貼紙點綴",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              124,
+              58,
+              237
+            ],
+            "cmyk_approx": [
+              48,
+              76,
+              0,
+              7
+            ],
+            "source": "RoboMaster Official Accent"
+          }
+        }
+      }
+    },
+    "gsr_team_official": {
+      "$description": "GSR Official Suit & AVIREX Teamwear — GSR 車隊官方賽車服與 AVIREX 隊服色組",
+      "gsr_smile_red": {
+        "$type": "color",
+        "$value": "#E60012",
+        "$description": "GSR Smile Emblem Red (GSR 笑臉徽章紅) | Role: brand_logo | CMYK approx: 0/100/92/10 | 胸口 GOODSMILE RACING 笑臉標準紅",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              230,
+              0,
+              18
+            ],
+            "cmyk_approx": [
+              0,
+              100,
+              92,
+              10
+            ],
+            "source": "04_GSR_Official_Racing_Suits"
+          }
+        }
+      },
+      "gsr_suit_navy": {
+        "$type": "color",
+        "$value": "#16243B",
+        "$description": "GSR FIA Suit Navy (FIA 賽車服深海藍) | Role: apparel_accent | CMYK approx: 63/39/0/77 | 谷口/片岡車手服側身流線色塊與 2018 王者藍呼應",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              22,
+              36,
+              59
+            ],
+            "cmyk_approx": [
+              63,
+              39,
+              0,
+              77
+            ],
+            "source": "04_GSR_Official_Racing_Suits"
+          }
+        }
+      },
+      "gsr_avirex_olive": {
+        "$type": "color",
+        "$value": "#4B5340",
+        "$description": "AVIREX Tactical Olive (AVIREX 軍工橄欖綠) | Role: apparel_military | CMYK approx: 10/0/23/67 | MA-1 飛行夾克與維修站工裝褲配色",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              75,
+              83,
+              64
+            ],
+            "cmyk_approx": [
+              10,
+              0,
+              23,
+              67
+            ],
+            "source": "04_GSR_Official_Racing_Suits"
+          }
+        }
+      },
+      "gsr_avirex_charcoal": {
+        "$type": "color",
+        "$value": "#2B2F36",
+        "$description": "AVIREX Pit Charcoal (AVIREX 維修站炭灰) | Role: apparel_base | CMYK approx: 20/13/0/79 | 教練夾克與連帽衛衣高質感深灰基底",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              43,
+              47,
+              54
+            ],
+            "cmyk_approx": [
+              20,
+              13,
+              0,
+              79
+            ],
+            "source": "04_GSR_Official_Racing_Suits"
+          }
+        }
+      },
+      "gsr_miku_classic_teal": {
+        "$type": "color",
+        "$value": "#39C5BB",
+        "$description": "Miku Classic Cyan-Teal (初音經典蔥綠) | Role: brand_heritage | CMYK approx: 71/0/5/23 | 跨年度通用初音識別色，適合統一聯名標誌",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              57,
+              197,
+              187
+            ],
+            "cmyk_approx": [
+              71,
+              0,
+              5,
+              23
+            ],
+            "source": "Crypton / GSR Heritage"
+          }
+        }
+      }
+    },
+    "racing_miku_recent_4years": {
+      "$description": "Racing Miku Recent 4 Years (2022-2025) — 賽車初音近四年簽名色組 (2022–2025)",
+      "rmiku_2022_c1": {
+        "$type": "color",
+        "$value": "#A1E007",
+        "$description": "RMiku 2022 #1 (賽車初音 2022 簽名色 #1) | Role: primary | CMYK approx: 28/0/97/12 | neco (Dir: コヤマシゲト) — Tactical Techwear / Latex Bodysuit (机能风/乳胶紧身衣) (佔比 57.7%)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              161,
+              224,
+              7
+            ],
+            "cmyk_approx": [
+              28,
+              0,
+              97,
+              12
+            ],
+            "source": "02_Recent4Years_ColorArchive/2022"
+          }
+        }
+      },
+      "rmiku_2022_c2": {
+        "$type": "color",
+        "$value": "#1EC5D3",
+        "$description": "RMiku 2022 #2 (賽車初音 2022 簽名色 #2) | Role: secondary | CMYK approx: 86/7/0/17 | neco (Dir: コヤマシゲト) — Tactical Techwear / Latex Bodysuit (机能风/乳胶紧身衣) (佔比 37.5%)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              30,
+              197,
+              211
+            ],
+            "cmyk_approx": [
+              86,
+              7,
+              0,
+              17
+            ],
+            "source": "02_Recent4Years_ColorArchive/2022"
+          }
+        }
+      },
+      "rmiku_2022_c3": {
+        "$type": "color",
+        "$value": "#CCE841",
+        "$description": "RMiku 2022 #3 (賽車初音 2022 簽名色 #3) | Role: accent_1 | CMYK approx: 12/0/72/9 | neco (Dir: コヤマシゲト) — Tactical Techwear / Latex Bodysuit (机能风/乳胶紧身衣) (佔比 4.5%)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              204,
+              232,
+              65
+            ],
+            "cmyk_approx": [
+              12,
+              0,
+              72,
+              9
+            ],
+            "source": "02_Recent4Years_ColorArchive/2022"
+          }
+        }
+      },
+      "rmiku_2022_c4": {
+        "$type": "color",
+        "$value": "#94E69E",
+        "$description": "RMiku 2022 #4 (賽車初音 2022 簽名色 #4) | Role: accent_2 | CMYK approx: 36/0/31/10 | neco (Dir: コヤマシゲト) — Tactical Techwear / Latex Bodysuit (机能风/乳胶紧身衣) (佔比 2.1%)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              148,
+              230,
+              158
+            ],
+            "cmyk_approx": [
+              36,
+              0,
+              31,
+              10
+            ],
+            "source": "02_Recent4Years_ColorArchive/2022"
+          }
+        }
+      },
+      "rmiku_2023_c1": {
+        "$type": "color",
+        "$value": "#FB3F4B",
+        "$description": "RMiku 2023 #1 (賽車初音 2023 簽名色 #1) | Role: primary | CMYK approx: 0/75/70/2 | トリダモノ (Toridamono / Dir: コヤマシゲト) — Fantasy-Sporty / Seatbelt Motif (奇幻运动/安全带要素) (佔比 30.8%)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              251,
+              63,
+              75
+            ],
+            "cmyk_approx": [
+              0,
+              75,
+              70,
+              2
+            ],
+            "source": "02_Recent4Years_ColorArchive/2023"
+          }
+        }
+      },
+      "rmiku_2023_c2": {
+        "$type": "color",
+        "$value": "#FCFCFC",
+        "$description": "RMiku 2023 #2 (賽車初音 2023 簽名色 #2) | Role: secondary | CMYK approx: 0/0/0/1 | トリダモノ (Toridamono / Dir: コヤマシゲト) — Fantasy-Sporty / Seatbelt Motif (奇幻运动/安全带要素) (佔比 29.1%)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              252,
+              252,
+              252
+            ],
+            "cmyk_approx": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "source": "02_Recent4Years_ColorArchive/2023"
+          }
+        }
+      },
+      "rmiku_2023_c3": {
+        "$type": "color",
+        "$value": "#FADA85",
+        "$description": "RMiku 2023 #3 (賽車初音 2023 簽名色 #3) | Role: accent_1 | CMYK approx: 0/13/47/2 | トリダモノ (Toridamono / Dir: コヤマシゲト) — Fantasy-Sporty / Seatbelt Motif (奇幻运动/安全带要素) (佔比 32.4%)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              250,
+              218,
+              133
+            ],
+            "cmyk_approx": [
+              0,
+              13,
+              47,
+              2
+            ],
+            "source": "02_Recent4Years_ColorArchive/2023"
+          }
+        }
+      },
+      "rmiku_2023_c4": {
+        "$type": "color",
+        "$value": "#8B9283",
+        "$description": "RMiku 2023 #4 (賽車初音 2023 簽名色 #4) | Role: accent_2 | CMYK approx: 5/0/10/43 | トリダモノ (Toridamono / Dir: コヤマシゲト) — Fantasy-Sporty / Seatbelt Motif (奇幻运动/安全带要素) (佔比 8.9%)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              139,
+              146,
+              131
+            ],
+            "cmyk_approx": [
+              5,
+              0,
+              10,
+              43
+            ],
+            "source": "02_Recent4Years_ColorArchive/2023"
+          }
+        }
+      },
+      "rmiku_2024_c1": {
+        "$type": "color",
+        "$value": "#F32C7C",
+        "$description": "RMiku 2024 #1 (賽車初音 2024 簽名色 #1) | Role: primary | CMYK approx: 0/82/49/5 | モグモ (Mogumo / Dir: コヤマシゲト) — Racing Witch / Cyber-Magic (未来竞速魔女) (佔比 24.6%)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              243,
+              44,
+              124
+            ],
+            "cmyk_approx": [
+              0,
+              82,
+              49,
+              5
+            ],
+            "source": "02_Recent4Years_ColorArchive/2024"
+          }
+        }
+      },
+      "rmiku_2024_c2": {
+        "$type": "color",
+        "$value": "#85F6F4",
+        "$description": "RMiku 2024 #2 (賽車初音 2024 簽名色 #2) | Role: secondary | CMYK approx: 46/0/1/4 | モグモ (Mogumo / Dir: コヤマシゲト) — Racing Witch / Cyber-Magic (未来竞速魔女) (佔比 18.9%)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              133,
+              246,
+              244
+            ],
+            "cmyk_approx": [
+              46,
+              0,
+              1,
+              4
+            ],
+            "source": "02_Recent4Years_ColorArchive/2024"
+          }
+        }
+      },
+      "rmiku_2024_c3": {
+        "$type": "color",
+        "$value": "#4FEAE2",
+        "$description": "RMiku 2024 #3 (賽車初音 2024 簽名色 #3) | Role: accent_1 | CMYK approx: 66/0/3/8 | モグモ (Mogumo / Dir: コヤマシゲト) — Racing Witch / Cyber-Magic (未来竞速魔女) (佔比 17.7%)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              79,
+              234,
+              226
+            ],
+            "cmyk_approx": [
+              66,
+              0,
+              3,
+              8
+            ],
+            "source": "02_Recent4Years_ColorArchive/2024"
+          }
+        }
+      },
+      "rmiku_2024_c4": {
+        "$type": "color",
+        "$value": "#877CA7",
+        "$description": "RMiku 2024 #4 (賽車初音 2024 簽名色 #4) | Role: accent_2 | CMYK approx: 19/26/0/35 | モグモ (Mogumo / Dir: コヤマシゲト) — Racing Witch / Cyber-Magic (未来竞速魔女) (佔比 5.7%)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              135,
+              124,
+              167
+            ],
+            "cmyk_approx": [
+              19,
+              26,
+              0,
+              35
+            ],
+            "source": "02_Recent4Years_ColorArchive/2024"
+          }
+        }
+      },
+      "rmiku_2025_c1": {
+        "$type": "color",
+        "$value": "#26A197",
+        "$description": "RMiku 2025 #1 (賽車初音 2025 簽名色 #1) | Role: primary | CMYK approx: 76/0/6/37 | 望月けい (Kei Mochizuki / Dir: コヤマシゲト) — Streetwear Cheer / Paint-Splash (街头应援团/泼漆撞色) (佔比 48.0%)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              38,
+              161,
+              151
+            ],
+            "cmyk_approx": [
+              76,
+              0,
+              6,
+              37
+            ],
+            "source": "02_Recent4Years_ColorArchive/2025"
+          }
+        }
+      },
+      "rmiku_2025_c2": {
+        "$type": "color",
+        "$value": "#FC036E",
+        "$description": "RMiku 2025 #2 (賽車初音 2025 簽名色 #2) | Role: secondary | CMYK approx: 0/99/56/1 | 望月けい (Kei Mochizuki / Dir: コヤマシゲト) — Streetwear Cheer / Paint-Splash (街头应援团/泼漆撞色) (佔比 38.9%)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              252,
+              3,
+              110
+            ],
+            "cmyk_approx": [
+              0,
+              99,
+              56,
+              1
+            ],
+            "source": "02_Recent4Years_ColorArchive/2025"
+          }
+        }
+      },
+      "rmiku_2025_c3": {
+        "$type": "color",
+        "$value": "#4A5C6D",
+        "$description": "RMiku 2025 #3 (賽車初音 2025 簽名色 #3) | Role: accent_1 | CMYK approx: 32/16/0/57 | 望月けい (Kei Mochizuki / Dir: コヤマシゲト) — Streetwear Cheer / Paint-Splash (街头应援团/泼漆撞色) (佔比 5.3%)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              74,
+              92,
+              109
+            ],
+            "cmyk_approx": [
+              32,
+              16,
+              0,
+              57
+            ],
+            "source": "02_Recent4Years_ColorArchive/2025"
+          }
+        }
+      },
+      "rmiku_2025_c4": {
+        "$type": "color",
+        "$value": "#D7055F",
+        "$description": "RMiku 2025 #4 (賽車初音 2025 簽名色 #4) | Role: accent_2 | CMYK approx: 0/98/56/16 | 望月けい (Kei Mochizuki / Dir: コヤマシゲト) — Streetwear Cheer / Paint-Splash (街头应援团/泼漆撞色) (佔比 2.8%)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              215,
+              5,
+              95
+            ],
+            "cmyk_approx": [
+              0,
+              98,
+              56,
+              16
+            ],
+            "source": "02_Recent4Years_ColorArchive/2025"
+          }
+        }
+      }
+    },
+    "racing_miku_classic_archive": {
+      "$description": "Racing Miku Classic Highlights (2016 / 2018 / 2020) — 賽車初音經典重點年份色組 (2016 / 2018 / 2020)",
+      "rmiku_2016_c1": {
+        "$type": "color",
+        "$value": "#F94C20",
+        "$description": "RMiku 2016 #1 (賽車初音 2016 經典色 #1) | Role: primary | CMYK approx: 0/69/87/2 | 米山舞 (Mai Yoneyama / Dir: コヤマシゲト) — Phoenix / Flame Wing (不死鳥/烈焰飞翼) (佔比 18.0%)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              249,
+              76,
+              32
+            ],
+            "cmyk_approx": [
+              0,
+              69,
+              87,
+              2
+            ],
+            "source": "05_2016_2018_2020_ColorArchive/2016"
+          }
+        }
+      },
+      "rmiku_2016_c2": {
+        "$type": "color",
+        "$value": "#F8A62C",
+        "$description": "RMiku 2016 #2 (賽車初音 2016 經典色 #2) | Role: secondary | CMYK approx: 0/33/82/3 | 米山舞 (Mai Yoneyama / Dir: コヤマシゲト) — Phoenix / Flame Wing (不死鳥/烈焰飞翼) (佔比 16.8%)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              248,
+              166,
+              44
+            ],
+            "cmyk_approx": [
+              0,
+              33,
+              82,
+              3
+            ],
+            "source": "05_2016_2018_2020_ColorArchive/2016"
+          }
+        }
+      },
+      "rmiku_2016_c3": {
+        "$type": "color",
+        "$value": "#B8C078",
+        "$description": "RMiku 2016 #3 (賽車初音 2016 經典色 #3) | Role: accent_1 | CMYK approx: 4/0/38/25 | 米山舞 (Mai Yoneyama / Dir: コヤマシゲト) — Phoenix / Flame Wing (不死鳥/烈焰飞翼) (佔比 4.6%)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              184,
+              192,
+              120
+            ],
+            "cmyk_approx": [
+              4,
+              0,
+              38,
+              25
+            ],
+            "source": "05_2016_2018_2020_ColorArchive/2016"
+          }
+        }
+      },
+      "rmiku_2018_c1": {
+        "$type": "color",
+        "$value": "#FB0D70",
+        "$description": "RMiku 2018 #1 (賽車初音 2018 經典色 #1) | Role: primary | CMYK approx: 0/95/55/2 | かんざきひろ (Costume: kome100 / Dir: コヤマシゲト) — 10th Anniv Champion / Royal Idol (十周年王者偶像) (佔比 52.3%)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              251,
+              13,
+              112
+            ],
+            "cmyk_approx": [
+              0,
+              95,
+              55,
+              2
+            ],
+            "source": "05_2016_2018_2020_ColorArchive/2018"
+          }
+        }
+      },
+      "rmiku_2018_c2": {
+        "$type": "color",
+        "$value": "#FBC76B",
+        "$description": "RMiku 2018 #2 (賽車初音 2018 經典色 #2) | Role: secondary | CMYK approx: 0/21/57/2 | かんざきひろ (Costume: kome100 / Dir: コヤマシゲト) — 10th Anniv Champion / Royal Idol (十周年王者偶像) (佔比 40.9%)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              251,
+              199,
+              107
+            ],
+            "cmyk_approx": [
+              0,
+              21,
+              57,
+              2
+            ],
+            "source": "05_2016_2018_2020_ColorArchive/2018"
+          }
+        }
+      },
+      "rmiku_2018_c3": {
+        "$type": "color",
+        "$value": "#FBBA47",
+        "$description": "RMiku 2018 #3 (賽車初音 2018 經典色 #3) | Role: accent_1 | CMYK approx: 0/26/72/2 | かんざきひろ (Costume: kome100 / Dir: コヤマシゲト) — 10th Anniv Champion / Royal Idol (十周年王者偶像) (佔比 33.4%)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              251,
+              186,
+              71
+            ],
+            "cmyk_approx": [
+              0,
+              26,
+              72,
+              2
+            ],
+            "source": "05_2016_2018_2020_ColorArchive/2018"
+          }
+        }
+      },
+      "rmiku_2020_c1": {
+        "$type": "color",
+        "$value": "#EF102C",
+        "$description": "RMiku 2020 #1 (賽車初音 2020 經典色 #1) | Role: primary | CMYK approx: 0/93/82/6 | LEN[A-7] (Dir: コヤマシゲト) — Mecha-Boots Mechanic (机甲长靴机械师) (佔比 43.0%)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              239,
+              16,
+              44
+            ],
+            "cmyk_approx": [
+              0,
+              93,
+              82,
+              6
+            ],
+            "source": "05_2016_2018_2020_ColorArchive/2020"
+          }
+        }
+      },
+      "rmiku_2020_c2": {
+        "$type": "color",
+        "$value": "#6849C0",
+        "$description": "RMiku 2020 #2 (賽車初音 2020 經典色 #2) | Role: secondary | CMYK approx: 46/62/0/25 | LEN[A-7] (Dir: コヤマシゲト) — Mecha-Boots Mechanic (机甲长靴机械师) (佔比 42.8%)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              104,
+              73,
+              192
+            ],
+            "cmyk_approx": [
+              46,
+              62,
+              0,
+              25
+            ],
+            "source": "05_2016_2018_2020_ColorArchive/2020"
+          }
+        }
+      },
+      "rmiku_2020_c3": {
+        "$type": "color",
+        "$value": "#7F8EA0",
+        "$description": "RMiku 2020 #3 (賽車初音 2020 經典色 #3) | Role: accent_1 | CMYK approx: 21/11/0/37 | LEN[A-7] (Dir: コヤマシゲト) — Mecha-Boots Mechanic (机甲长靴机械师) (佔比 3.3%)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              127,
+              142,
+              160
+            ],
+            "cmyk_approx": [
+              21,
+              11,
+              0,
+              37
+            ],
+            "source": "05_2016_2018_2020_ColorArchive/2020"
+          }
+        }
+      }
+    },
+    "racing_miku_16years_timeline": {
+      "$description": "Racing Miku 16-Year Signature Timeline (2010-2025) — 賽車初音 16 屆歷代主輔色時間軸 (2010–2025)",
+      "hist_2010_primary": {
+        "$type": "color",
+        "$value": "#F99D0C",
+        "$description": "RMiku 2010 Primary (2010 歷代主色) | Role: historical_primary | CMYK approx: 0/37/95/2 | redjuice — Mechanical / Pit Crew (扳手机械风)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              249,
+              157,
+              12
+            ],
+            "cmyk_approx": [
+              0,
+              37,
+              95,
+              2
+            ],
+            "source": "01_Video_16Years_ThemeColors"
+          }
+        }
+      },
+      "hist_2010_secondary": {
+        "$type": "color",
+        "$value": "#F5DF3A",
+        "$description": "RMiku 2010 Secondary (2010 歷代輔色) | Role: historical_secondary | CMYK approx: 0/9/76/4 | redjuice — Mechanical / Pit Crew (扳手机械风)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              245,
+              223,
+              58
+            ],
+            "cmyk_approx": [
+              0,
+              9,
+              76,
+              4
+            ],
+            "source": "01_Video_16Years_ThemeColors"
+          }
+        }
+      },
+      "hist_2011_primary": {
+        "$type": "color",
+        "$value": "#06CDA9",
+        "$description": "RMiku 2011 Primary (2011 歷代主色) | Role: historical_primary | CMYK approx: 97/0/18/20 | 村上ゆいち (Yuichi Murakami) — Classic Racing Queen (经典赛车女郎)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              6,
+              205,
+              169
+            ],
+            "cmyk_approx": [
+              97,
+              0,
+              18,
+              20
+            ],
+            "source": "01_Video_16Years_ThemeColors"
+          }
+        }
+      },
+      "hist_2011_secondary": {
+        "$type": "color",
+        "$value": "#14588D",
+        "$description": "RMiku 2011 Secondary (2011 歷代輔色) | Role: historical_secondary | CMYK approx: 86/38/0/45 | 村上ゆいち (Yuichi Murakami) — Classic Racing Queen (经典赛车女郎)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              20,
+              88,
+              141
+            ],
+            "cmyk_approx": [
+              86,
+              38,
+              0,
+              45
+            ],
+            "source": "01_Video_16Years_ThemeColors"
+          }
+        }
+      },
+      "hist_2012_primary": {
+        "$type": "color",
+        "$value": "#569DE1",
+        "$description": "RMiku 2012 Primary (2012 歷代主色) | Role: historical_primary | CMYK approx: 62/30/0/12 | GAN — Futuristic Translucent RQ (未来感半透赛车女郎)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              86,
+              157,
+              225
+            ],
+            "cmyk_approx": [
+              62,
+              30,
+              0,
+              12
+            ],
+            "source": "01_Video_16Years_ThemeColors"
+          }
+        }
+      },
+      "hist_2012_secondary": {
+        "$type": "color",
+        "$value": "#66E5CF",
+        "$description": "RMiku 2012 Secondary (2012 歷代輔色) | Role: historical_secondary | CMYK approx: 55/0/10/10 | GAN — Futuristic Translucent RQ (未来感半透赛车女郎)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              102,
+              229,
+              207
+            ],
+            "cmyk_approx": [
+              55,
+              0,
+              10,
+              10
+            ],
+            "source": "01_Video_16Years_ThemeColors"
+          }
+        }
+      },
+      "hist_2013_primary": {
+        "$type": "color",
+        "$value": "#25C9D8",
+        "$description": "RMiku 2013 Primary (2013 歷代主色) | Role: historical_primary | CMYK approx: 83/7/0/15 | saitom (Costume: 島崎麻里) — Sleek Cyber Race Queen (流线赛博赛车服)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              37,
+              201,
+              216
+            ],
+            "cmyk_approx": [
+              83,
+              7,
+              0,
+              15
+            ],
+            "source": "01_Video_16Years_ThemeColors"
+          }
+        }
+      },
+      "hist_2013_secondary": {
+        "$type": "color",
+        "$value": "#7FE2E9",
+        "$description": "RMiku 2013 Secondary (2013 歷代輔色) | Role: historical_secondary | CMYK approx: 45/3/0/9 | saitom (Costume: 島崎麻里) — Sleek Cyber Race Queen (流线赛博赛车服)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              127,
+              226,
+              233
+            ],
+            "cmyk_approx": [
+              45,
+              3,
+              0,
+              9
+            ],
+            "source": "01_Video_16Years_ThemeColors"
+          }
+        }
+      },
+      "hist_2014_primary": {
+        "$type": "color",
+        "$value": "#1F90F6",
+        "$description": "RMiku 2014 Primary (2014 歷代主色) | Role: historical_primary | CMYK approx: 87/41/0/4 | おぐち (Costume: コヤマシゲト) — Aero Turbine Bodysuit (涡轮流体紧身衣)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              31,
+              144,
+              246
+            ],
+            "cmyk_approx": [
+              87,
+              41,
+              0,
+              4
+            ],
+            "source": "01_Video_16Years_ThemeColors"
+          }
+        }
+      },
+      "hist_2014_secondary": {
+        "$type": "color",
+        "$value": "#A7F2FA",
+        "$description": "RMiku 2014 Secondary (2014 歷代輔色) | Role: historical_secondary | CMYK approx: 33/3/0/2 | おぐち (Costume: コヤマシゲト) — Aero Turbine Bodysuit (涡轮流体紧身衣)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              167,
+              242,
+              250
+            ],
+            "cmyk_approx": [
+              33,
+              3,
+              0,
+              2
+            ],
+            "source": "01_Video_16Years_ThemeColors"
+          }
+        }
+      },
+      "hist_2015_primary": {
+        "$type": "color",
+        "$value": "#FBF4A4",
+        "$description": "RMiku 2015 Primary (2015 歷代主色) | Role: historical_primary | CMYK approx: 0/3/35/2 | タイキ (Taiki / Dir: コヤマシゲト) — Princess Knight (骑士公主风格)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              251,
+              244,
+              164
+            ],
+            "cmyk_approx": [
+              0,
+              3,
+              35,
+              2
+            ],
+            "source": "01_Video_16Years_ThemeColors"
+          }
+        }
+      },
+      "hist_2015_secondary": {
+        "$type": "color",
+        "$value": "#F0AC6D",
+        "$description": "RMiku 2015 Secondary (2015 歷代輔色) | Role: historical_secondary | CMYK approx: 0/28/55/6 | タイキ (Taiki / Dir: コヤマシゲト) — Princess Knight (骑士公主风格)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              240,
+              172,
+              109
+            ],
+            "cmyk_approx": [
+              0,
+              28,
+              55,
+              6
+            ],
+            "source": "01_Video_16Years_ThemeColors"
+          }
+        }
+      },
+      "hist_2016_primary": {
+        "$type": "color",
+        "$value": "#F94C20",
+        "$description": "RMiku 2016 Primary (2016 歷代主色) | Role: historical_primary | CMYK approx: 0/69/87/2 | 米山舞 (Mai Yoneyama / Dir: コヤマシゲト) — Phoenix / Flame Wing (烈焰飞翼)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              249,
+              76,
+              32
+            ],
+            "cmyk_approx": [
+              0,
+              69,
+              87,
+              2
+            ],
+            "source": "01_Video_16Years_ThemeColors"
+          }
+        }
+      },
+      "hist_2016_secondary": {
+        "$type": "color",
+        "$value": "#F8A62C",
+        "$description": "RMiku 2016 Secondary (2016 歷代輔色) | Role: historical_secondary | CMYK approx: 0/33/82/3 | 米山舞 (Mai Yoneyama / Dir: コヤマシゲト) — Phoenix / Flame Wing (烈焰飞翼)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              248,
+              166,
+              44
+            ],
+            "cmyk_approx": [
+              0,
+              33,
+              82,
+              3
+            ],
+            "source": "01_Video_16Years_ThemeColors"
+          }
+        }
+      },
+      "hist_2017_primary": {
+        "$type": "color",
+        "$value": "#D6F793",
+        "$description": "RMiku 2017 Primary (2017 歷代主色) | Role: historical_primary | CMYK approx: 13/0/40/3 | Tony (Dir: コヤマシゲト) — Botanical Fairy / Sunflower (花仙子与向日葵)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              214,
+              247,
+              147
+            ],
+            "cmyk_approx": [
+              13,
+              0,
+              40,
+              3
+            ],
+            "source": "01_Video_16Years_ThemeColors"
+          }
+        }
+      },
+      "hist_2017_secondary": {
+        "$type": "color",
+        "$value": "#8AF0B8",
+        "$description": "RMiku 2017 Secondary (2017 歷代輔色) | Role: historical_secondary | CMYK approx: 43/0/23/6 | Tony (Dir: コヤマシゲト) — Botanical Fairy / Sunflower (花仙子与向日葵)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              138,
+              240,
+              184
+            ],
+            "cmyk_approx": [
+              43,
+              0,
+              23,
+              6
+            ],
+            "source": "01_Video_16Years_ThemeColors"
+          }
+        }
+      },
+      "hist_2018_primary": {
+        "$type": "color",
+        "$value": "#FCFCFC",
+        "$description": "RMiku 2018 Primary (2018 歷代主色) | Role: historical_primary | CMYK approx: 0/0/0/1 | かんざきひろ (Costume: kome100) — 10th Anniv / Idol Racer (十周年偶像赛车手)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              252,
+              252,
+              252
+            ],
+            "cmyk_approx": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "source": "01_Video_16Years_ThemeColors"
+          }
+        }
+      },
+      "hist_2018_secondary": {
+        "$type": "color",
+        "$value": "#C7385E",
+        "$description": "RMiku 2018 Secondary (2018 歷代輔色) | Role: historical_secondary | CMYK approx: 0/72/53/22 | かんざきひろ (Costume: kome100) — 10th Anniv / Idol Racer (十周年偶像赛车手)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              199,
+              56,
+              94
+            ],
+            "cmyk_approx": [
+              0,
+              72,
+              53,
+              22
+            ],
+            "source": "01_Video_16Years_ThemeColors"
+          }
+        }
+      },
+      "hist_2019_primary": {
+        "$type": "color",
+        "$value": "#FBE6CE",
+        "$description": "RMiku 2019 Primary (2019 歷代主色) | Role: historical_primary | CMYK approx: 0/8/18/2 | 杏仁豆腐 (Annindoufu / Dir: コヤマシゲト) — Pop Idol / Pastel Star (流行偶像粉彩星光)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              251,
+              230,
+              206
+            ],
+            "cmyk_approx": [
+              0,
+              8,
+              18,
+              2
+            ],
+            "source": "01_Video_16Years_ThemeColors"
+          }
+        }
+      },
+      "hist_2019_secondary": {
+        "$type": "color",
+        "$value": "#FCFBFB",
+        "$description": "RMiku 2019 Secondary (2019 歷代輔色) | Role: historical_secondary | CMYK approx: 0/0/0/1 | 杏仁豆腐 (Annindoufu / Dir: コヤマシゲト) — Pop Idol / Pastel Star (流行偶像粉彩星光)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              252,
+              251,
+              251
+            ],
+            "cmyk_approx": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "source": "01_Video_16Years_ThemeColors"
+          }
+        }
+      },
+      "hist_2020_primary": {
+        "$type": "color",
+        "$value": "#FCFCFC",
+        "$description": "RMiku 2020 Primary (2020 歷代主色) | Role: historical_primary | CMYK approx: 0/0/0/1 | LEN[A-7] (Dir: コヤマシゲト) — Mecha-Boots Mechanic (机甲长靴机械师)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              252,
+              252,
+              252
+            ],
+            "cmyk_approx": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "source": "01_Video_16Years_ThemeColors"
+          }
+        }
+      },
+      "hist_2020_secondary": {
+        "$type": "color",
+        "$value": "#AE5C88",
+        "$description": "RMiku 2020 Secondary (2020 歷代輔色) | Role: historical_secondary | CMYK approx: 0/47/22/32 | LEN[A-7] (Dir: コヤマシゲト) — Mecha-Boots Mechanic (机甲长靴机械师)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              174,
+              92,
+              136
+            ],
+            "cmyk_approx": [
+              0,
+              47,
+              22,
+              32
+            ],
+            "source": "01_Video_16Years_ThemeColors"
+          }
+        }
+      },
+      "hist_2021_primary": {
+        "$type": "color",
+        "$value": "#FCC7E2",
+        "$description": "RMiku 2021 Primary (2021 歷代主色) | Role: historical_primary | CMYK approx: 0/21/10/1 | 森倉円 (En Morikura / Dir: コヤマシゲト) — Roller Girl / Retro Pop (复古轮滑少女)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              252,
+              199,
+              226
+            ],
+            "cmyk_approx": [
+              0,
+              21,
+              10,
+              1
+            ],
+            "source": "01_Video_16Years_ThemeColors"
+          }
+        }
+      },
+      "hist_2021_secondary": {
+        "$type": "color",
+        "$value": "#B0D3FB",
+        "$description": "RMiku 2021 Secondary (2021 歷代輔色) | Role: historical_secondary | CMYK approx: 30/16/0/2 | 森倉円 (En Morikura / Dir: コヤマシゲト) — Roller Girl / Retro Pop (复古轮滑少女)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              176,
+              211,
+              251
+            ],
+            "cmyk_approx": [
+              30,
+              16,
+              0,
+              2
+            ],
+            "source": "01_Video_16Years_ThemeColors"
+          }
+        }
+      },
+      "hist_2022_primary": {
+        "$type": "color",
+        "$value": "#A1E007",
+        "$description": "RMiku 2022 Primary (2022 歷代主色) | Role: historical_primary | CMYK approx: 28/0/97/12 | neco (Dir: コヤマシゲト) — Tactical Techwear / Latex Bodysuit (机能风/乳胶紧身衣)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              161,
+              224,
+              7
+            ],
+            "cmyk_approx": [
+              28,
+              0,
+              97,
+              12
+            ],
+            "source": "01_Video_16Years_ThemeColors"
+          }
+        }
+      },
+      "hist_2022_secondary": {
+        "$type": "color",
+        "$value": "#1EC5D3",
+        "$description": "RMiku 2022 Secondary (2022 歷代輔色) | Role: historical_secondary | CMYK approx: 86/7/0/17 | neco (Dir: コヤマシゲト) — Tactical Techwear / Latex Bodysuit (机能风/乳胶紧身衣)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              30,
+              197,
+              211
+            ],
+            "cmyk_approx": [
+              86,
+              7,
+              0,
+              17
+            ],
+            "source": "01_Video_16Years_ThemeColors"
+          }
+        }
+      },
+      "hist_2023_primary": {
+        "$type": "color",
+        "$value": "#FB3F4B",
+        "$description": "RMiku 2023 Primary (2023 歷代主色) | Role: historical_primary | CMYK approx: 0/75/70/2 | トリダモノ (Toridamono / Dir: コヤマシゲト) — Fantasy-Sporty / Seatbelt Motif (奇幻运动/安全带要素)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              251,
+              63,
+              75
+            ],
+            "cmyk_approx": [
+              0,
+              75,
+              70,
+              2
+            ],
+            "source": "01_Video_16Years_ThemeColors"
+          }
+        }
+      },
+      "hist_2023_secondary": {
+        "$type": "color",
+        "$value": "#FCFCFC",
+        "$description": "RMiku 2023 Secondary (2023 歷代輔色) | Role: historical_secondary | CMYK approx: 0/0/0/1 | トリダモノ (Toridamono / Dir: コヤマシゲト) — Fantasy-Sporty / Seatbelt Motif (奇幻运动/安全带要素)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              252,
+              252,
+              252
+            ],
+            "cmyk_approx": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "source": "01_Video_16Years_ThemeColors"
+          }
+        }
+      },
+      "hist_2024_primary": {
+        "$type": "color",
+        "$value": "#F32C7C",
+        "$description": "RMiku 2024 Primary (2024 歷代主色) | Role: historical_primary | CMYK approx: 0/82/49/5 | モグモ (Mogumo / Dir: コヤマシゲト) — Racing Witch / Cyber-Magic (未来竞速魔女)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              243,
+              44,
+              124
+            ],
+            "cmyk_approx": [
+              0,
+              82,
+              49,
+              5
+            ],
+            "source": "01_Video_16Years_ThemeColors"
+          }
+        }
+      },
+      "hist_2024_secondary": {
+        "$type": "color",
+        "$value": "#85F6F4",
+        "$description": "RMiku 2024 Secondary (2024 歷代輔色) | Role: historical_secondary | CMYK approx: 46/0/1/4 | モグモ (Mogumo / Dir: コヤマシゲト) — Racing Witch / Cyber-Magic (未来竞速魔女)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              133,
+              246,
+              244
+            ],
+            "cmyk_approx": [
+              46,
+              0,
+              1,
+              4
+            ],
+            "source": "01_Video_16Years_ThemeColors"
+          }
+        }
+      },
+      "hist_2025_primary": {
+        "$type": "color",
+        "$value": "#26A197",
+        "$description": "RMiku 2025 Primary (2025 歷代主色) | Role: historical_primary | CMYK approx: 76/0/6/37 | 望月けい (Kei Mochizuki / Dir: コヤマシゲト) — Streetwear Cheer / Paint-Splash (街头应援团/泼漆撞色)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              38,
+              161,
+              151
+            ],
+            "cmyk_approx": [
+              76,
+              0,
+              6,
+              37
+            ],
+            "source": "01_Video_16Years_ThemeColors"
+          }
+        }
+      },
+      "hist_2025_secondary": {
+        "$type": "color",
+        "$value": "#FC036E",
+        "$description": "RMiku 2025 Secondary (2025 歷代輔色) | Role: historical_secondary | CMYK approx: 0/99/56/1 | 望月けい (Kei Mochizuki / Dir: コヤマシゲト) — Streetwear Cheer / Paint-Splash (街头应援团/泼漆撞色)",
+        "$extensions": {
+          "com.robomaster.gsr": {
+            "rgb": [
+              252,
+              3,
+              110
+            ],
+            "cmyk_approx": [
+              0,
+              99,
+              56,
+              1
+            ],
+            "source": "01_Video_16Years_ThemeColors"
+          }
+        }
+      }
+    }
+  }
+}

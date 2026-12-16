@@ -1,0 +1,167 @@
+{
+  "year": 2023,
+  "illustrator": "トリダモノ (Toridamono / Dir: コヤマシゲト)",
+  "theme_concept": "Fantasy-Sporty / Seatbelt Motif (奇幻运动/安全带要素)",
+  "source_frame": "2023_clean.png",
+  "signature_palette": [
+    {
+      "hex": "#FB3F4B",
+      "rgb": [
+        251,
+        63,
+        75
+      ],
+      "ratio": 0.308
+    },
+    {
+      "hex": "#FCFCFC",
+      "rgb": [
+        252,
+        252,
+        252
+      ],
+      "ratio": 0.291
+    },
+    {
+      "hex": "#FADA85",
+      "rgb": [
+        250,
+        218,
+        133
+      ],
+      "ratio": 0.324
+    },
+    {
+      "hex": "#8B9283",
+      "rgb": [
+        139,
+        146,
+        131
+      ],
+      "ratio": 0.089
+    },
+    {
+      "hex": "#CF3A46",
+      "rgb": [
+        207,
+        58,
+        70
+      ],
+      "ratio": 0.023
+    }
+  ],
+  "background_colors": [
+    {
+      "hex": "#FB3F4B",
+      "rgb": [
+        251,
+        63,
+        75
+      ],
+      "ratio": 0.308
+    },
+    {
+      "hex": "#FCFCFC",
+      "rgb": [
+        252,
+        252,
+        252
+      ],
+      "ratio": 0.291
+    },
+    {
+      "hex": "#FADA85",
+      "rgb": [
+        250,
+        218,
+        133
+      ],
+      "ratio": 0.272
+    }
+  ],
+  "vivid_colors": [
+    {
+      "hex": "#FC3F4B",
+      "rgb": [
+        252,
+        63,
+        75
+      ],
+      "ratio": 0.356
+    },
+    {
+      "hex": "#FADA85",
+      "rgb": [
+        250,
+        218,
+        133
+      ],
+      "ratio": 0.324
+    },
+    {
+      "hex": "#8B9283",
+      "rgb": [
+        139,
+        146,
+        131
+      ],
+      "ratio": 0.089
+    },
+    {
+      "hex": "#CF3A46",
+      "rgb": [
+        207,
+        58,
+        70
+      ],
+      "ratio": 0.023
+    }
+  ],
+  "full_frame_colors": [
+    {
+      "hex": "#FADA86",
+      "rgb": [
+        250,
+        218,
+        134
+      ],
+      "ratio": 0.308
+    },
+    {
+      "hex": "#FC3F4B",
+      "rgb": [
+        252,
+        63,
+        75
+      ],
+      "ratio": 0.288
+    },
+    {
+      "hex": "#FCFCFC",
+      "rgb": [
+        252,
+        252,
+        252
+      ],
+      "ratio": 0.159
+    },
+    {
+      "hex": "#9E6D6E",
+      "rgb": [
+        158,
+        109,
+        110
+      ],
+      "ratio": 0.075
+    },
+    {
+      "hex": "#D6DABF",
+      "rgb": [
+        214,
+        218,
+        191
+      ],
+      "ratio": 0.033
+    }
+  ]
+}

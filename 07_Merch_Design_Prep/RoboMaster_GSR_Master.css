@@ -1,0 +1,94 @@
+/* ==========================================================================
+ * RoboMaster x GOODSMILE RACING (Racing Miku) Master Merch Design Palette
+ * Sources: 01 (16-Year), 02 (2022-2025), 05 (2016/2018/2020), GSR & RoboMaster
+ * ========================================================================== */
+:root {
+  /* --- RoboMaster x GSR Merch Core Fusion (RoboMaster × GSR 聯名周邊核心主色組) --- */
+  --fusion-miku-teal-2025: #26A197; /* GSR Miku Teal 2025 | rgb(38, 161, 151) | cmyk(76%, 0%, 6%, 37%) */
+  --fusion-neon-magenta-2025: #FC036E; /* GSR Cheer Magenta 2025 | rgb(252, 3, 110) | cmyk(0%, 99%, 56%, 1%) */
+  --fusion-rm-red-alliance: #FF2A3C; /* RoboMaster Red Alliance | rgb(255, 42, 60) | cmyk(0%, 84%, 76%, 0%) */
+  --fusion-rm-blue-alliance: #00A8FF; /* RoboMaster Blue Alliance | rgb(0, 168, 255) | cmyk(100%, 34%, 0%, 0%) */
+  --fusion-arena-carbon: #10141C; /* RM Arena Carbon Black | rgb(16, 20, 28) | cmyk(43%, 29%, 0%, 89%) */
+  --fusion-gsr-pure-white: #FCFCFC; /* GSR Racing White | rgb(252, 252, 252) | cmyk(0%, 0%, 0%, 1%) */
+  --fusion-hud-cyan: #00E5FF; /* RM Tactical HUD Cyan | rgb(0, 229, 255) | cmyk(100%, 10%, 0%, 0%) */
+  --fusion-caution-amber: #FFB800; /* RM Pit Caution Amber | rgb(255, 184, 0) | cmyk(0%, 28%, 100%, 0%) */
+
+  /* --- RoboMaster Arena & Armor Accents (RoboMaster 賽場與裝甲系統輔助色) --- */
+  --rm-red-core: #E5243B; /* RM Red Core | rgb(229, 36, 59) | cmyk(0%, 84%, 74%, 10%) */
+  --rm-blue-core: #0078FF; /* RM Blue Core | rgb(0, 120, 255) | cmyk(100%, 53%, 0%, 0%) */
+  --rm-chassis-gunmetal: #232B38; /* RM Chassis Gunmetal | rgb(35, 43, 56) | cmyk(38%, 23%, 0%, 78%) */
+  --rm-armor-slate: #4A5C6D; /* RM Armor Slate | rgb(74, 92, 109) | cmyk(32%, 16%, 0%, 57%) */
+  --rm-alloy-silver: #CBD5E1; /* RM Alloy Silver | rgb(203, 213, 225) | cmyk(10%, 5%, 0%, 12%) */
+  --rm-energy-violet: #7C3AED; /* RM Energy Rune Violet | rgb(124, 58, 237) | cmyk(48%, 76%, 0%, 7%) */
+
+  /* --- GSR Official Suit & AVIREX Teamwear (GSR 車隊官方賽車服與 AVIREX 隊服色組) --- */
+  --gsr-smile-red: #E60012; /* GSR Smile Emblem Red | rgb(230, 0, 18) | cmyk(0%, 100%, 92%, 10%) */
+  --gsr-suit-navy: #16243B; /* GSR FIA Suit Navy | rgb(22, 36, 59) | cmyk(63%, 39%, 0%, 77%) */
+  --gsr-avirex-olive: #4B5340; /* AVIREX Tactical Olive | rgb(75, 83, 64) | cmyk(10%, 0%, 23%, 67%) */
+  --gsr-avirex-charcoal: #2B2F36; /* AVIREX Pit Charcoal | rgb(43, 47, 54) | cmyk(20%, 13%, 0%, 79%) */
+  --gsr-miku-classic-teal: #39C5BB; /* Miku Classic Cyan-Teal | rgb(57, 197, 187) | cmyk(71%, 0%, 5%, 23%) */
+
+  /* --- Racing Miku Recent 4 Years (2022-2025) (賽車初音近四年簽名色組 (2022–2025)) --- */
+  --rmiku-2022-c1: #A1E007; /* RMiku 2022 #1 | rgb(161, 224, 7) | cmyk(28%, 0%, 97%, 12%) */
+  --rmiku-2022-c2: #1EC5D3; /* RMiku 2022 #2 | rgb(30, 197, 211) | cmyk(86%, 7%, 0%, 17%) */
+  --rmiku-2022-c3: #CCE841; /* RMiku 2022 #3 | rgb(204, 232, 65) | cmyk(12%, 0%, 72%, 9%) */
+  --rmiku-2022-c4: #94E69E; /* RMiku 2022 #4 | rgb(148, 230, 158) | cmyk(36%, 0%, 31%, 10%) */
+  --rmiku-2023-c1: #FB3F4B; /* RMiku 2023 #1 | rgb(251, 63, 75) | cmyk(0%, 75%, 70%, 2%) */
+  --rmiku-2023-c2: #FCFCFC; /* RMiku 2023 #2 | rgb(252, 252, 252) | cmyk(0%, 0%, 0%, 1%) */
+  --rmiku-2023-c3: #FADA85; /* RMiku 2023 #3 | rgb(250, 218, 133) | cmyk(0%, 13%, 47%, 2%) */
+  --rmiku-2023-c4: #8B9283; /* RMiku 2023 #4 | rgb(139, 146, 131) | cmyk(5%, 0%, 10%, 43%) */
+  --rmiku-2024-c1: #F32C7C; /* RMiku 2024 #1 | rgb(243, 44, 124) | cmyk(0%, 82%, 49%, 5%) */
+  --rmiku-2024-c2: #85F6F4; /* RMiku 2024 #2 | rgb(133, 246, 244) | cmyk(46%, 0%, 1%, 4%) */
+  --rmiku-2024-c3: #4FEAE2; /* RMiku 2024 #3 | rgb(79, 234, 226) | cmyk(66%, 0%, 3%, 8%) */
+  --rmiku-2024-c4: #877CA7; /* RMiku 2024 #4 | rgb(135, 124, 167) | cmyk(19%, 26%, 0%, 35%) */
+  --rmiku-2025-c1: #26A197; /* RMiku 2025 #1 | rgb(38, 161, 151) | cmyk(76%, 0%, 6%, 37%) */
+  --rmiku-2025-c2: #FC036E; /* RMiku 2025 #2 | rgb(252, 3, 110) | cmyk(0%, 99%, 56%, 1%) */
+  --rmiku-2025-c3: #4A5C6D; /* RMiku 2025 #3 | rgb(74, 92, 109) | cmyk(32%, 16%, 0%, 57%) */
+  --rmiku-2025-c4: #D7055F; /* RMiku 2025 #4 | rgb(215, 5, 95) | cmyk(0%, 98%, 56%, 16%) */
+
+  /* --- Racing Miku Classic Highlights (2016 / 2018 / 2020) (賽車初音經典重點年份色組 (2016 / 2018 / 2020)) --- */
+  --rmiku-2016-c1: #F94C20; /* RMiku 2016 #1 | rgb(249, 76, 32) | cmyk(0%, 69%, 87%, 2%) */
+  --rmiku-2016-c2: #F8A62C; /* RMiku 2016 #2 | rgb(248, 166, 44) | cmyk(0%, 33%, 82%, 3%) */
+  --rmiku-2016-c3: #B8C078; /* RMiku 2016 #3 | rgb(184, 192, 120) | cmyk(4%, 0%, 38%, 25%) */
+  --rmiku-2018-c1: #FB0D70; /* RMiku 2018 #1 | rgb(251, 13, 112) | cmyk(0%, 95%, 55%, 2%) */
+  --rmiku-2018-c2: #FBC76B; /* RMiku 2018 #2 | rgb(251, 199, 107) | cmyk(0%, 21%, 57%, 2%) */
+  --rmiku-2018-c3: #FBBA47; /* RMiku 2018 #3 | rgb(251, 186, 71) | cmyk(0%, 26%, 72%, 2%) */
+  --rmiku-2020-c1: #EF102C; /* RMiku 2020 #1 | rgb(239, 16, 44) | cmyk(0%, 93%, 82%, 6%) */
+  --rmiku-2020-c2: #6849C0; /* RMiku 2020 #2 | rgb(104, 73, 192) | cmyk(46%, 62%, 0%, 25%) */
+  --rmiku-2020-c3: #7F8EA0; /* RMiku 2020 #3 | rgb(127, 142, 160) | cmyk(21%, 11%, 0%, 37%) */
+
+  /* --- Racing Miku 16-Year Signature Timeline (2010-2025) (賽車初音 16 屆歷代主輔色時間軸 (2010–2025)) --- */
+  --hist-2010-primary: #F99D0C; /* RMiku 2010 Primary | rgb(249, 157, 12) | cmyk(0%, 37%, 95%, 2%) */
+  --hist-2010-secondary: #F5DF3A; /* RMiku 2010 Secondary | rgb(245, 223, 58) | cmyk(0%, 9%, 76%, 4%) */
+  --hist-2011-primary: #06CDA9; /* RMiku 2011 Primary | rgb(6, 205, 169) | cmyk(97%, 0%, 18%, 20%) */
+  --hist-2011-secondary: #14588D; /* RMiku 2011 Secondary | rgb(20, 88, 141) | cmyk(86%, 38%, 0%, 45%) */
+  --hist-2012-primary: #569DE1; /* RMiku 2012 Primary | rgb(86, 157, 225) | cmyk(62%, 30%, 0%, 12%) */
+  --hist-2012-secondary: #66E5CF; /* RMiku 2012 Secondary | rgb(102, 229, 207) | cmyk(55%, 0%, 10%, 10%) */
+  --hist-2013-primary: #25C9D8; /* RMiku 2013 Primary | rgb(37, 201, 216) | cmyk(83%, 7%, 0%, 15%) */
+  --hist-2013-secondary: #7FE2E9; /* RMiku 2013 Secondary | rgb(127, 226, 233) | cmyk(45%, 3%, 0%, 9%) */
+  --hist-2014-primary: #1F90F6; /* RMiku 2014 Primary | rgb(31, 144, 246) | cmyk(87%, 41%, 0%, 4%) */
+  --hist-2014-secondary: #A7F2FA; /* RMiku 2014 Secondary | rgb(167, 242, 250) | cmyk(33%, 3%, 0%, 2%) */
+  --hist-2015-primary: #FBF4A4; /* RMiku 2015 Primary | rgb(251, 244, 164) | cmyk(0%, 3%, 35%, 2%) */
+  --hist-2015-secondary: #F0AC6D; /* RMiku 2015 Secondary | rgb(240, 172, 109) | cmyk(0%, 28%, 55%, 6%) */
+  --hist-2016-primary: #F94C20; /* RMiku 2016 Primary | rgb(249, 76, 32) | cmyk(0%, 69%, 87%, 2%) */
+  --hist-2016-secondary: #F8A62C; /* RMiku 2016 Secondary | rgb(248, 166, 44) | cmyk(0%, 33%, 82%, 3%) */
+  --hist-2017-primary: #D6F793; /* RMiku 2017 Primary | rgb(214, 247, 147) | cmyk(13%, 0%, 40%, 3%) */
+  --hist-2017-secondary: #8AF0B8; /* RMiku 2017 Secondary | rgb(138, 240, 184) | cmyk(43%, 0%, 23%, 6%) */
+  --hist-2018-primary: #FCFCFC; /* RMiku 2018 Primary | rgb(252, 252, 252) | cmyk(0%, 0%, 0%, 1%) */
+  --hist-2018-secondary: #C7385E; /* RMiku 2018 Secondary | rgb(199, 56, 94) | cmyk(0%, 72%, 53%, 22%) */
+  --hist-2019-primary: #FBE6CE; /* RMiku 2019 Primary | rgb(251, 230, 206) | cmyk(0%, 8%, 18%, 2%) */
+  --hist-2019-secondary: #FCFBFB; /* RMiku 2019 Secondary | rgb(252, 251, 251) | cmyk(0%, 0%, 0%, 1%) */
+  --hist-2020-primary: #FCFCFC; /* RMiku 2020 Primary | rgb(252, 252, 252) | cmyk(0%, 0%, 0%, 1%) */
+  --hist-2020-secondary: #AE5C88; /* RMiku 2020 Secondary | rgb(174, 92, 136) | cmyk(0%, 47%, 22%, 32%) */
+  --hist-2021-primary: #FCC7E2; /* RMiku 2021 Primary | rgb(252, 199, 226) | cmyk(0%, 21%, 10%, 1%) */
+  --hist-2021-secondary: #B0D3FB; /* RMiku 2021 Secondary | rgb(176, 211, 251) | cmyk(30%, 16%, 0%, 2%) */
+  --hist-2022-primary: #A1E007; /* RMiku 2022 Primary | rgb(161, 224, 7) | cmyk(28%, 0%, 97%, 12%) */
+  --hist-2022-secondary: #1EC5D3; /* RMiku 2022 Secondary | rgb(30, 197, 211) | cmyk(86%, 7%, 0%, 17%) */
+  --hist-2023-primary: #FB3F4B; /* RMiku 2023 Primary | rgb(251, 63, 75) | cmyk(0%, 75%, 70%, 2%) */
+  --hist-2023-secondary: #FCFCFC; /* RMiku 2023 Secondary | rgb(252, 252, 252) | cmyk(0%, 0%, 0%, 1%) */
+  --hist-2024-primary: #F32C7C; /* RMiku 2024 Primary | rgb(243, 44, 124) | cmyk(0%, 82%, 49%, 5%) */
+  --hist-2024-secondary: #85F6F4; /* RMiku 2024 Secondary | rgb(133, 246, 244) | cmyk(46%, 0%, 1%, 4%) */
+  --hist-2025-primary: #26A197; /* RMiku 2025 Primary | rgb(38, 161, 151) | cmyk(76%, 0%, 6%, 37%) */
+  --hist-2025-secondary: #FC036E; /* RMiku 2025 Secondary | rgb(252, 3, 110) | cmyk(0%, 99%, 56%, 1%) */
+
+}

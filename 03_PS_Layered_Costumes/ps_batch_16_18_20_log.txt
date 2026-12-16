@@ -1,0 +1,3 @@
+OK RacingMiku_2016_KV (1920x1080, parts=5)
+OK RacingMiku_2018_KV (1920x1080, parts=5)
+OK RacingMiku_2020_KV (1920x1080, parts=5)
