@@ -1,0 +1,40 @@
+{
+  "key": "01_Route",
+  "w": 1440,
+  "h": 1800,
+  "layers": [
+    {
+      "file": "Art/01_Route_Ground.png",
+      "rect": [
+        0,
+        0,
+        1440,
+        1800
+      ],
+      "fit": "fill",
+      "name": "Ground"
+    },
+    {
+      "file": "Poses/01_Route.png",
+      "rect": [
+        0,
+        0,
+        1440,
+        1800
+      ],
+      "fit": "fill",
+      "name": "01_Route"
+    },
+    {
+      "file": "Art/01_Route_Type.png",
+      "rect": [
+        0,
+        0,
+        1440,
+        1800
+      ],
+      "fit": "fill",
+      "name": "Type"
+    }
+  ]
+}

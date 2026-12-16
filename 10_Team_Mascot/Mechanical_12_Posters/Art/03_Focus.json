@@ -1,0 +1,40 @@
+{
+  "key": "03_Focus",
+  "w": 1440,
+  "h": 1800,
+  "layers": [
+    {
+      "file": "Art/03_Focus_Ground.png",
+      "rect": [
+        0,
+        0,
+        1440,
+        1800
+      ],
+      "fit": "fill",
+      "name": "Ground"
+    },
+    {
+      "file": "Art/03_Focus_Screen.png",
+      "rect": [
+        0,
+        0,
+        1440,
+        1800
+      ],
+      "fit": "fill",
+      "name": "Screen"
+    },
+    {
+      "file": "Art/03_Focus_Type.png",
+      "rect": [
+        0,
+        0,
+        1440,
+        1800
+      ],
+      "fit": "fill",
+      "name": "Type"
+    }
+  ]
+}

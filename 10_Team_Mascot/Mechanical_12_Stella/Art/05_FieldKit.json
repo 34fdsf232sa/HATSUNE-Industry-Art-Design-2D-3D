@@ -1,0 +1,73 @@
+{
+  "key": "05_FieldKit",
+  "w": 1170,
+  "h": 2080,
+  "layers": [
+    {
+      "file": "Art/05_FieldKit_Ground.png",
+      "rect": [
+        0,
+        0,
+        1170,
+        2080
+      ],
+      "fit": "fill",
+      "name": "Ground"
+    },
+    {
+      "file": "Poses/05_FieldKit.png",
+      "rect": [
+        586.25,
+        47,
+        527.5,
+        935
+      ],
+      "fit": "fill",
+      "name": "05_FieldKit"
+    },
+    {
+      "file": "Poses/07_Macro.png",
+      "rect": [
+        46,
+        720,
+        509,
+        764
+      ],
+      "fit": "cover",
+      "name": "07_Macro"
+    },
+    {
+      "file": "Poses/08_Eyes.png",
+      "rect": [
+        576,
+        1005,
+        548,
+        479
+      ],
+      "fit": "cover",
+      "name": "08_Eyes"
+    },
+    {
+      "file": "Poses/06_Product.png",
+      "rect": [
+        20,
+        1506,
+        641,
+        448
+      ],
+      "fit": "contain",
+      "name": "06_Product"
+    },
+    {
+      "file": "Art/05_FieldKit_Type.png",
+      "rect": [
+        0,
+        0,
+        1170,
+        2080
+      ],
+      "fit": "fill",
+      "name": "Type"
+    }
+  ]
+}

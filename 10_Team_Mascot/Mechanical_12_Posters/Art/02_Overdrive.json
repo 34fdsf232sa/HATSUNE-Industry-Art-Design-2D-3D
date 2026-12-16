@@ -1,0 +1,40 @@
+{
+  "key": "02_Overdrive",
+  "w": 1440,
+  "h": 1800,
+  "layers": [
+    {
+      "file": "Art/02_Overdrive_Ground.png",
+      "rect": [
+        0,
+        0,
+        1440,
+        1800
+      ],
+      "fit": "fill",
+      "name": "Ground"
+    },
+    {
+      "file": "Poses/02_Overdrive.png",
+      "rect": [
+        0,
+        0,
+        1440,
+        1800
+      ],
+      "fit": "fill",
+      "name": "02_Overdrive"
+    },
+    {
+      "file": "Art/02_Overdrive_Type.png",
+      "rect": [
+        0,
+        0,
+        1440,
+        1800
+      ],
+      "fit": "fill",
+      "name": "Type"
+    }
+  ]
+}

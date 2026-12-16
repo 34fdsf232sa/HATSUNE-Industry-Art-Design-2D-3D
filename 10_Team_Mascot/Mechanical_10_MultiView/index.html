@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>初音重工 · 单视图与多视图对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f3ed;color:#26283d;font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1370px;margin:auto;padding:22px 3vw 42px}h1{font-size:clamp(22px,3vw,32px);margin:0 0 14px}h2{font-size:18px;margin:0 0 12px}p{margin:10px 0;color:#59596b}button,a{color:inherit;font:inherit}button{cursor:pointer;border:1px solid #c7c4bf;border-radius:6px;padding:7px 12px;background:#fffdf7}button[aria-pressed=true]{background:#27283b;color:white;border-color:#27283b}nav{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}a{text-underline-offset:4px}article{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(306px,1fr);gap:26px;align-items:start}.stage{position:relative;aspect-ratio:5/6;max-height:78vh;overflow:hidden;touch-action:pan-y;cursor:ew-resize;margin:auto;background:#fffbf4;border-radius:6px;user-select:none}.stage img{position:absolute;width:100%;height:100%;pointer-events:none}.layer{position:absolute;inset:0;overflow:hidden}.top{clip-path:inset(0 0 0 var(--x))}.cut{position:absolute;top:0;bottom:0;left:var(--x);border-left:2px solid #d45531}.cut:after{content:'↔';background:#d45531;color:white;position:absolute;top:50%;left:-18px;border-radius:50%;width:36px;line-height:36px;text-align:center}.legend{display:flex;justify-content:space-between;gap:8px;font-weight:600;margin-top:6px}input{width:100%;accent-color:#cf512b;cursor:ew-resize}table{border-collapse:collapse;width:100%;margin:18px 0 6px;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid #d8d6d0;text-align:right;padding:6px 3px}th:first-child,td:first-child{text-align:left}tfoot{font-weight:700;color:#9e3c1d}small{display:block;color:#636375}details{margin-top:22px;border-top:1px solid #c7c4bf;padding:12px 0}summary{font-weight:650;cursor:pointer}details img{width:100%;display:block;margin:12px auto}.links{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:16px}aside{padding:4px 0} @media(max-width:840px){article{display:block}.stage{max-height:63vh}aside{margin-top:16px}main{padding:16px}button{padding:5px 8px}}
+</style>
+<main>
+<h1>初音重工 · 多视图能改善位置吗？</h1>
+<article>
+<section>
+<div class="stage" style="--x:50%" id="stage"><div class="layer"><img id="left" src="Views/Target.png" alt="原机位"></div><div class="layer top"><img id="right" src="B_Multi.png" alt="多视图重绘"></div><div class="cut"></div></div>
+<div class="legend"><span id="l">Blender 原机位</span><span id="r">B · 多视图</span></div>
+<input type="range" min="0" max="100" value="50" aria-label="拖动分界线">
+</section>
+<aside>
+<h2>拖动分界线，检查结构是否对齐</h2>
+<nav id="pairs"><button>原图 / A</button><button aria-pressed="true">原图 / B</button><button>A / B</button></nav>
+<nav id="zoom"><button aria-pressed="true">全图</button><button>螺母与手指</button><button>双镜片</button><button>脸与颈部</button><button>图纸与肩带</button><button>斜袋</button></nav>
+<p>A 只参考 09 版主视角。B 加入正视、左右侧视和左右 45°，用两张拼图传入。两次使用相同提示词，各生成一次。</p>
+<table>
+<thead><tr><th>中心偏移（像素）</th><th>A 单视图</th><th>B 多视图</th></tr></thead>
+<tbody><tr><td>画面左镜片</td><td>4.12</td><td>1.72</td></tr><tr><td>画面右镜片</td><td>3.37</td><td>1.56</td></tr><tr><td>六角螺母</td><td>0.89</td><td>0.25</td></tr><tr><td>嘴</td><td>0.97</td><td>1.21</td></tr><tr><td>竖天线橙色顶端</td><td>2.82</td><td>1.06</td></tr><tr><td>肩带下端铆钉</td><td>2.24</td><td>1.73</td></tr></tbody>
+<tfoot><tr><td>平均偏移</td><td>2.40</td><td>1.25</td></tr></tfoot></table>
+<small>按画布尺寸归一到 1100 × 1320，无额外平移或旋转。用局部色块包围框中心估算距离，线宽和配色会影响读数。</small>
+<p>两块镜片中心连线的倾角，原图 25.56°，A 为 25.84°，B 为 25.36°。按主体轮廓掩膜估算的交并比分别为 98.63% 和 98.49%。</p>
+<small>本次测试衡量主机位的二维对齐程度。图像接口未提供版本和随机种子选择。侧视图中可见原模型的肩带和围兜有局部悬空。</small>
+<div class="links"><a href="Views/00_Target.png">原始渲染</a><a href="A_Single.png">A 原图</a><a href="B_Multi.png">B 原图</a><a href="source/prompt.txt">生成提示词</a></div>
+</aside>
+</article>
+<details open><summary>查看 Blender 多角度参考</summary>
+<p>上排从左到右为角色右侧、正视、角色左侧。下排为右前 45°、原透视机位、左前 45°。</p>
+<a href="Views/Turnaround.png"><img alt="六机位对照" src="Views/Turnaround.png"></a>
+<div class="links"><a href="Views/01_Front.png">正视</a><a href="Views/02_Right.png">右视</a><a href="Views/03_Left.png">左视</a><a href="Views/04_Right45.png">右前 45°</a><a href="Views/05_Left45.png">左前 45°</a><a href="HH_09_Cameras.blend">Blender 多机位工程</a></div></details>
+</main>
+<script>
+const stage=document.querySelector('#stage'),slider=document.querySelector('input')
+const sources=['Views/Target.png','A_Single.png','B_Multi.png']
+const labels=['Blender 原机位','A · 单视图','B · 多视图']
+const panes=[document.querySelector('#left'),document.querySelector('#right')]
+function bind(group,change){
+ const buttons=[...document.querySelectorAll(group+' button')]
+ buttons.forEach((button,i)=>button.onclick=()=>{
+  buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===button)))
+  change(i)
+ })
+}
+function slide(n){
+ slider.value=Math.round(Math.max(0,Math.min(n,100)))
+ stage.style.setProperty('--x',slider.value+'%')
+}
+bind('#pairs',i=>{
+ const pair=[[0,1],[0,2],[1,2]][i]
+ panes.forEach((img,j)=>{
+  img.src=sources[pair[j]]
+  img.alt=labels[pair[j]]
+  document.getElementById(j?'r':'l').textContent=img.alt
+ })
+ slide(50)
+})
+bind('#zoom',i=>{
+ const [x,y,k]=[[.5,.5,1],[.22,.472,3.55],[.404,.20,2.5],[.557,.4,2.25],[.55,.709,2.7],[.64,.819,2.72]][i]
+ panes.forEach(img=>{
+  img.style.width=img.style.height=100*k+'%'
+  img.style.left=100*(.5-x*k)+'%'
+  img.style.top=100*(.5-y*k)+'%'
+ })
+ slide(50)
+})
+slider.oninput=()=>slide(slider.value)
+function move(e){const rect=stage.getBoundingClientRect();slide((e.clientX-rect.left)*100/rect.width)}
+stage.onpointerdown=e=>{stage.setPointerCapture(e.pointerId);move(e)}
+stage.onpointermove=e=>{if(stage.hasPointerCapture(e.pointerId))move(e)}
+</script>
+</html>

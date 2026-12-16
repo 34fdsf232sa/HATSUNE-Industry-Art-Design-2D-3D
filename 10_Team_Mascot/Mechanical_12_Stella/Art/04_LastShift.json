@@ -1,0 +1,51 @@
+{
+  "key": "04_LastShift",
+  "w": 1170,
+  "h": 2080,
+  "layers": [
+    {
+      "file": "Art/04_LastShift_Ground.png",
+      "rect": [
+        0,
+        0,
+        1170,
+        2080
+      ],
+      "fit": "fill",
+      "name": "Ground"
+    },
+    {
+      "file": "Poses/04_LastShift.png",
+      "rect": [
+        146,
+        469,
+        894,
+        1589
+      ],
+      "fit": "fill",
+      "name": "04_LastShift"
+    },
+    {
+      "file": "Art/04_LastShift_Bench.png",
+      "rect": [
+        0,
+        0,
+        1170,
+        2080
+      ],
+      "fit": "fill",
+      "name": "Bench"
+    },
+    {
+      "file": "Art/04_LastShift_Type.png",
+      "rect": [
+        0,
+        0,
+        1170,
+        2080
+      ],
+      "fit": "fill",
+      "name": "Type"
+    }
+  ]
+}
