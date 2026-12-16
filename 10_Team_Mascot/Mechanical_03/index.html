@@ -1,0 +1,30 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>初音重工 · 队娘 03</title>
+<style>
+*{box-sizing:border-box}body{font:16px system-ui,'Microsoft YaHei',sans-serif;margin:0;background:#fffaef;color:#312942}
+header,main{width:min(1480px,95%);margin:auto}header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:24px 0 16px;border-bottom:1px solid #d1c3b3;gap:18px}h1{margin:0;font-size:24px;font-family:serif}nav{display:flex;gap:6px;flex-wrap:wrap}button{font:inherit;color:inherit;border:1px solid transparent;border-radius:4px;cursor:pointer;background:transparent;padding:8px 13px}
+button:hover{border-color:#b54c30}button[aria-pressed=true]{background:#392e46;color:#fff5e5}
+section{display:grid;gap:12px;align-items:center;padding-top:18px}figure{margin:0;min-width:0}img{display:block;width:100%;max-height:76vh;object-fit:contain;cursor:zoom-in}figcaption{font-size:14px;padding:9px 0;color:#785448}section[data-count="2"]{grid-template-columns:1fr 1fr}section[data-count="3"]{grid-template-columns:repeat(3,1fr)}section[data-count="4"]{grid-template-columns:repeat(2,1fr)}section[data-count="4"] img{max-height:34vh}a{color:inherit}
+@media(max-width:720px){header{padding-top:16px}button{padding:7px 9px;font-size:14px}section[data-count]{grid-template-columns:1fr}section[data-count="4"] img{max-height:none}}
+</style>
+<header><h1>初音重工　/　机械组</h1><nav></nav></header><main><section></section></main>
+<script>
+const views={
+ '半身像':[['plates/F0001.png','三渲二 · 纸纹'],['renders/Turn.png','同一模型 · 转侧']],
+ '手部':[['renders/Grip_Outside.png','手背侧'],['renders/Grip_Front.png','正面'],['renders/Grip_Inside.png','拇指侧']],
+ '头盔':[['renders/Front.png','正面'],['renders/Side.png','侧面'],['renders/Top.png','俯视'],['renders/Helmet.png','斜侧']],
+ '原画对照':[['source/Workshop_Ink.png','原画'],['plates/F0001.png','三维模型 · 三渲二']]
+};
+const stage=document.querySelector('section');
+for(const [label,frames] of Object.entries(views)){
+ const control=document.createElement('button');
+ control.textContent=label;
+ control.onclick=()=>{
+  for(const b of document.querySelectorAll('button'))b.setAttribute('aria-pressed',b===control);
+  stage.dataset.count=frames.length;
+  stage.innerHTML=frames.map(([src,title])=>'<figure><a href="'+src+'" target="_blank"><img alt="'+title+'" src="'+src+'"></a><figcaption>'+title+'</figcaption></figure>').join('');
+ };
+ document.querySelector('nav').append(control);
+}
+document.querySelector('button').click();
+</script></html>

@@ -1,0 +1,8 @@
+E:\RoboMaster-GoodSmilingRacing-image\10_Team_Mascot\Mechanical_03\source\model.py:512: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  sc.world.use_nodes=True
+00:17.984  render           | Saved: 'E:\RoboMaster-GoodSmilingRacing-image\10_Team_Mascot\Mechanical_03\renders\palm.png'
+00:20.016  render           | Saved: 'E:\RoboMaster-GoodSmilingRacing-image\10_Team_Mascot\Mechanical_03\renders\thumb.png'
+00:20.469  render           | Saved: 'E:\RoboMaster-GoodSmilingRacing-image\10_Team_Mascot\Mechanical_03\renders\back.png'
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+Optics alignment PASS <Vector (-65.0000, -397.0000, 196.0000)> <Vector (65.0000, -397.0000, 196.0000)>
+GRIP: pads centred, nominal clearance zero

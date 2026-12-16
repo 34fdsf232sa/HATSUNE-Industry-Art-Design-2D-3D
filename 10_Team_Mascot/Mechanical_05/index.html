@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>初音重工 · 队娘 05 · 脸型对比</title>
+<style>
+* { box-sizing: border-box; }
+:root { --paper: #fffaef; --ink: #312942; --muted: #785448; --line: #d1c3b3; --accent: #b54c30; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.6 system-ui, "Microsoft YaHei", sans-serif; }
+header, main, footer { width: min(1240px, 94%); margin-inline: auto; }
+header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 24px 0 16px; border-bottom: 1px solid var(--line); }
+h1 { margin: 0; font: 600 24px/1.4 serif; }
+nav { display: flex; flex-wrap: wrap; gap: 6px; }
+button { padding: 8px 13px; border: 1px solid transparent; border-radius: 4px; background: transparent; color: inherit; font: inherit; cursor: pointer; }
+button:hover { border-color: var(--accent); }
+button[aria-pressed="true"] { background: #392e46; color: #fff5e5; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+a { color: inherit; text-underline-offset: 4px; }
+main { padding-top: 18px; }
+[hidden] { display: none !important; }
+.compare { --reveal: 100%; position: relative; width: min(100%, 920px); margin: auto; aspect-ratio: 6 / 5; overflow: hidden; background: #eee8df; touch-action: pan-y; cursor: ew-resize; user-select: none; }
+.compare img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; pointer-events: none; }
+.compare .new { clip-path: inset(0 calc(100% - var(--reveal)) 0 0); }
+.tag { position: absolute; top: 12px; padding: 3px 9px; border-radius: 3px; background: rgb(255 250 239 / 92%); font-size: 13px; pointer-events: none; }
+.tag-new { left: 12px; }
+.tag-old { right: 12px; }
+.divider { position: absolute; top: 0; bottom: 0; left: var(--reveal); width: 2px; background: var(--paper); box-shadow: 0 0 0 1px rgb(49 41 66 / 35%); transform: translateX(-50%); pointer-events: none; }
+.divider::after { content: '↔'; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); display: grid; place-items: center; width: 38px; height: 38px; border: 1px solid var(--line); border-radius: 50%; background: var(--paper); color: var(--ink); }
+.controls { width: min(100%, 920px); margin: 14px auto 0; }
+.range-label { display: flex; justify-content: space-between; gap: 16px; font-size: 14px; }
+input[type="range"] { display: block; width: 100%; height: 36px; margin: 2px 0; accent-color: var(--accent); cursor: ew-resize; }
+.hint { color: var(--muted); font-size: 13px; margin: 5px 0 10px; }
+.quick { display: flex; flex-wrap: wrap; gap: 8px; }
+.quick button { border-color: var(--line); font-size: 14px; padding: 5px 12px; }
+.image-links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 12px 0 0; font-size: 14px; }
+.gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.gallery.single { grid-template-columns: minmax(0, 1fr); }
+figure { min-width: 0; margin: 0; }
+figure img { display: block; width: 100%; height: auto; max-height: 76vh; object-fit: contain; }
+figcaption { padding: 9px 0; color: var(--muted); font-size: 14px; }
+.error { padding: 10px 14px; border: 1px solid var(--line); font-size: 14px; overflow-wrap: anywhere; }
+footer { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 24px; padding: 16px 0 24px; border-top: 1px solid var(--line); font-size: 14px; }
+@media (max-width: 640px) {
+ header { padding-top: 16px; gap: 12px; }
+ h1 { font-size: 21px; }
+ nav button { padding: 7px 10px; font-size: 14px; }
+ .gallery { grid-template-columns: minmax(0, 1fr); }
+ .tag { top: 8px; font-size: 12px; }
+ .tag-new { left: 8px; } .tag-old { right: 8px; }
+}
+</style>
+</head>
+<body>
+<header>
+<h1>初音重工　/　队娘 05</h1>
+<nav aria-label="查看视图">
+<button type="button" aria-pressed="true" aria-controls="face" data-view="face">脸型对比</button>
+<button type="button" aria-pressed="false" aria-controls="body" data-view="body">全身</button>
+<button type="button" aria-pressed="false" aria-controls="side" data-view="side">侧面</button>
+</nav>
+</header>
+<main>
+<section id="face" aria-label="04 与 05 同机位脸型对比">
+<div class="compare" id="compare" role="group" aria-label="拖动图像或使用下方滑块比较脸型">
+<img src="../Mechanical_04/renders/Expression.png" alt="04 上一版脸型，同机位近景" draggable="false" data-asset="04 脸部近景">
+<img class="new" id="new-face" src="renders/Expression.png" alt="05 新版脸型，同机位近景" draggable="false" data-asset="05 脸部近景">
+<span class="tag tag-new" id="new-tag">05 · 新版</span>
+<span class="tag tag-old" id="old-tag" hidden>04 · 上一版</span>
+<span class="divider" id="divider" hidden aria-hidden="true"></span>
+</div>
+<div class="controls">
+<label class="range-label" for="reveal"><span>新版显示比例</span><output id="percentage" for="reveal">100%</output></label>
+<input id="reveal" type="range" min="0" max="100" value="100" step="1" aria-describedby="slider-help">
+<p class="hint" id="slider-help">左右拖动图片或滑块对比。聚焦滑块后，可用方向键微调，Home / End 切换两版。</p>
+<div class="quick" aria-label="快速切换对比比例">
+<button type="button" data-reveal="0">查看 04</button>
+<button type="button" data-reveal="50">各半对比</button>
+<button type="button" data-reveal="100">查看 05</button>
+</div>
+<div class="image-links"><a href="renders/Expression.png" target="_blank" rel="noopener">05 近景原图</a><a href="../Mechanical_04/renders/Expression.png" target="_blank" rel="noopener">04 近景原图</a></div>
+</div>
+</section>
+<section id="body" aria-label="05 全身立绘" hidden>
+<div class="gallery">
+<figure><a href="plates/F0001.png" target="_blank" rel="noopener"><img src="plates/F0001.png" alt="05 全身立绘 F0001" data-asset="全身立绘 F0001"></a><figcaption>05 · 全身 F0001</figcaption></figure>
+<figure><a href="plates/F0002.png" target="_blank" rel="noopener"><img src="plates/F0002.png" alt="05 全身立绘 F0002" data-asset="全身立绘 F0002"></a><figcaption>05 · 全身 F0002</figcaption></figure>
+</div>
+</section>
+<section id="side" aria-label="05 侧面" hidden>
+<div class="gallery single"><figure><a href="renders/Turn.png" target="_blank" rel="noopener"><img src="renders/Turn.png" alt="05 侧面镜位" data-asset="侧面镜位"></a><figcaption>05 · 侧面镜位</figcaption></figure></div>
+</section>
+<div id="asset-errors" role="status" aria-live="polite"></div>
+<noscript><p class="error">启用 JavaScript 后可拖动对比和切换视图。也可通过原图链接查看素材。</p><p><a href="plates/F0001.png">全身 F0001</a> · <a href="plates/F0002.png">全身 F0002</a> · <a href="renders/Turn.png">侧面</a></p></noscript>
+</main>
+<footer aria-label="模型文件与上一版页面">
+<a href="HH_05.blend" download>下载 HH_05.blend</a>
+<a href="HH_05_2DKits.blend" download>下载 HH_05_2DKits.blend</a>
+<a href="../Mechanical_04/index.html">查看 04 页面</a>
+</footer>
+<script>
+'use strict';
+const compare = document.getElementById('compare');
+const slider = document.getElementById('reveal');
+const percentage = document.getElementById('percentage');
+const newTag = document.getElementById('new-tag');
+const oldTag = document.getElementById('old-tag');
+const divider = document.getElementById('divider');
+function setReveal(value) {
+  const amount = Math.max(0, Math.min(100, Math.round(Number(value))));
+  slider.value = String(amount);
+  compare.style.setProperty('--reveal', amount + '%');
+  percentage.value = amount + '%';
+  slider.setAttribute('aria-valuetext', '05 新版显示 ' + amount + '%');
+  newTag.hidden = amount < 15;
+  oldTag.hidden = amount > 85;
+  divider.hidden = amount === 0 || amount === 100;
+}
+slider.addEventListener('input', () => setReveal(slider.value));
+document.querySelectorAll('[data-reveal]').forEach(button => {
+  button.addEventListener('click', () => setReveal(button.dataset.reveal));
+});
+function revealAtPointer(event) {
+  const bounds = compare.getBoundingClientRect();
+  setReveal((event.clientX - bounds.left) / bounds.width * 100);
+}
+let activePointer = null;
+compare.addEventListener('pointerdown', event => {
+  if (!event.isPrimary || event.button !== 0) return;
+  activePointer = event.pointerId;
+  compare.setPointerCapture(event.pointerId);
+  revealAtPointer(event);
+});
+compare.addEventListener('pointermove', event => {
+  if (event.pointerId === activePointer) revealAtPointer(event);
+});
+function stopDrag(event) {
+  if (event.pointerId !== activePointer) return;
+  activePointer = null;
+  if (compare.hasPointerCapture(event.pointerId)) compare.releasePointerCapture(event.pointerId);
+}
+compare.addEventListener('pointerup', stopDrag);
+compare.addEventListener('pointercancel', stopDrag);
+compare.addEventListener('lostpointercapture', () => { activePointer = null; });
+document.querySelectorAll('[data-view]').forEach(button => {
+  button.addEventListener('click', () => {
+    document.querySelectorAll('[data-view]').forEach(item => {
+      const selected = item === button;
+      item.setAttribute('aria-pressed', String(selected));
+      document.getElementById(item.dataset.view).hidden = !selected;
+    });
+    updateErrors();
+  });
+});
+const assetImages = Array.from(document.querySelectorAll('img[data-asset]'));
+function updateErrors() {
+  const messages = assetImages.filter(image => {
+    return image.dataset.failed === 'true' && !image.closest('section').hidden;
+  }).map(image => image.dataset.asset + '（' + image.getAttribute('src') + '）');
+  const errors = document.getElementById('asset-errors');
+  errors.textContent = messages.length ? '素材未能加载，请确认文件已就位。' + messages.join('、') : '';
+  errors.classList.toggle('error', messages.length > 0);
+}
+assetImages.forEach(image => {
+  image.addEventListener('error', () => { image.dataset.failed = 'true'; updateErrors(); });
+  image.addEventListener('load', () => { delete image.dataset.failed; updateErrors(); });
+  if (image.complete && image.naturalWidth === 0) image.dataset.failed = 'true';
+});
+const newFace = document.getElementById('new-face');
+function matchImageRatio() {
+  if (newFace.naturalWidth && newFace.naturalHeight) {
+    compare.style.aspectRatio = newFace.naturalWidth + ' / ' + newFace.naturalHeight;
+  }
+}
+newFace.addEventListener('load', matchImageRatio);
+matchImageRatio();
+setReveal(100);
+updateErrors();
+</script>
+</body>
+</html>

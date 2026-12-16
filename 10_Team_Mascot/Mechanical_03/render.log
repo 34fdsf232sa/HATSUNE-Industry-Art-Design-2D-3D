@@ -1,0 +1,19 @@
+E:\RoboMaster-GoodSmilingRacing-image\10_Team_Mascot\Mechanical_03\source\model.py:536: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  sc.world.use_nodes=True
+00:36.891  render           | Saved: 'E:\RoboMaster-GoodSmilingRacing-image\10_Team_Mascot\Mechanical_03\renders\Portrait.png'
+00:43.954  render           | Saved: 'E:\RoboMaster-GoodSmilingRacing-image\10_Team_Mascot\Mechanical_03\renders\Turn.png'
+00:44.329  render           | Saved: 'E:\RoboMaster-GoodSmilingRacing-image\10_Team_Mascot\Mechanical_03\renders\Grip_Front.png'
+00:44.672  render           | Saved: 'E:\RoboMaster-GoodSmilingRacing-image\10_Team_Mascot\Mechanical_03\renders\Grip_Inside.png'
+00:45.016  render           | Saved: 'E:\RoboMaster-GoodSmilingRacing-image\10_Team_Mascot\Mechanical_03\renders\Grip_Outside.png'
+00:46.516  render           | Saved: 'E:\RoboMaster-GoodSmilingRacing-image\10_Team_Mascot\Mechanical_03\renders\Front.png'
+00:47.985  render           | Saved: 'E:\RoboMaster-GoodSmilingRacing-image\10_Team_Mascot\Mechanical_03\renders\Side.png'
+00:49.454  render           | Saved: 'E:\RoboMaster-GoodSmilingRacing-image\10_Team_Mascot\Mechanical_03\renders\Top.png'
+00:50.907  render           | Saved: 'E:\RoboMaster-GoodSmilingRacing-image\10_Team_Mascot\Mechanical_03\renders\Helmet.png'
+Optics alignment PASS <Vector (-65.0000, -397.0000, 196.0000)> <Vector (65.0000, -397.0000, 196.0000)>
+GRIP: pads centred, nominal clearance zero
+Info: Packed 1 file(s)
+Info: Saved as "HH_03.blend"
+Scene: 933 objects
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit
