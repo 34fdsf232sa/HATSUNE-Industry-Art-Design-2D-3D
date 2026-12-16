@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.log
+.env
+.git-credentials
+Thumbs.db
+Blender_5.3_Portable/
