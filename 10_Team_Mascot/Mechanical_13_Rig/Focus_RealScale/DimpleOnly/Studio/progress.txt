@@ -1,0 +1,9 @@
+[2026-12-15 13:23:13] [final] start, subdiv 8, res 2048
+[2026-12-15 13:23:20] [final] dimples 1002, mean spacing 0.1136, dimple radius 0.0522 (unit sphere)
+[2026-12-15 13:23:22] [final] mesh built, verts 163842
+[2026-12-15 13:23:22] [final] logo arc width 1.395 R (image 1021x663), wordmark projected width 0.600 of ball width
+[2026-12-15 13:23:23] [final] print texture saved
+[2026-12-15 13:23:24] [final] render device: OptiX GPU
+[2026-12-15 13:23:26] [final] DONE ball.png (transparent) -> E:\RoboMaster-GoodSmilingRacing-image\10_Team_Mascot\Mechanical_13_Rig\Focus_RealScale\DimpleOnly\Studio\ball.png  [13s]
+[2026-12-15 13:23:26] [final] DONE ball.blend -> E:\RoboMaster-GoodSmilingRacing-image\10_Team_Mascot\Mechanical_13_Rig\Focus_RealScale\DimpleOnly\Studio\ball.blend
+[2026-12-15 13:23:27] [final] DONE ball.glb -> E:\RoboMaster-GoodSmilingRacing-image\10_Team_Mascot\Mechanical_13_Rig\Focus_RealScale\DimpleOnly\Studio\ball.glb (9558784 bytes)

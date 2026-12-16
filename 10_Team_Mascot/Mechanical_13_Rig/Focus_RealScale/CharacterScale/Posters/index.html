@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>初音重工 / FOCUS 03 · CHARACTER SCALE</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#edeef1;color:#2548ed;font:15px system-ui,sans-serif}main{width:min(1240px,94vw);margin:4vh auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,33%);gap:4vw}article{max-width:100%}#art{display:block;height:min(92vh,70vw);max-width:100%;object-fit:contain;margin:auto}h1{font-size:clamp(24px,3vw,48px);letter-spacing:.06em;margin:.2em 0 .7em}small{font:600 12px monospace;letter-spacing:.1em}button,a{color:inherit;font:inherit;cursor:pointer;text-decoration:none}button{width:100%;text-align:left;display:block;background:none;border:0;border-top:1px solid;padding:14px 10px}button[aria-pressed=true]{background:#2548ed;color:white}a{border-bottom:1px solid}section{margin-top:25px;line-height:2;display:flex;gap:18px;flex-wrap:wrap}#detail{width:100%;margin:26px 0 8px;display:block}p{font-size:13px;line-height:1.6}#art.zoom{cursor:zoom-out;height:auto;max-width:none;width:1440px}article{overflow:auto;max-height:92vh}#art{cursor:zoom-in}@media(max-width:760px){main{display:flex;flex-direction:column}#art{height:65vh}aside{padding:0 8px}h1{font-size:24px;margin:4px 0 10px}button{padding:10px}}
+</style>
+<main><article><img id="art" src="Focus_06B.png" alt="初音重工海报"></article>
+<aside><small>03 &nbsp; / &nbsp; FOCUS &nbsp; + &nbsp; CHARACTER SCALE</small><h1>初音重工</h1>
+<button data-n="06B">06B　初音重工　全直角</button>
+<button data-n="01">01　DotGothic16　点阵</button>
+<button data-n="04">04　Train One　双线</button>
+<button data-n="06">06　Dela Gothic One　方正改字</button>
+<section><a id="png">原图</a><a id="svg">标题 SVG</a><a id="blend">分层工程</a><a href="Compare_06.png">6 号双版对照</a></section>
+<p>按 1、4、6、B 切换字形。点击海报查看原尺寸。</p>
+<img id="detail" src="Grip.png" alt="指尖与球面细节">
+<a href="Type/Initial_06_AB.png">「初」两种写法</a>　<a href="Type/Title_06B.svg">全直角 SVG</a>
+</aside></main><script>
+const $=x=>document.querySelector(x),buttons=[...document.querySelectorAll('button')];
+function change(n){$('#art').src=$('#png').href='Focus_'+n+'.png';$('#svg').href='Type/Title_'+n+'.svg';$('#blend').href='Focus_'+n+'.blend';buttons.forEach(b=>b.setAttribute('aria-pressed',b.dataset.n===n))}
+buttons.forEach(b=>b.onclick=()=>change(b.dataset.n));document.onkeydown=e=>{if(e.key.toLowerCase()==='b')change('06B');if(['1','4','6'].includes(e.key))change('0'+e.key)};$('#art').onclick=e=>e.target.classList.toggle('zoom');change('06B')
+</script></html>
+
+

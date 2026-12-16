@@ -1,0 +1,228 @@
+{
+  "policy": "渲染默认只用 N 卡（3D 光追走 OptiX/CUDA，2D 和合成走显卡）；CPU 渲染代码保留但默认不用，只在没有 N 卡时兜底，未调优。",
+  "script": "E:\\RoboMaster-GoodSmilingRacing-image\\10_Team_Mascot\\Mechanical_13_Rig\\Focus_RealScale\\CharacterScale\\pack_focus.py",
+  "args": [],
+  "scene": {
+    "frames": [
+      1
+    ],
+    "out": "E:\\RoboMaster-GoodSmilingRacing-image\\10_Team_Mascot\\Mechanical_13_Rig\\Focus_RealScale\\CharacterScale\\Posters\\Output\\Focus_06",
+    "prefix": "F",
+    "engine": "BLENDER_EEVEE",
+    "resolution": [
+      1440,
+      1800,
+      100
+    ],
+    "native_backend": "vulkan"
+  },
+  "machine": {
+    "host": "Zhuo-Skadi",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "logical": 20,
+    "physical": 14,
+    "external_blender": [],
+    "cpu": 21.43,
+    "memory_total": 34129502208,
+    "memory_available": 11017703424,
+    "memory_used": 23111798784,
+    "gpus": [
+      {
+        "name": "NVIDIA GeForce RTX 5070",
+        "total": 12820938752,
+        "used": 3880779776,
+        "utilization": 9
+      }
+    ],
+    "caps": {},
+    "probe_external_blender": []
+  },
+  "blender": {
+    "version": "Blender 5.3.1",
+    "devices": {
+      "OPTIX": [
+        "NVIDIA GeForce RTX 5070"
+      ],
+      "CUDA": [
+        "NVIDIA GeForce RTX 5070"
+      ]
+    }
+  },
+  "trial": {
+    "backend": "vulkan",
+    "seconds": 0.6104299000144238,
+    "frame_wall_seconds": 0.6104299000144238,
+    "startup": 1.3435884999926202,
+    "teardown": 0,
+    "animation": true,
+    "frames": [],
+    "cores": 1.4846094530732954,
+    "rss": 1827336192,
+    "shared": 531484672,
+    "gpus": [
+      {
+        "delta": 3745845248,
+        "utilization": 16.75,
+        "source": "selftest"
+      }
+    ]
+  },
+  "graphics_backend": null,
+  "selected_backend": "vulkan",
+  "retained_frames": [],
+  "trial_cached": true,
+  "devices": [
+    {
+      "cycles": "unused",
+      "compositor": "GPU",
+      "threads": "AUTO",
+      "engine": "BLENDER_EEVEE"
+    }
+  ],
+  "keyframe_check": [
+    " PASS 0 channel(s), no stop-and-go between keys in frames 1-1"
+  ],
+  "plan": {
+    "workers": 1,
+    "limits": {
+      "cpu": 9,
+      "memory": 2,
+      "vram": 1,
+      "gpu": 4,
+      "frames": 1,
+      "maximum": 1
+    },
+    "limiting": [
+      "vram",
+      "frames",
+      "maximum"
+    ],
+    "profile": true,
+    "budget_truncated": false,
+    "throughput_limit": 1,
+    "prepare_limits": {
+      "vram": 22823,
+      "ram": 17
+    },
+    "prepare_peak": {
+      "cpu_seconds": 0.8125,
+      "peak_rss": 278093824,
+      "dedicated": 270336,
+      "shared": 0
+    },
+    "selftest_start": 1
+  },
+  "render": {
+    "processes": [
+      {
+        "pid": 58208,
+        "cpu_seconds": 1.890625,
+        "peak_rss": 1137651712,
+        "dedicated": 1602031616,
+        "shared": 201216000,
+        "backend": "vulkan"
+      }
+    ],
+    "started": 0,
+    "peak_workers": 0,
+    "final_target": 0,
+    "frames": [
+      {
+        "frame": 1,
+        "pid": 58208,
+        "start": 436808.1554613,
+        "end": 436808.4330023,
+        "seconds": 0.27754099998855963,
+        "cpu_seconds": 0.78125
+      }
+    ]
+  },
+  "decision": {
+    "mode": "serial",
+    "reason": "任务太小，单进程更快",
+    "source": "selftest",
+    "estimated_serial_seconds": 1.954018400007044,
+    "estimated_parallel_seconds": 4.641195399992284,
+    "seconds_per_frame": 0.6104299000144238,
+    "prepare_seconds": 1.3435884999926202,
+    "backend": "vulkan",
+    "workers": 1,
+    "fpm": 98.2913844793354,
+    "selftest_worker_limit": 1,
+    "prepare_limits": {
+      "vram": 22823,
+      "ram": 17
+    },
+    "prepare_peak": {
+      "cpu_seconds": 0.8125,
+      "peak_rss": 278093824,
+      "dedicated": 270336,
+      "shared": 0
+    },
+    "parallel_admitted": false,
+    "bucket": "4k",
+    "inline": true
+  },
+  "stages": {
+    "prepare": 1.3435884999926202,
+    "serial": 0.9821169999777339
+  },
+  "timeline": [
+    {
+      "cpu": 28.74,
+      "memory_total": 34129502208,
+      "memory_available": 9906147328,
+      "memory_used": 24223354880,
+      "gpus": [
+        {
+          "name": "NVIDIA GeForce RTX 5070",
+          "total": 12820938752,
+          "used": 4509925376,
+          "utilization": 12
+        }
+      ],
+      "sample_time": 436808.4509329,
+      "seconds": 1.646,
+      "workers": 0,
+      "external_blender": []
+    }
+  ],
+  "utilization": {
+    "cpu": {
+      "mean": 28.74,
+      "peak": 28.74
+    },
+    "memory_used": {
+      "mean": 24223354880,
+      "peak": 24223354880
+    },
+    "gpu": {
+      "mean": 12,
+      "peak": 12
+    },
+    "vram_used": {
+      "mean": 4509925376,
+      "peak": 4509925376
+    }
+  },
+  "adjustments": [],
+  "elapsed": 4.368967599992175,
+  "mean_frame_seconds": 0.27754099998855963,
+  "frames_per_minute": 13.73322155103816,
+  "render_fpm": 61.09251749166371,
+  "worker_fpm": null,
+  "baseline_fpm": null,
+  "selftest": {
+    "bucket": "4k",
+    "fingerprint": "1764cdf04f4e8ad8",
+    "backend": "vulkan",
+    "workers": 1,
+    "fpm": 98.2913844793354,
+    "seconds": 0.6104299000144238,
+    "limit": "内存",
+    "budget_truncated_backends": []
+  },
+  "warnings": [
+    "CPU 和显卡的平均占用均低于 40%，可能还有其他瓶颈。"
+  ]
+}
