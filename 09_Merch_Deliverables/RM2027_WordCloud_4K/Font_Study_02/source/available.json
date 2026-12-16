@@ -1,0 +1,290 @@
+[
+  {
+    "name": "M PLUS 1",
+    "weight": 900,
+    "file": "fonts/MPLUS1-900.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=M+PLUS+1%3Awght%40900&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "M PLUS 2",
+    "weight": 900,
+    "file": "fonts/MPLUS2-900.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=M+PLUS+2%3Awght%40900&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "M PLUS 1p",
+    "weight": 900,
+    "file": "fonts/MPLUS1p-900.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=M+PLUS+1p%3Awght%40900&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "M PLUS 1 Code",
+    "weight": 700,
+    "file": "fonts/MPLUS1Code-700.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=M+PLUS+1+Code%3Awght%40700&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Kosugi",
+    "weight": 400,
+    "file": "fonts/Kosugi-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Kosugi%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Kosugi Maru",
+    "weight": 400,
+    "file": "fonts/KosugiMaru-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Kosugi+Maru%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Sawarabi Gothic",
+    "weight": 400,
+    "file": "fonts/SawarabiGothic-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Sawarabi+Gothic%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Sawarabi Mincho",
+    "weight": 400,
+    "file": "fonts/SawarabiMincho-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Sawarabi+Mincho%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Zen Kaku Gothic Antique",
+    "weight": 900,
+    "file": "fonts/ZenKakuGothicAntique-900.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+Antique%3Awght%40900&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Zen Maru Gothic",
+    "weight": 900,
+    "file": "fonts/ZenMaruGothic-900.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic%3Awght%40900&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Klee One",
+    "weight": 600,
+    "file": "fonts/KleeOne-600.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Klee+One%3Awght%40600&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Hina Mincho",
+    "weight": 400,
+    "file": "fonts/HinaMincho-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Hina+Mincho%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Shippori Antique",
+    "weight": 400,
+    "file": "fonts/ShipporiAntique-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Shippori+Antique%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Shippori Antique B1",
+    "weight": 400,
+    "file": "fonts/ShipporiAntiqueB1-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Shippori+Antique+B1%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Kaisei HarunoUmi",
+    "weight": 700,
+    "file": "fonts/KaiseiHarunoUmi-700.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Kaisei+HarunoUmi%3Awght%40700&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Kaisei Opti",
+    "weight": 700,
+    "file": "fonts/KaiseiOpti-700.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Kaisei+Opti%3Awght%40700&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Kiwi Maru",
+    "weight": 500,
+    "file": "fonts/KiwiMaru-500.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Kiwi+Maru%3Awght%40500&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Hachi Maru Pop",
+    "weight": 400,
+    "file": "fonts/HachiMaruPop-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Hachi+Maru+Pop%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Rampart One",
+    "weight": 400,
+    "file": "fonts/RampartOne-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Rampart+One%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "RocknRoll One",
+    "weight": 400,
+    "file": "fonts/RocknRollOne-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=RocknRoll+One%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Mochiy Pop P One",
+    "weight": 400,
+    "file": "fonts/MochiyPopPOne-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Mochiy+Pop+P+One%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Kaisei Tokumin",
+    "weight": 800,
+    "file": "fonts/KaiseiTokumin-800.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Kaisei+Tokumin%3Awght%40800&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Zen Antique",
+    "weight": 400,
+    "file": "fonts/ZenAntique-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Zen+Antique%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Zen Antique Soft",
+    "weight": 400,
+    "file": "fonts/ZenAntiqueSoft-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Zen+Antique+Soft%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Yuji Syuku",
+    "weight": 400,
+    "file": "fonts/YujiSyuku-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Yuji+Syuku%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Yuji Mai",
+    "weight": 400,
+    "file": "fonts/YujiMai-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Yuji+Mai%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Zen Old Mincho",
+    "weight": 900,
+    "file": "fonts/ZenOldMincho-900.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Zen+Old+Mincho%3Awght%40900&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "WDXL Lubrifont TC",
+    "weight": 400,
+    "file": "fonts/WDXLLubrifontTC-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=WDXL+Lubrifont+TC%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "WDXL Lubrifont JP N",
+    "weight": 400,
+    "file": "fonts/WDXLLubrifontJPN-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=WDXL+Lubrifont+JP+N%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Chiron GoRound TC",
+    "weight": 900,
+    "file": "fonts/ChironGoRoundTC-900.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC%3Awght%40900&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Chiron Hei HK",
+    "weight": 900,
+    "file": "fonts/ChironHeiHK-900.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Chiron+Hei+HK%3Awght%40900&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Chiron Sung HK",
+    "weight": 900,
+    "file": "fonts/ChironSungHK-900.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Chiron+Sung+HK%3Awght%40900&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Iansui",
+    "weight": 400,
+    "file": "fonts/Iansui-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Iansui%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Chocolate Classical Sans",
+    "weight": 400,
+    "file": "fonts/ChocolateClassicalSans-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Chocolate+Classical+Sans%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Huninn",
+    "weight": 400,
+    "file": "fonts/Huninn-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Huninn%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "LXGW WenKai Mono TC",
+    "weight": 700,
+    "file": "fonts/LXGWWenKaiMonoTC-700.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=LXGW+WenKai+Mono+TC%3Awght%40700&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Noto Sans TC",
+    "weight": 900,
+    "file": "fonts/NotoSansTC-900.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Noto+Sans+TC%3Awght%40900&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Noto Sans HK",
+    "weight": 900,
+    "file": "fonts/NotoSansHK-900.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Noto+Sans+HK%3Awght%40900&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Noto Serif TC",
+    "weight": 900,
+    "file": "fonts/NotoSerifTC-900.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Noto+Serif+TC%3Awght%40900&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Noto Serif HK",
+    "weight": 900,
+    "file": "fonts/NotoSerifHK-900.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Noto+Serif+HK%3Awght%40900&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "IBM Plex Sans JP",
+    "weight": 700,
+    "file": "fonts/IBMPlexSansJP-700.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP%3Awght%40700&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "BIZ UDPMincho",
+    "weight": 700,
+    "file": "fonts/BIZUDPMincho-700.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=BIZ+UDPMincho%3Awght%40700&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "BIZ UDGothic",
+    "weight": 700,
+    "file": "fonts/BIZUDGothic-700.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=BIZ+UDGothic%3Awght%40700&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "BIZ UDMincho",
+    "weight": 700,
+    "file": "fonts/BIZUDMincho-700.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=BIZ+UDMincho%3Awght%40700&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Murecho",
+    "weight": 900,
+    "file": "fonts/Murecho-900.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Murecho%3Awght%40900&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "LINE Seed JP",
+    "weight": 800,
+    "file": "fonts/LINESeedJP-800.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=LINE+Seed+JP%3Awght%40800&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Yomogi",
+    "weight": 400,
+    "file": "fonts/Yomogi-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Yomogi%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Yusei Magic",
+    "weight": 400,
+    "file": "fonts/YuseiMagic-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Yusei+Magic%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  }
+]

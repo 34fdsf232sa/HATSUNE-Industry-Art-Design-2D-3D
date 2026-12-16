@@ -1,0 +1,638 @@
+[
+  {
+    "id": "00",
+    "name": "Source Han Sans TC Heavy",
+    "alias": "思源黑体 繁体 Heavy",
+    "file": "fonts/SourceHanSansTC-Heavy.otf",
+    "group": "仓库原版",
+    "source": "https://github.com/adobe-fonts/source-han-sans",
+    "shape_match": 1.0,
+    "digest": "4174900f72f6117a72cb0ba7dce27cff1e79d41990567ebefb713c80856d956f",
+    "rm2027": {
+      "coverage": 840,
+      "count": 1195,
+      "size_adjustment": 0
+    },
+    "deskmat": {
+      "coverage": 840,
+      "count": 1096,
+      "size_adjustment": 2
+    }
+  },
+  {
+    "name": "Microsoft YaHei",
+    "file": "C:/Windows/Fonts/msyhbd.ttc",
+    "source": "Windows local font",
+    "id": "01",
+    "alias": "微软雅黑",
+    "group": "接近初稿",
+    "shape_match": 0.8152,
+    "digest": "efff41d26884568a5e6e8902301a45ed4dc68283aba5a9a3728f60e51c74d6c7",
+    "rm2027": {
+      "coverage": 840,
+      "count": 1210,
+      "size_adjustment": 0
+    },
+    "deskmat": {
+      "coverage": 840,
+      "count": 1124,
+      "size_adjustment": 2
+    }
+  },
+  {
+    "name": "IBM Plex Sans JP",
+    "weight": 700,
+    "file": "fonts/IBMPlexSansJP-700.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP%3Awght%40700&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB",
+    "id": "02",
+    "alias": "",
+    "group": "接近初稿",
+    "shape_match": 0.7928,
+    "digest": "1ac969670b1ff7b2f03d22ddb2e03bd545d189a73cddfc03780baab34cedb905",
+    "rm2027": {
+      "coverage": 840,
+      "count": 1279,
+      "size_adjustment": 0
+    },
+    "deskmat": {
+      "coverage": 840,
+      "count": 1028,
+      "size_adjustment": 1
+    }
+  },
+  {
+    "name": "M PLUS 1 Code",
+    "weight": 700,
+    "file": "fonts/MPLUS1Code-700.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=M+PLUS+1+Code%3Awght%40700&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB",
+    "id": "03",
+    "alias": "",
+    "group": "接近初稿",
+    "shape_match": 0.7784,
+    "digest": "e42eeadb36f46ae144e1735070cdca4a4b2f772372ecefe44899e8b8ad58ff24",
+    "rm2027": {
+      "coverage": 840,
+      "count": 1248,
+      "size_adjustment": 0
+    },
+    "deskmat": {
+      "coverage": 840,
+      "count": 1026,
+      "size_adjustment": 1
+    }
+  },
+  {
+    "name": "Meiryo",
+    "file": "C:/Windows/Fonts/meiryob.ttc",
+    "source": "Windows local font",
+    "id": "04",
+    "alias": "",
+    "group": "接近初稿",
+    "shape_match": 0.8023,
+    "digest": "d8b28e9ff6de9c65ed934d6e632bc49f62a4d4ac5023ff271ff2ae9897897b6a",
+    "rm2027": {
+      "coverage": 840,
+      "count": 1303,
+      "size_adjustment": 0
+    },
+    "deskmat": {
+      "coverage": 840,
+      "count": 1053,
+      "size_adjustment": 1
+    }
+  },
+  {
+    "name": "Malgun Gothic",
+    "file": "C:/Windows/Fonts/malgunbd.ttf",
+    "source": "Windows local font",
+    "id": "05",
+    "alias": "",
+    "group": "接近初稿",
+    "shape_match": 0.7127,
+    "digest": "5e5ce08a35f5b468d32025ac432c22a26ed0a108eb5bd0184cdc5cd578a4d637",
+    "rm2027": {
+      "coverage": 840,
+      "count": 1364,
+      "size_adjustment": 0
+    },
+    "deskmat": {
+      "coverage": 840,
+      "count": 1120,
+      "size_adjustment": 1
+    }
+  },
+  {
+    "name": "Nanum Gothic",
+    "file": "C:/Windows/Fonts/NanumGothic-Bold.ttf",
+    "source": "Windows local font",
+    "id": "06",
+    "alias": "",
+    "group": "接近初稿",
+    "shape_match": 0.5285,
+    "digest": "a45e988f8278aae44c937ebc981ec54be9f0d92d86b9e45ae0cc8670440039c2",
+    "rm2027": {
+      "coverage": 840,
+      "count": 1410,
+      "size_adjustment": 0
+    },
+    "deskmat": {
+      "coverage": 840,
+      "count": 1132,
+      "size_adjustment": 1
+    }
+  },
+  {
+    "name": "BIZ UDGothic",
+    "weight": 700,
+    "file": "fonts/BIZUDGothic-700.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=BIZ+UDGothic%3Awght%40700&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB",
+    "id": "07",
+    "alias": "",
+    "group": "方正黑体",
+    "shape_match": 0.7258,
+    "digest": "2f1008f807c9d8aa78e7e63532d8e813866fcb39b92b226d45e9f11633cb23ce",
+    "rm2027": {
+      "coverage": 840,
+      "count": 1317,
+      "size_adjustment": 0
+    },
+    "deskmat": {
+      "coverage": 840,
+      "count": 1091,
+      "size_adjustment": 1
+    }
+  },
+  {
+    "name": "Microsoft JhengHei",
+    "file": "C:/Windows/Fonts/msjhbd.ttc",
+    "source": "Windows local font",
+    "id": "08",
+    "alias": "微软正黑体",
+    "group": "方正黑体",
+    "shape_match": 0.6572,
+    "digest": "1d0c3588d2f2679b0e9e3e405d616b08354ff501fea97cfd9e419477da719ced",
+    "rm2027": {
+      "coverage": 840,
+      "count": 1421,
+      "size_adjustment": 0
+    },
+    "deskmat": {
+      "coverage": 840,
+      "count": 1156,
+      "size_adjustment": 1
+    }
+  },
+  {
+    "name": "Yu Gothic",
+    "file": "C:/Windows/Fonts/YuGothB.ttc",
+    "source": "Windows local font",
+    "id": "09",
+    "alias": "游黑体",
+    "group": "方正黑体",
+    "shape_match": 0.7393,
+    "digest": "68aeff354cd8da543b1557bcabb6f9f052891bca348d86d692d65e92b742e537",
+    "rm2027": {
+      "coverage": 840,
+      "count": 1358,
+      "size_adjustment": 0
+    },
+    "deskmat": {
+      "coverage": 840,
+      "count": 1115,
+      "size_adjustment": 1
+    }
+  },
+  {
+    "name": "DengXian",
+    "file": "C:/Windows/Fonts/Dengb.ttf",
+    "source": "Windows local font",
+    "id": "10",
+    "alias": "等线",
+    "group": "方正黑体",
+    "shape_match": 0.6454,
+    "digest": "2418bae20ee312b2c48f2e90ebdccc8774b08afd21b78bf8f12ec294cf55fd6b",
+    "rm2027": {
+      "coverage": 840,
+      "count": 1427,
+      "size_adjustment": 0
+    },
+    "deskmat": {
+      "coverage": 840,
+      "count": 1155,
+      "size_adjustment": 1
+    }
+  },
+  {
+    "name": "MiSans",
+    "file": "C:/Windows/Fonts/MiSans-Regular.otf",
+    "source": "Windows local font",
+    "id": "11",
+    "alias": "",
+    "group": "方正黑体",
+    "shape_match": 0.5837,
+    "digest": "8e7355ab879792e6f72f54f30687ba29ffaa1a7421383846c0782657ee7092bc",
+    "rm2027": {
+      "coverage": 840,
+      "count": 1476,
+      "size_adjustment": 0
+    },
+    "deskmat": {
+      "coverage": 840,
+      "count": 1189,
+      "size_adjustment": 1
+    }
+  },
+  {
+    "name": "SimHei",
+    "file": "C:/Windows/Fonts/simhei.ttf",
+    "source": "Windows local font",
+    "id": "12",
+    "alias": "黑体",
+    "group": "方正黑体",
+    "shape_match": 0.5647,
+    "digest": "e920f854eb5251bea2b6b00a13419cb2bef3339a7e4d616d84e46cf8bd941548",
+    "rm2027": {
+      "coverage": 840,
+      "count": 1483,
+      "size_adjustment": 0
+    },
+    "deskmat": {
+      "coverage": 840,
+      "count": 1192,
+      "size_adjustment": 1
+    }
+  },
+  {
+    "name": "Huninn",
+    "weight": 400,
+    "file": "fonts/Huninn-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Huninn%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB",
+    "id": "13",
+    "alias": "粉圆",
+    "group": "柔和与圆角",
+    "shape_match": 0.603,
+    "digest": "d35ef75b7df90e0a89b679513151f1ed55154c21c7bfe4cb390d4c72a0e26a23",
+    "rm2027": {
+      "coverage": 840,
+      "count": 1460,
+      "size_adjustment": 0
+    },
+    "deskmat": {
+      "coverage": 840,
+      "count": 1162,
+      "size_adjustment": 1
+    }
+  },
+  {
+    "name": "Kiwi Maru",
+    "weight": 500,
+    "file": "fonts/KiwiMaru-500.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Kiwi+Maru%3Awght%40500&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB",
+    "id": "14",
+    "alias": "",
+    "group": "柔和与圆角",
+    "shape_match": 0.6157,
+    "digest": "378a835fb1abb49d89c1ee388019eac7db519706640b89512f82a91be7faf75f",
+    "rm2027": {
+      "coverage": 840,
+      "count": 1441,
+      "size_adjustment": 0
+    },
+    "deskmat": {
+      "coverage": 840,
+      "count": 1176,
+      "size_adjustment": 1
+    }
+  },
+  {
+    "name": "Chocolate Classical Sans",
+    "weight": 400,
+    "file": "fonts/ChocolateClassicalSans-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Chocolate+Classical+Sans%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB",
+    "id": "15",
+    "alias": "巧克力经典黑",
+    "group": "柔和与圆角",
+    "shape_match": 0.6052,
+    "digest": "181fa8d6c0cae4da3c8756691608978a6f9dc2d7c734bcfe36830cccf52eeda7",
+    "rm2027": {
+      "coverage": 840,
+      "count": 1469,
+      "size_adjustment": 0
+    },
+    "deskmat": {
+      "coverage": 840,
+      "count": 1203,
+      "size_adjustment": 1
+    }
+  },
+  {
+    "name": "Sawarabi Gothic",
+    "weight": 400,
+    "file": "fonts/SawarabiGothic-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Sawarabi+Gothic%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB",
+    "id": "16",
+    "alias": "",
+    "group": "柔和与圆角",
+    "shape_match": 0.6431,
+    "digest": "002cffc7ec4be6541ff21c6477bf4c1e8fd55a4f10b71c1c356e1a72968bc879",
+    "rm2027": {
+      "coverage": 840,
+      "count": 1414,
+      "size_adjustment": 0
+    },
+    "deskmat": {
+      "coverage": 840,
+      "count": 1152,
+      "size_adjustment": 1
+    }
+  },
+  {
+    "name": "Kosugi",
+    "weight": 400,
+    "file": "fonts/Kosugi-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Kosugi%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB",
+    "id": "17",
+    "alias": "",
+    "group": "柔和与圆角",
+    "shape_match": 0.6375,
+    "digest": "d696719ff2fd52bfc679dc70489763f711c6b92ffa83aaee0354bcd0715921cd",
+    "rm2027": {
+      "coverage": 840,
+      "count": 1452,
+      "size_adjustment": 0
+    },
+    "deskmat": {
+      "coverage": 840,
+      "count": 1169,
+      "size_adjustment": 1
+    }
+  },
+  {
+    "name": "Shippori Antique",
+    "weight": 400,
+    "file": "fonts/ShipporiAntique-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Shippori+Antique%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB",
+    "id": "18",
+    "alias": "",
+    "group": "柔和与圆角",
+    "shape_match": 0.6926,
+    "digest": "1a8794a256087c0f591740729b802f8f35b9029c03538c24022abf9664540231",
+    "rm2027": {
+      "coverage": 840,
+      "count": 1399,
+      "size_adjustment": 0
+    },
+    "deskmat": {
+      "coverage": 840,
+      "count": 1154,
+      "size_adjustment": 1
+    }
+  },
+  {
+    "name": "BIZ UDPMincho",
+    "weight": 700,
+    "file": "fonts/BIZUDPMincho-700.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=BIZ+UDPMincho%3Awght%40700&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB",
+    "id": "19",
+    "alias": "",
+    "group": "明朝与宋体",
+    "shape_match": 0.765,
+    "digest": "d7c8d67e94d47d653af5f660e49ad3beece700b8ac27332101b9d486f592d7cd",
+    "rm2027": {
+      "coverage": 840,
+      "count": 1313,
+      "size_adjustment": 0
+    },
+    "deskmat": {
+      "coverage": 840,
+      "count": 1048,
+      "size_adjustment": 1
+    }
+  },
+  {
+    "name": "Yu Mincho",
+    "file": "C:/Windows/Fonts/yumindb.ttf",
+    "source": "Windows local font",
+    "id": "20",
+    "alias": "游明朝",
+    "group": "明朝与宋体",
+    "shape_match": 0.5727,
+    "digest": "318f55ea5f09ca5bee1f56ff61b1b92db2fb3cbf786275847446684bdf0fd6e3",
+    "rm2027": {
+      "coverage": 840,
+      "count": 1472,
+      "size_adjustment": 0
+    },
+    "deskmat": {
+      "coverage": 840,
+      "count": 1200,
+      "size_adjustment": 1
+    }
+  },
+  {
+    "name": "Sawarabi Mincho",
+    "weight": 400,
+    "file": "fonts/SawarabiMincho-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Sawarabi+Mincho%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB",
+    "id": "21",
+    "alias": "",
+    "group": "明朝与宋体",
+    "shape_match": 0.5293,
+    "digest": "a6ae6b1cf2b3e9ca9118e25c548a7bb8259d3431d30d701ce7c2546c5b991293",
+    "rm2027": {
+      "coverage": 840,
+      "count": 1489,
+      "size_adjustment": 0
+    },
+    "deskmat": {
+      "coverage": 840,
+      "count": 1223,
+      "size_adjustment": 1
+    }
+  },
+  {
+    "name": "Hina Mincho",
+    "weight": 400,
+    "file": "fonts/HinaMincho-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Hina+Mincho%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB",
+    "id": "22",
+    "alias": "",
+    "group": "明朝与宋体",
+    "shape_match": 0.4656,
+    "digest": "7306b3e308aa816e039febf35c2e0bab4c63c0984da42ef0042678af225817ea",
+    "rm2027": {
+      "coverage": 840,
+      "count": 1552,
+      "size_adjustment": 0
+    },
+    "deskmat": {
+      "coverage": 840,
+      "count": 1245,
+      "size_adjustment": 1
+    }
+  },
+  {
+    "name": "SimSun",
+    "file": "C:/Windows/Fonts/simsun.ttc",
+    "source": "Windows local font",
+    "id": "23",
+    "alias": "宋体",
+    "group": "明朝与宋体",
+    "shape_match": 0.396,
+    "digest": "665ddfa9224c9f36e03ae4a425cee81dd99673f5ea1b4f5ef97a86caadee2492",
+    "rm2027": {
+      "coverage": 840,
+      "count": 1643,
+      "size_adjustment": 0
+    },
+    "deskmat": {
+      "coverage": 840,
+      "count": 1161,
+      "size_adjustment": 0
+    }
+  },
+  {
+    "name": "MS Mincho",
+    "file": "C:/Windows/Fonts/msmincho.ttc",
+    "source": "Windows local font",
+    "id": "24",
+    "alias": "",
+    "group": "明朝与宋体",
+    "shape_match": 0.3855,
+    "digest": "d72bd735828831ad94e7664ae66d2c7f515ea612c59efc694104b96fe4edddfb",
+    "rm2027": {
+      "coverage": 840,
+      "count": 1639,
+      "size_adjustment": 0
+    },
+    "deskmat": {
+      "coverage": 840,
+      "count": 1173,
+      "size_adjustment": 0
+    }
+  },
+  {
+    "name": "Klee One",
+    "weight": 600,
+    "file": "fonts/KleeOne-600.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Klee+One%3Awght%40600&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB",
+    "id": "25",
+    "alias": "",
+    "group": "手写与实验",
+    "shape_match": 0.4569,
+    "digest": "8aff2234b551befedc7da25ec1a308578b221616c4ea62e62436e736b6ea2a35",
+    "rm2027": {
+      "coverage": 840,
+      "count": 1558,
+      "size_adjustment": 0
+    },
+    "deskmat": {
+      "coverage": 840,
+      "count": 1115,
+      "size_adjustment": 0
+    }
+  },
+  {
+    "name": "FangSong",
+    "file": "C:/Windows/Fonts/simfang.ttf",
+    "source": "Windows local font",
+    "id": "26",
+    "alias": "仿宋",
+    "group": "手写与实验",
+    "shape_match": 0.2988,
+    "digest": "87b2560a9eaabcfd15333294cf6ba7fbd18e7e15a24faa6c3b2ee754123080cd",
+    "rm2027": {
+      "coverage": 840,
+      "count": 1678,
+      "size_adjustment": 0
+    },
+    "deskmat": {
+      "coverage": 840,
+      "count": 1195,
+      "size_adjustment": 0
+    }
+  },
+  {
+    "name": "Yomogi",
+    "weight": 400,
+    "file": "fonts/Yomogi-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Yomogi%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB",
+    "id": "27",
+    "alias": "",
+    "group": "手写与实验",
+    "shape_match": 0.3415,
+    "digest": "2b1da4b7f43b891e3f0818a520507c22ec3ca6ac29d89a294ab2decfc6913ecf",
+    "rm2027": {
+      "coverage": 840,
+      "count": 1657,
+      "size_adjustment": 0
+    },
+    "deskmat": {
+      "coverage": 840,
+      "count": 1188,
+      "size_adjustment": 0
+    }
+  },
+  {
+    "name": "Hachi Maru Pop",
+    "weight": 400,
+    "file": "fonts/HachiMaruPop-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Hachi+Maru+Pop%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB",
+    "id": "28",
+    "alias": "",
+    "group": "手写与实验",
+    "shape_match": 0.44,
+    "digest": "dc220be891ae892b418ab82b646dd5b13ce77b7956709ea7cc47588e5783c884",
+    "rm2027": {
+      "coverage": 840,
+      "count": 1525,
+      "size_adjustment": 0
+    },
+    "deskmat": {
+      "coverage": 840,
+      "count": 1229,
+      "size_adjustment": 1
+    }
+  },
+  {
+    "name": "Rampart One",
+    "weight": 400,
+    "file": "fonts/RampartOne-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Rampart+One%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB",
+    "id": "29",
+    "alias": "",
+    "group": "手写与实验",
+    "shape_match": 0.2625,
+    "digest": "7b04c0a4082560bcf93f40377ad0ab579c321c045a66a74db02d3704d2bbbea4",
+    "rm2027": {
+      "coverage": 840,
+      "count": 1584,
+      "size_adjustment": 0
+    },
+    "deskmat": {
+      "coverage": 840,
+      "count": 1268,
+      "size_adjustment": 1
+    }
+  },
+  {
+    "name": "MS Gothic",
+    "file": "C:/Windows/Fonts/msgothic.ttc",
+    "source": "Windows local font",
+    "id": "30",
+    "alias": "",
+    "group": "手写与实验",
+    "shape_match": 0.6028,
+    "digest": "6c0bd66cdf1590f32effb27a8928bbeb544937680c1614699fd89baf8509580f",
+    "rm2027": {
+      "coverage": 840,
+      "count": 1465,
+      "size_adjustment": 0
+    },
+    "deskmat": {
+      "coverage": 840,
+      "count": 1190,
+      "size_adjustment": 1
+    }
+  }
+]

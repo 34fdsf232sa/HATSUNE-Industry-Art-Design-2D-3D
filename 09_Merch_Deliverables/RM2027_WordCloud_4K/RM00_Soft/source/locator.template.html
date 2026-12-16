@@ -1,0 +1,978 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RM2027 词云定位</title>
+  <style>
+    :root {
+      --bg: #05080b;
+      --surface: #0b1117;
+      --surface-elevated: #101923;
+      --border: rgba(148, 163, 184, 0.16);
+      --border-strong: rgba(148, 163, 184, 0.3);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --team: #00e5a3;
+      --team-bg: rgba(0, 229, 163, 0.12);
+      --team-glow: rgba(0, 229, 163, 0.45);
+      --school: #38bdf8;
+      --school-bg: rgba(56, 189, 248, 0.12);
+      --school-glow: rgba(56, 189, 248, 0.45);
+      --radius: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.45;
+    }
+
+    .app {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 16px 16px 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .title {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      color: var(--text);
+    }
+
+    .segmented {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 3px;
+      gap: 3px;
+    }
+
+    .seg-btn {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font: inherit;
+      font-size: 13px;
+      font-weight: 500;
+      padding: 6px 14px;
+      border-radius: 7px;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .seg-btn:hover {
+      color: var(--text);
+    }
+
+    .seg-btn[aria-pressed="true"] {
+      background: linear-gradient(135deg, rgba(0, 229, 163, 0.2), rgba(56, 189, 248, 0.2));
+      color: var(--text);
+      box-shadow: inset 0 0 0 1px rgba(0, 229, 163, 0.35);
+    }
+
+    .controls {
+      display: flex;
+      align-items: stretch;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .search-wrap {
+      position: relative;
+      flex: 1 1 320px;
+      min-width: 0;
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 16px;
+      height: 16px;
+      color: var(--muted);
+      pointer-events: none;
+    }
+
+    .search-input {
+      width: 100%;
+      height: 40px;
+      padding: 0 36px 0 36px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      color: var(--text);
+      font: inherit;
+      font-size: 14px;
+      outline: none;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .search-input::placeholder {
+      color: var(--muted);
+    }
+
+    .search-input:focus {
+      border-color: rgba(0, 229, 163, 0.6);
+      box-shadow: 0 0 0 3px rgba(0, 229, 163, 0.12);
+    }
+
+    .input-clear {
+      position: absolute;
+      right: 8px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 24px;
+      height: 24px;
+      border: 0;
+      border-radius: 6px;
+      background: transparent;
+      color: var(--muted);
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+    }
+
+    .input-clear.visible {
+      display: flex;
+    }
+
+    .input-clear:hover {
+      color: var(--text);
+      background: rgba(148, 163, 184, 0.14);
+    }
+
+    .dropdown {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: calc(100% + 6px);
+      background: var(--surface-elevated);
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.65);
+      max-height: 300px;
+      overflow-y: auto;
+      z-index: 30;
+      display: none;
+    }
+
+    .dropdown.open {
+      display: block;
+    }
+
+    .dropdown-item {
+      width: 100%;
+      text-align: left;
+      border: 0;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.08);
+      background: transparent;
+      color: var(--text);
+      font: inherit;
+      padding: 10px 12px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .dropdown-item:last-child {
+      border-bottom: 0;
+    }
+
+    .dropdown-item:hover,
+    .dropdown-item.active {
+      background: rgba(0, 229, 163, 0.12);
+    }
+
+    .item-main {
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .item-team {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .item-school {
+      font-size: 12px;
+      color: var(--muted);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .item-events {
+      font-size: 11px;
+      color: var(--team);
+      flex-shrink: 0;
+      white-space: nowrap;
+    }
+
+    .dropdown-empty {
+      padding: 14px 12px;
+      font-size: 13px;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    .actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      appearance: none;
+      height: 40px;
+      padding: 0 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font: inherit;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background 0.15s ease, opacity 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .btn:hover:not(:disabled) {
+      border-color: rgba(0, 229, 163, 0.55);
+      background: var(--surface-elevated);
+    }
+
+    .btn.is-active {
+      border-color: var(--team);
+      background: rgba(0, 229, 163, 0.14);
+      color: var(--team);
+    }
+
+    .btn:disabled {
+      opacity: 0.4;
+      cursor: default;
+    }
+
+    .stage-card {
+      position: relative;
+      background: #030507;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .stage-inner {
+      position: relative;
+      width: 100%;
+    }
+
+    .stage-img {
+      display: block;
+      width: 100%;
+      height: auto;
+      user-select: none;
+      -webkit-user-drag: none;
+    }
+
+    .overlay {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+
+    .marker {
+      position: absolute;
+      border-radius: 4px;
+      transition: all 0.18s ease;
+    }
+
+    .marker-team {
+      border: 2px solid var(--team);
+      background: var(--team-bg);
+      box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.7), 0 0 18px var(--team-glow);
+    }
+
+    .marker-school {
+      border: 2px solid var(--school);
+      background: var(--school-bg);
+      box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.7), 0 0 18px var(--school-glow);
+    }
+
+    .marker-tag {
+      position: absolute;
+      left: 0;
+      font-size: 11px;
+      font-weight: 600;
+      line-height: 1;
+      padding: 4px 7px;
+      border-radius: 5px;
+      white-space: nowrap;
+      color: #041014;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.55);
+    }
+
+    .marker-tag.pos-top {
+      bottom: calc(100% + 5px);
+    }
+
+    .marker-tag.pos-bottom {
+      top: calc(100% + 5px);
+    }
+
+    .marker-tag.align-right {
+      left: auto;
+      right: 0;
+    }
+
+    .marker-team .marker-tag {
+      background: var(--team);
+    }
+
+    .marker-school .marker-tag {
+      background: var(--school);
+    }
+
+    .zoom-panel {
+      display: none;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .zoom-panel.visible {
+      display: grid;
+    }
+
+    .zoom-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .zoom-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      min-width: 0;
+    }
+
+    .zoom-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .dot-team {
+      background: var(--team);
+      box-shadow: 0 0 8px var(--team-glow);
+    }
+
+    .dot-school {
+      background: var(--school);
+      box-shadow: 0 0 8px var(--school-glow);
+    }
+
+    .zoom-name {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .zoom-meta {
+      font-size: 12px;
+      color: var(--muted);
+      flex-shrink: 0;
+      white-space: nowrap;
+    }
+
+    .zoom-viewport {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 2.5 / 1;
+      overflow: hidden;
+      background: #030507;
+    }
+
+    .zoom-img {
+      position: absolute;
+      max-width: none;
+      display: block;
+      user-select: none;
+      -webkit-user-drag: none;
+    }
+
+    .zoom-box {
+      position: absolute;
+      border-radius: 4px;
+      pointer-events: none;
+    }
+
+    .zoom-box.team {
+      border: 2px solid var(--team);
+      box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.65), 0 0 14px var(--team-glow);
+    }
+
+    .zoom-box.school {
+      border: 2px solid var(--school);
+      box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.65), 0 0 14px var(--school-glow);
+    }
+
+    .zoom-missing {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    @media (max-width: 680px) {
+      .app {
+        padding: 12px 12px 24px;
+        gap: 12px;
+      }
+
+      .title {
+        font-size: 16px;
+      }
+
+      .search-wrap {
+        flex-basis: 100%;
+      }
+
+      .actions {
+        width: 100%;
+      }
+
+      .actions .btn {
+        flex: 1 1 auto;
+        text-align: center;
+      }
+
+      .zoom-panel {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <h1 class="title">RM2027 词云定位</h1>
+      <div class="segmented" role="group" aria-label="载体切换">
+        <button type="button" class="seg-btn" id="btn-pad" data-carrier="pad" aria-pressed="true">鼠标垫</button>
+        <button type="button" class="seg-btn" id="btn-brick" data-carrier="brick" aria-pressed="false">亚克力砖</button>
+      </div>
+    </header>
+
+    <section class="controls">
+      <div class="search-wrap">
+        <svg class="search-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.8"/>
+          <path d="M13.5 13.5L17 17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <input
+          id="search-input"
+          class="search-input"
+          type="text"
+          placeholder="输入校名或队名搜索…"
+          autocomplete="off"
+          spellcheck="false"
+        >
+        <button type="button" id="input-clear" class="input-clear" aria-label="清空输入">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+            <path d="M3 3L11 11M11 3L3 11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <div id="dropdown" class="dropdown" role="listbox"></div>
+      </div>
+      <div class="actions">
+        <button type="button" class="btn" id="quick-chuyin" data-quick="初音重工">初音重工</button>
+        <button type="button" class="btn" id="quick-tianyue" data-quick="天钺">天钺</button>
+        <button type="button" class="btn" id="btn-clear" disabled>清除</button>
+      </div>
+    </section>
+
+    <section class="stage-card">
+      <div class="stage-inner">
+        <img id="preview-img" class="stage-img" src="./Pad_3840x1707.png" alt="RM2027 词云预览">
+        <div id="overlay" class="overlay"></div>
+      </div>
+    </section>
+
+    <section id="zoom-panel" class="zoom-panel" aria-label="局部放大">
+      <article class="zoom-card">
+        <header class="zoom-head">
+          <div class="zoom-title">
+            <span class="dot dot-team"></span>
+            <span class="zoom-name" id="zoom-team-name"></span>
+          </div>
+          <span class="zoom-meta" id="zoom-team-events"></span>
+        </header>
+        <div class="zoom-viewport" id="zoom-team-view"></div>
+      </article>
+      <article class="zoom-card">
+        <header class="zoom-head">
+          <div class="zoom-title">
+            <span class="dot dot-school"></span>
+            <span class="zoom-name" id="zoom-school-name"></span>
+          </div>
+          <span class="zoom-meta">学校</span>
+        </header>
+        <div class="zoom-viewport" id="zoom-school-view"></div>
+      </article>
+    </section>
+  </main>
+
+  <script id="layout-data" type="application/json">__LAYOUT_JSON__</script>
+  <script>
+    (function () {
+      const CARRIERS = {
+        pad: { src: "./Pad_3840x1707.png", width: 3840, height: 1707 },
+        brick: { src: "./Brick_3840x2160.png", width: 3840, height: 2160 }
+      };
+
+      const DATA = JSON.parse(document.getElementById('layout-data').textContent);
+      const state = {
+        carrier: "pad",
+        selected: null,
+        activeIndex: -1,
+        matches: []
+      };
+
+      const btnPad = document.getElementById("btn-pad");
+      const btnBrick = document.getElementById("btn-brick");
+      const searchInput = document.getElementById("search-input");
+      const inputClear = document.getElementById("input-clear");
+      const dropdown = document.getElementById("dropdown");
+      const quickButtons = Array.from(document.querySelectorAll("[data-quick]"));
+      const btnClear = document.getElementById("btn-clear");
+      const previewImg = document.getElementById("preview-img");
+      const overlay = document.getElementById("overlay");
+      const zoomPanel = document.getElementById("zoom-panel");
+      const zoomTeamName = document.getElementById("zoom-team-name");
+      const zoomTeamEvents = document.getElementById("zoom-team-events");
+      const zoomTeamView = document.getElementById("zoom-team-view");
+      const zoomSchoolName = document.getElementById("zoom-school-name");
+      const zoomSchoolView = document.getElementById("zoom-school-view");
+
+      function getCurrentImageSrc() {
+        return CARRIERS[state.carrier].src;
+      }
+
+      function getNaturalAspect() {
+        if (previewImg.naturalWidth && previewImg.naturalHeight) {
+          return previewImg.naturalWidth / previewImg.naturalHeight;
+        }
+        const spec = CARRIERS[state.carrier];
+        return spec.width / spec.height;
+      }
+
+      function isSubsequence(needle, haystack) {
+        let i = 0;
+        for (let j = 0; j < haystack.length && i < needle.length; j++) {
+          if (haystack[j] === needle[i]) i++;
+        }
+        return i === needle.length;
+      }
+
+      function scoreText(term, target) {
+        if (!target) return 0;
+        const t = target.toLowerCase();
+        if (t === term) return 120;
+        if (t.startsWith(term)) return 95;
+        const idx = t.indexOf(term);
+        if (idx !== -1) return 75 - Math.min(idx, 20);
+        if (isSubsequence(term, t)) return 40;
+        return 0;
+      }
+
+      function searchTeams(query) {
+        const raw = query.trim().toLowerCase();
+        if (!raw) {
+          return DATA.teams.slice(0, 40);
+        }
+        const terms = raw.split(/\s+/).filter(Boolean);
+        const scored = [];
+        for (let i = 0; i < DATA.teams.length; i++) {
+          const item = DATA.teams[i];
+          let total = 0;
+          let matchedAll = true;
+          for (let k = 0; k < terms.length; k++) {
+            const term = terms[k];
+            const sTeam = scoreText(term, item.team || "");
+            const sSchool = scoreText(term, item.school || "");
+            const best = Math.max(sTeam, sSchool);
+            if (best === 0) {
+              matchedAll = false;
+              break;
+            }
+            total += best + (sTeam > 0 ? 5 : 0);
+          }
+          if (matchedAll) {
+            scored.push({ item: item, score: total });
+          }
+        }
+        scored.sort(function (a, b) {
+          if (b.score !== a.score) return b.score - a.score;
+          return (a.item.team || "").localeCompare(b.item.team || "", "zh-Hans-CN");
+        });
+        return scored.slice(0, 50).map(function (entry) {
+          return entry.item;
+        });
+      }
+
+      function formatEvents(events) {
+        if (Array.isArray(events)) return events.join(" · ");
+        if (typeof events === "string") return events;
+        return "";
+      }
+
+      function renderDropdown(open) {
+        if (!open) {
+          dropdown.classList.remove("open");
+          state.activeIndex = -1;
+          return;
+        }
+        state.matches = searchTeams(searchInput.value);
+        dropdown.innerHTML = "";
+        if (state.matches.length === 0) {
+          const empty = document.createElement("div");
+          empty.className = "dropdown-empty";
+          empty.textContent = "未找到匹配的队伍或学校";
+          dropdown.appendChild(empty);
+          dropdown.classList.add("open");
+          return;
+        }
+        state.matches.forEach(function (item, idx) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "dropdown-item" + (idx === state.activeIndex ? " active" : "");
+          btn.setAttribute("role", "option");
+
+          const main = document.createElement("div");
+          main.className = "item-main";
+
+          const tEl = document.createElement("span");
+          tEl.className = "item-team";
+          tEl.textContent = item.team || "";
+
+          const sEl = document.createElement("span");
+          sEl.className = "item-school";
+          sEl.textContent = item.school || "";
+
+          main.appendChild(tEl);
+          main.appendChild(sEl);
+          btn.appendChild(main);
+
+          const evText = formatEvents(item.events);
+          if (evText) {
+            const evEl = document.createElement("span");
+            evEl.className = "item-events";
+            evEl.textContent = evText;
+            btn.appendChild(evEl);
+          }
+
+          btn.addEventListener("mousedown", function (e) {
+            e.preventDefault();
+            selectTeam(item);
+          });
+          dropdown.appendChild(btn);
+        });
+        dropdown.classList.add("open");
+      }
+
+      function createMarker(box, kind, labelText) {
+        if (!Array.isArray(box) || box.length < 4) return null;
+        const x = box[0];
+        const y = box[1];
+        const w = box[2];
+        const h = box[3];
+
+        const el = document.createElement("div");
+        el.className = "marker marker-" + kind;
+        el.style.left = (x * 100).toFixed(4) + "%";
+        el.style.top = (y * 100).toFixed(4) + "%";
+        el.style.width = (w * 100).toFixed(4) + "%";
+        el.style.height = (h * 100).toFixed(4) + "%";
+
+        const tag = document.createElement("span");
+        tag.className = "marker-tag " + (kind === "team" && y < 0.91 ? "pos-bottom" : "pos-top") + (x + w / 2 > 0.5 ? " align-right" : "");
+        tag.textContent = labelText;
+        tag.style.maxWidth = 'min(46vw, 330px)';
+        tag.style.overflow = 'hidden';
+        tag.style.textOverflow = 'ellipsis';
+        el.appendChild(tag);
+        return el;
+      }
+
+      function renderZoomViewport(container, box, kind) {
+        container.innerHTML = "";
+        if (!Array.isArray(box) || box.length < 4) {
+          const miss = document.createElement("div");
+          miss.className = "zoom-missing";
+          miss.textContent = "当前载体未收录";
+          container.appendChild(miss);
+          return;
+        }
+
+        const x = box[0];
+        const y = box[1];
+        const w = box[2];
+        const h = box[3];
+        const imgAspect = getNaturalAspect();
+        const viewAspect = 2.5;
+        const ratioFactor = viewAspect / imgAspect;
+
+        const minW = Math.max(w * 2.1, 0.09);
+        const minH = Math.max(h * 2.8, 0.065);
+
+        let cw;
+        let ch;
+        if (minW / minH > ratioFactor) {
+          cw = minW;
+          ch = cw / ratioFactor;
+        } else {
+          ch = minH;
+          cw = ch * ratioFactor;
+        }
+
+        if (cw > 1) {
+          cw = 1;
+          ch = cw / ratioFactor;
+        }
+        if (ch > 1) {
+          ch = 1;
+          cw = ch * ratioFactor;
+        }
+
+        let cx = x + w / 2 - cw / 2;
+        let cy = y + h / 2 - ch / 2;
+        cx = Math.max(0, Math.min(1 - cw, cx));
+        cy = Math.max(0, Math.min(1 - ch, cy));
+
+        const img = document.createElement("img");
+        img.className = "zoom-img";
+        img.alt = "";
+        img.src = getCurrentImageSrc();
+        img.style.width = ((1 / cw) * 100).toFixed(4) + "%";
+        img.style.height = ((1 / ch) * 100).toFixed(4) + "%";
+        img.style.left = (-(cx / cw) * 100).toFixed(4) + "%";
+        img.style.top = (-(cy / ch) * 100).toFixed(4) + "%";
+
+        const highlight = document.createElement("div");
+        highlight.className = "zoom-box " + kind;
+        highlight.style.left = (((x - cx) / cw) * 100).toFixed(4) + "%";
+        highlight.style.top = (((y - cy) / ch) * 100).toFixed(4) + "%";
+        highlight.style.width = ((w / cw) * 100).toFixed(4) + "%";
+        highlight.style.height = ((h / ch) * 100).toFixed(4) + "%";
+
+        container.appendChild(img);
+        container.appendChild(highlight);
+      }
+
+      function renderSelection() {
+        overlay.innerHTML = "";
+        const selected = state.selected;
+
+        quickButtons.forEach(function (btn) {
+          const targetName = btn.getAttribute("data-quick");
+          btn.classList.toggle("is-active", Boolean(selected && selected.team === targetName));
+        });
+
+        btnClear.disabled = !selected;
+
+        if (!selected) {
+          zoomPanel.classList.remove("visible");
+          return;
+        }
+
+        const coords = DATA[state.carrier] || {};
+        const teamBox = coords[selected.team];
+        const schoolBox = coords[selected.school];
+
+        const teamMarker = createMarker(teamBox, "team", "队 · " + selected.team);
+        const schoolMarker = createMarker(schoolBox, "school", "校 · " + selected.school);
+        if (schoolMarker) overlay.appendChild(schoolMarker);
+        if (teamMarker) overlay.appendChild(teamMarker);
+        for (const tag of overlay.querySelectorAll('.marker-tag')) {
+          const rect = tag.getBoundingClientRect();
+          const area = overlay.getBoundingClientRect();
+          const dx = Math.min(area.right - 3 - rect.right, Math.max(area.left + 3 - rect.left, 0));
+          tag.style.transform = `translateX(${dx}px)`;
+        }
+
+        zoomTeamName.textContent = selected.team || "";
+        zoomTeamEvents.textContent = formatEvents(selected.events) || "队伍";
+        zoomSchoolName.textContent = selected.school || "";
+
+        renderZoomViewport(zoomTeamView, teamBox, "team");
+        renderZoomViewport(zoomSchoolView, schoolBox, "school");
+        zoomPanel.classList.add("visible");
+      }
+
+      function selectTeam(item) {
+        state.selected = item;
+        searchInput.value = item.team;
+        inputClear.classList.add("visible");
+        renderDropdown(false);
+        renderSelection();
+      }
+
+      function clearSelection() {
+        state.selected = null;
+        searchInput.value = "";
+        inputClear.classList.remove("visible");
+        renderDropdown(false);
+        renderSelection();
+      }
+
+      function switchCarrier(carrier) {
+        if (state.carrier === carrier) return;
+        state.carrier = carrier;
+        btnPad.setAttribute("aria-pressed", carrier === "pad" ? "true" : "false");
+        btnBrick.setAttribute("aria-pressed", carrier === "brick" ? "true" : "false");
+        previewImg.src = getCurrentImageSrc();
+        renderSelection();
+      }
+
+      previewImg.addEventListener("load", function () {
+        if (state.selected) {
+          renderSelection();
+        }
+      });
+
+      btnPad.addEventListener("click", function () {
+        switchCarrier("pad");
+      });
+
+      btnBrick.addEventListener("click", function () {
+        switchCarrier("brick");
+      });
+
+      searchInput.addEventListener("focus", function () {
+        state.activeIndex = -1;
+        renderDropdown(true);
+      });
+
+      searchInput.addEventListener("input", function () {
+        inputClear.classList.toggle("visible", searchInput.value.length > 0);
+        state.activeIndex = -1;
+        renderDropdown(true);
+      });
+
+      searchInput.addEventListener("keydown", function (e) {
+        if (!dropdown.classList.contains("open") || state.matches.length === 0) {
+          if (e.key === "Escape") renderDropdown(false);
+          return;
+        }
+        if (e.key === "ArrowDown") {
+          e.preventDefault();
+          state.activeIndex = (state.activeIndex + 1) % state.matches.length;
+          renderDropdown(true);
+        } else if (e.key === "ArrowUp") {
+          e.preventDefault();
+          state.activeIndex = (state.activeIndex - 1 + state.matches.length) % state.matches.length;
+          renderDropdown(true);
+        } else if (e.key === "Enter") {
+          e.preventDefault();
+          const idx = state.activeIndex >= 0 ? state.activeIndex : 0;
+          if (state.matches[idx]) {
+            selectTeam(state.matches[idx]);
+            searchInput.blur();
+          }
+        } else if (e.key === "Escape") {
+          renderDropdown(false);
+          searchInput.blur();
+        }
+      });
+
+      inputClear.addEventListener("click", function () {
+        searchInput.value = "";
+        inputClear.classList.remove("visible");
+        state.activeIndex = -1;
+        searchInput.focus();
+        renderDropdown(true);
+      });
+
+      document.addEventListener("click", function (e) {
+        if (!e.target.closest(".search-wrap")) {
+          renderDropdown(false);
+        }
+      });
+
+      quickButtons.forEach(function (btn) {
+        const targetName = btn.getAttribute("data-quick");
+        const match = DATA.teams.find(function (t) {
+          return t.team === targetName;
+        }) || DATA.teams.find(function (t) {
+          return (t.team || "").includes(targetName);
+        });
+        if (!match) {
+          btn.disabled = true;
+          return;
+        }
+        btn.addEventListener("click", function () {
+          selectTeam(match);
+        });
+      });
+
+      btnClear.addEventListener("click", clearSelection);
+    })();
+  </script>
+</body>
+</html>

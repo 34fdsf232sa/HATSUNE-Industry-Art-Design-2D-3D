@@ -1,0 +1,39 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RoboMaster · 機甲大師字体对照</title>
+<style>
+*{box-sizing:border-box}html{color-scheme:dark;background:#101214;color:#f0f3f4;font:15px system-ui,'Microsoft YaHei',sans-serif}body{margin:0}main{width:min(96%,1600px);margin:auto;padding:24px 0 60px}header,nav,.line,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,.line{justify-content:space-between}h1{font-size:clamp(19px,2vw,29px);margin:0;letter-spacing:-.6px}strong{color:#60e1ae}button,select,a{background:#1b1f23;color:#e8ecef;font:inherit;cursor:pointer;border:1px solid #363c41;padding:8px 13px;border-radius:6px;text-decoration:none}button:hover,a:hover,select:hover{border-color:#60e1ae}button[aria-pressed=true]{background:#a2f1ce;color:#072919;border-color:#a2f1ce}p,footer{color:#a5aeb5;font-size:14px;line-height:1.6}h2{font-size:16px;margin:0;font-weight:550}section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}figure{margin:0;min-width:0}img{display:block;width:100%;background:#000}figcaption{display:flex;align-items:center;justify-content:space-between;margin:10px 0;gap:6px}figcaption a{font-size:13px}#picks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.card{padding:0;overflow:hidden;display:block;text-align:left}.card span{display:block;padding:9px 10px;font-size:14px;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}.card b{font:600 14px monospace;color:#6addae;padding-right:8px}.card[aria-pressed=true] b{color:#165038}footer{margin-top:24px}footer a{font-size:13px}.line{margin:22px 0 14px;border-top:1px solid #35393b;padding-top:20px}nav{gap:6px}#compare.single{grid-template-columns:minmax(0,1fr)}#compare.single figure:first-child{display:none}#compare.single img{width:auto;max-width:100%;max-height:74vh;margin:auto}#compare figure{background:black}figcaption{padding:0 12px}#compare a:has(img){display:block;padding:0;border:0}#compare img{cursor:zoom-in}#compare figcaption{background:#000}#compare b{color:#64e5b0}#compare h2{overflow-wrap:anywhere}button:focus-visible{outline:2px solid #fff}#keys{font-size:13px;color:#98a5ab}@media(max-width:940px){#picks{grid-template-columns:repeat(3,minmax(0,1fr))}#compare{grid-template-columns:1fr}main{padding-top:12px}#keys{display:none}}@media(max-width:620px){#picks{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}button,select,a{font-size:13px;padding:8px}h2{font-size:14px}.card span{font-size:12px;padding:8px 5px}figcaption{margin:5px 0}section{gap:9px}}
+</style>
+<main><header><h1><strong>RoboMaster</strong>　機甲大師 · 字体对照</h1><nav id="modes"><button data-mode="github">RM 仓库原版</button><button data-mode="rm2027">2027 亚克力砖</button><button data-mode="deskmat">2027 鼠标垫</button></nav></header>
+<p id="description"></p><section id="compare"></section>
+<div class="line"><nav><button id="prev" aria-label="上一个字体">←</button><select id="choice" aria-label="字体"></select><button id="next" aria-label="下一个字体">→</button><button id="single">单张放大</button></nav><span id="keys">方向键切换字体　·　点图查看大图</span></div>
+<div id="picks"></div><footer><span>RM-CUT　/　71a6ad8　·　片尾第 75 帧（从 0 计数）</span><a href="github/00.png" target="_blank">76 帧版原尺寸</a><a href="reference/142f_0120.png" target="_blank">142 帧版静帧</a><a href="source/repo/gen_final.py" target="_blank">仓库脚本</a></footer></main>
+<script>
+const list=[{"name": "Source Han Sans TC Heavy", "id": "00", "alias": "思源黑体 繁体 Heavy", "group": "仓库原版"}, {"name": "Microsoft YaHei", "id": "01", "alias": "微软雅黑", "group": "接近初稿"}, {"name": "IBM Plex Sans JP", "id": "02", "alias": "", "group": "接近初稿"}, {"name": "M PLUS 1 Code", "id": "03", "alias": "", "group": "接近初稿"}, {"name": "Meiryo", "id": "04", "alias": "", "group": "接近初稿"}, {"name": "Malgun Gothic", "id": "05", "alias": "", "group": "接近初稿"}, {"name": "Nanum Gothic", "id": "06", "alias": "", "group": "接近初稿"}, {"name": "BIZ UDGothic", "id": "07", "alias": "", "group": "方正黑体"}, {"name": "Microsoft JhengHei", "id": "08", "alias": "微软正黑体", "group": "方正黑体"}, {"name": "Yu Gothic", "id": "09", "alias": "游黑体", "group": "方正黑体"}, {"name": "DengXian", "id": "10", "alias": "等线", "group": "方正黑体"}, {"name": "MiSans", "id": "11", "alias": "", "group": "方正黑体"}, {"name": "SimHei", "id": "12", "alias": "黑体", "group": "方正黑体"}, {"name": "Huninn", "id": "13", "alias": "粉圆", "group": "柔和与圆角"}, {"name": "Kiwi Maru", "id": "14", "alias": "", "group": "柔和与圆角"}, {"name": "Chocolate Classical Sans", "id": "15", "alias": "巧克力经典黑", "group": "柔和与圆角"}, {"name": "Sawarabi Gothic", "id": "16", "alias": "", "group": "柔和与圆角"}, {"name": "Kosugi", "id": "17", "alias": "", "group": "柔和与圆角"}, {"name": "Shippori Antique", "id": "18", "alias": "", "group": "柔和与圆角"}, {"name": "BIZ UDPMincho", "id": "19", "alias": "", "group": "明朝与宋体"}, {"name": "Yu Mincho", "id": "20", "alias": "游明朝", "group": "明朝与宋体"}, {"name": "Sawarabi Mincho", "id": "21", "alias": "", "group": "明朝与宋体"}, {"name": "Hina Mincho", "id": "22", "alias": "", "group": "明朝与宋体"}, {"name": "SimSun", "id": "23", "alias": "宋体", "group": "明朝与宋体"}, {"name": "MS Mincho", "id": "24", "alias": "", "group": "明朝与宋体"}, {"name": "Klee One", "id": "25", "alias": "", "group": "手写与实验"}, {"name": "FangSong", "id": "26", "alias": "仿宋", "group": "手写与实验"}, {"name": "Yomogi", "id": "27", "alias": "", "group": "手写与实验"}, {"name": "Hachi Maru Pop", "id": "28", "alias": "", "group": "手写与实验"}, {"name": "Rampart One", "id": "29", "alias": "", "group": "手写与实验"}, {"name": "MS Gothic", "id": "30", "alias": "", "group": "手写与实验"}];
+const $=id=>document.getElementById(id);
+const info={github:'原片尾 76 帧版 · 仓库 117 条记录。沿用原始字号和整词排法，00 为脚本首选字体。',rm2027:'160 × 90 mm · 2027 名单。沿用 RM 片尾整词排法，收进全部 420 个队名和 420 条校名或联队名。',deskmat:'900 × 400 mm · 2027 名单。适配锁边留白，收进全部 420 个队名和 420 条校名或联队名。'};
+let mode='github',selected=1;
+const full=entry=>`${mode==='github'?'github_4K':mode}/${entry.id}.png`;
+const thumb=entry=>`preview/${mode}/${entry.id}.webp`;
+const title=entry=>`${entry.id}　${entry.alias || entry.name}`;
+const label=entry=>entry.alias?`${entry.alias} · ${entry.name}`:entry.name;
+function display(){
+ $('description').textContent=info[mode];
+ $('choice').value=selected;
+ $('compare').innerHTML=[list[0],list[selected]].map(item=>`<figure><figcaption><h2><b>${item.id}</b>　${label(item)}</h2><a target="_blank" href="${full(item)}">原图 ↗</a></figcaption><a target="_blank" href="${full(item)}"><img src="${full(item)}" alt="${item.name}"></a></figure>`).join('');
+ document.querySelectorAll('.card').forEach((b,i)=>b.setAttribute('aria-pressed',i+1===selected));
+}
+function switchMode(next){
+ mode=next;
+ document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===mode));
+ $('picks').innerHTML=list.slice(1).map(item=>`<button class="card" data-id="${item.id}"><img src="${thumb(item)}" alt=""><span><b>${item.id}</b>${item.alias||item.name}</span></button>`).join('');
+ display();
+}
+$('choice').innerHTML=list.slice(1).map(item=>`<option value="${Number(item.id)}">${title(item)}</option>`).join('');
+$('choice').onchange=e=>{selected=Number(e.target.value);display()};
+$('modes').onclick=e=>{if(e.target.dataset.mode)switchMode(e.target.dataset.mode)};
+$('picks').onclick=e=>{const card=e.target.closest('button');if(card){selected=Number(card.dataset.id);display();window.scrollTo(0,0)}};
+function step(by){selected=(selected-1+by+30)%30+1;display()}
+$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);
+$('single').onclick=()=>{$('single').textContent=$('compare').classList.toggle('single')?'并排比较':'单张放大'};
+window.onkeydown=e=>{if(e.target.tagName==='SELECT')return;if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)};
+switchMode('github');
+</script></html>

@@ -1,0 +1,478 @@
+{
+ "season": "2026 (RMUC 2026 regional participants, announcement 1912); supplemented with 2025 regional/national award lists",
+ "sources": [
+  "https://www.robomaster.com/zh-CN/resource/pages/announcement/1912",
+  "https://www.robomaster.com/zh-CN/resource/pages/announcement/1847",
+  "https://www.robomaster.com/zh-CN/resource/pages/announcement/1856"
+ ],
+ "teams": [
+  {
+   "school": "电子科技大学中山学院",
+   "team": "RoboBraver"
+  },
+  {
+   "school": "东莞理工学院",
+   "team": "ACE"
+  },
+  {
+   "school": "广东工业大学",
+   "team": "DynamicX"
+  },
+  {
+   "school": "广州城市理工学院",
+   "team": "野狼"
+  },
+  {
+   "school": "广州航海学院",
+   "team": "ICBK破冰船"
+  },
+  {
+   "school": "桂林电子科技大学",
+   "team": "Evolution"
+  },
+  {
+   "school": "桂林理工大学",
+   "team": "群星"
+  },
+  {
+   "school": "桂林信息科技学院",
+   "team": "GIRT"
+  },
+  {
+   "school": "国防科技大学",
+   "team": "军临"
+  },
+  {
+   "school": "华南理工大学",
+   "team": "华南虎"
+  },
+  {
+   "school": "华南农业大学",
+   "team": "Taurus"
+  },
+  {
+   "school": "华南师范大学（佛山校区）",
+   "team": "VANGUARD"
+  },
+  {
+   "school": "华中科技大学",
+   "team": "狼牙"
+  },
+  {
+   "school": "南昌大学",
+   "team": "Passion"
+  },
+  {
+   "school": "南华大学",
+   "team": "MA"
+  },
+  {
+   "school": "厦门大学",
+   "team": "RCS"
+  },
+  {
+   "school": "厦门大学嘉庚学院",
+   "team": "TCR"
+  },
+  {
+   "school": "厦门理工学院",
+   "team": "PFA"
+  },
+  {
+   "school": "上海交通大学",
+   "team": "交龙"
+  },
+  {
+   "school": "深圳大学",
+   "team": "RobotPilots"
+  },
+  {
+   "school": "深圳技术大学",
+   "team": "悍匠"
+  },
+  {
+   "school": "太原理工大学",
+   "team": "TRoMaC"
+  },
+  {
+   "school": "五邑大学",
+   "team": "IMCA"
+  },
+  {
+   "school": "武汉大学",
+   "team": "珞珈狐"
+  },
+  {
+   "school": "武汉工程大学",
+   "team": "Nautilus"
+  },
+  {
+   "school": "武汉科技大学",
+   "team": "崇实"
+  },
+  {
+   "school": "西交利物浦大学",
+   "team": "GMaster"
+  },
+  {
+   "school": "湘潭大学",
+   "team": "逐曦"
+  },
+  {
+   "school": "长沙理工大学",
+   "team": "云嵌"
+  },
+  {
+   "school": "中南大学",
+   "team": "FYT"
+  },
+  {
+   "school": "仲恺农业工程学院",
+   "team": "奇点"
+  },
+  {
+   "school": "重庆理工大学",
+   "team": "士继DREAMER"
+  },
+  {
+   "school": "安徽信息工程学院",
+   "team": "Artisans"
+  },
+  {
+   "school": "北京理工大学（珠海）",
+   "team": "毅恒"
+  },
+  {
+   "school": "成都大学",
+   "team": "Ultra"
+  },
+  {
+   "school": "东南大学",
+   "team": "3SE"
+  },
+  {
+   "school": "福建理工大学",
+   "team": "苍侠"
+  },
+  {
+   "school": "福建师范大学",
+   "team": "PKA"
+  },
+  {
+   "school": "广西大学",
+   "team": "ROBOTZ"
+  },
+  {
+   "school": "哈尔滨工业大学（深圳）",
+   "team": "南工骁鹰"
+  },
+  {
+   "school": "杭州电子科技大学",
+   "team": "PHOENIX"
+  },
+  {
+   "school": "合肥工业大学",
+   "team": "苍穹"
+  },
+  {
+   "school": "合肥工业大学（宣城校区）",
+   "team": "WDR"
+  },
+  {
+   "school": "华东理工大学",
+   "team": "起源"
+  },
+  {
+   "school": "江南大学霞客湾校区",
+   "team": "SHARK"
+  },
+  {
+   "school": "江苏大学",
+   "team": "Aurora"
+  },
+  {
+   "school": "南方科技大学",
+   "team": "ARTINX"
+  },
+  {
+   "school": "南京航空航天大学金城学院",
+   "team": "Born of Fire"
+  },
+  {
+   "school": "南京理工大学",
+   "team": "Alliance"
+  },
+  {
+   "school": "南京理工大学江阴校区",
+   "team": "Combat"
+  },
+  {
+   "school": "齐鲁工业大学",
+   "team": "Adam"
+  },
+  {
+   "school": "青岛大学",
+   "team": "未来"
+  },
+  {
+   "school": "山东科技大学",
+   "team": "SmartRobot"
+  },
+  {
+   "school": "上海大学",
+   "team": "SRM"
+  },
+  {
+   "school": "上海工程技术大学",
+   "team": "木鸢Birdiebot"
+  },
+  {
+   "school": "首都师范大学",
+   "team": "PIE"
+  },
+  {
+   "school": "太原科技大学",
+   "team": "NewMaker"
+  },
+  {
+   "school": "西南交通大学",
+   "team": "Helios"
+  },
+  {
+   "school": "浙江大学",
+   "team": "Hello World"
+  },
+  {
+   "school": "中北大学",
+   "team": "606"
+  },
+  {
+   "school": "中国科学技术大学",
+   "team": "RoboWalker"
+  },
+  {
+   "school": "中国矿业大学",
+   "team": "CUBOT"
+  },
+  {
+   "school": "中国石油大学（北京）",
+   "team": "SPR"
+  },
+  {
+   "school": "中国石油大学（华东）",
+   "team": "RPS"
+  },
+  {
+   "school": "北方工业大学",
+   "team": "DreamTeam"
+  },
+  {
+   "school": "北京理工大学",
+   "team": "追梦"
+  },
+  {
+   "school": "北京信息科技大学",
+   "team": "星辰"
+  },
+  {
+   "school": "常州大学",
+   "team": "Climber"
+  },
+  {
+   "school": "成都信息工程大学",
+   "team": "风信子"
+  },
+  {
+   "school": "大连理工大学",
+   "team": "凌BUG"
+  },
+  {
+   "school": "东北大学",
+   "team": "TDT"
+  },
+  {
+   "school": "东北大学秦皇岛分校",
+   "team": "征龙凌沧"
+  },
+  {
+   "school": "复旦大学",
+   "team": "星云EGA"
+  },
+  {
+   "school": "哈尔滨工程大学",
+   "team": "创梦之翼"
+  },
+  {
+   "school": "哈尔滨工业大学",
+   "team": "I Hiter"
+  },
+  {
+   "school": "哈尔滨工业大学（威海）",
+   "team": "HERO"
+  },
+  {
+   "school": "河北科技大学",
+   "team": "Actor&Thinker"
+  },
+  {
+   "school": "华北科技学院",
+   "team": "风暴"
+  },
+  {
+   "school": "华北理工大学",
+   "team": "Horizon"
+  },
+  {
+   "school": "华南师范大学",
+   "team": "PIONEER"
+  },
+  {
+   "school": "吉林大学",
+   "team": "TARS Go"
+  },
+  {
+   "school": "辽宁石油化工大学",
+   "team": "TCN"
+  },
+  {
+   "school": "内蒙古科技大学",
+   "team": "雷霆"
+  },
+  {
+   "school": "山东理工大学",
+   "team": "齐奇"
+  },
+  {
+   "school": "沈阳理工大学",
+   "team": "Ambition"
+  },
+  {
+   "school": "四川大学",
+   "team": "火锅"
+  },
+  {
+   "school": "太原工业学院",
+   "team": "火线"
+  },
+  {
+   "school": "天津大学",
+   "team": "北洋机甲"
+  },
+  {
+   "school": "同济大学",
+   "team": "SuperPower"
+  },
+  {
+   "school": "西安电子科技大学",
+   "team": "IRobot"
+  },
+  {
+   "school": "西安交通大学",
+   "team": "笃行"
+  },
+  {
+   "school": "西北工业大学",
+   "team": "WMJ"
+  },
+  {
+   "school": "香港大学",
+   "team": "HerKules"
+  },
+  {
+   "school": "香港科技大学",
+   "team": "ENTERPRIZE"
+  },
+  {
+   "school": "香港科技大学（广州）",
+   "team": "PnX"
+  },
+  {
+   "school": "长安大学",
+   "team": "VGD"
+  },
+  {
+   "school": "佛山大学",
+   "team": "醒狮"
+  },
+  {
+   "school": "北京工业大学",
+   "team": "PIP"
+  },
+  {
+   "school": "深圳职业技术大学",
+   "team": "RCIA"
+  },
+  {
+   "school": "云南大学",
+   "team": "Future"
+  },
+  {
+   "school": "东北林业大学",
+   "team": "Ares"
+  },
+  {
+   "school": "西南石油大学",
+   "team": "铁人"
+  },
+  {
+   "school": "重庆大学",
+   "team": "千里"
+  },
+  {
+   "school": "湖南大学",
+   "team": "跃鹿"
+  },
+  {
+   "school": "沈阳航空航天大学",
+   "team": "TUP"
+  },
+  {
+   "school": "南京航空航天大学",
+   "team": "长空御风"
+  },
+  {
+   "school": "北京科技大学",
+   "team": "Reborn"
+  },
+  {
+   "school": "东华大学",
+   "team": "DIODE"
+  },
+  {
+   "school": "河北工业大学",
+   "team": "山海机甲"
+  },
+  {
+   "school": "辽宁科技大学",
+   "team": "COD"
+  },
+  {
+   "school": "宁波工程学院",
+   "team": "New Legends"
+  },
+  {
+   "school": "上海科技大学",
+   "team": "Magician"
+  },
+  {
+   "school": "西安理工大学",
+   "team": "NEXT E"
+  },
+  {
+   "school": "燕山大学",
+   "team": "燕鹰"
+  },
+  {
+   "school": "浙江纺织服装职业技术学院",
+   "team": "RoboFuture"
+  },
+  {
+   "school": "浙江理工大学",
+   "team": "钱塘蛟"
+  },
+  {
+   "school": "新潟联合大学",
+   "team": "Phoenix Robots"
+  }
+ ]
+}

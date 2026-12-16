@@ -1,0 +1,192 @@
+from pathlib import Path
+from io import BytesIO
+import json, random, sys
+import pymupdf as fitz
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
+from reportlab.pdfgen.canvas import Canvas
+from reportlab.lib.units import mm
+from PIL import ImageFont
+
+SOURCE = Path(__file__).resolve().parent
+OUT = SOURCE.parent
+ROOT = OUT.parent
+sys.path.insert(0,str(ROOT/'Font_Study_02/source'))
+from github_study import G,shot,SOURCE_HAN,mask_for,records,names,colors
+from functools import lru_cache
+
+@lru_cache(None)
+def metrics(size,word):
+    return pdfmetrics.stringWidth(word,'RM',size)
+
+words=names(records)
+focus=['江苏联合职业技术学院','初音重工','东南大学成贤学院','天钺']
+cn,en=shot.SLOGANS[-1]
+
+
+def prepare_fonts():
+    pdfmetrics.registerFont(TTFont('RM',shot.CJK))
+    pdfmetrics.registerFont(TTFont('Mono',str(G.MONO_B)))
+
+
+def flow(mask,height,border,start,adjust):
+    rng=random.Random(55)
+    slots=[]
+    y=start
+    while y<height-border:
+        size=rng.choice([24,26,28])-adjust
+        if y+size+3>height-border:
+            break
+        # Probe the centre of each row, so small counters survive the word-sized spacing.
+        middle=round((y+size*.5)/2)
+        for left,right in shot.free_runs(mask,middle-1,middle+2,pad=1):
+            x0,x1=max(border,left*2),min(3840-border,right*2)
+            if x1-x0>=size:
+                slots.append((x0,x1,y,size))
+        y+=size+1
+    return slots
+
+
+def fit(slots):
+    rng=random.Random(7)
+    remaining=[w for w in words if w not in focus]
+    rng.shuffle(remaining)
+    long_names=[w for w in remaining if len(w)>10]
+    remaining=[w for w in remaining if len(w)<=10]
+    short=[w for w in remaining if len(w)<=5]
+    extra=[w for w in remaining if len(w)<=9]
+    wide=max(b-a for a,b,y,s in slots)
+    full=[s for s in slots if s[1]-s[0]==wide]
+    feature=[full[-4],full[3]]
+    rng.shuffle(slots)
+    slots=feature+sorted([s for s in slots if s not in feature],key=lambda s:(s[1]-s[0])/s[3])
+    packed=[]
+    recent=[]
+    for i,(left,right,y,size) in enumerate(slots):
+        row=focus[2*i:2*i+2] if i<2 else []
+        if right-left==wide:
+            row.extend(long_names[:3])
+            del long_names[:3]
+        available=right-left-sum(metrics(size,w)+9 for w in row)
+        while available>=size*.9:
+            if available<7*size:
+                candidates=[w for w in remaining if metrics(size,w)<=available]
+                word=max(candidates,key=lambda w:metrics(size,w),default=None)
+            else:
+                word=next((w for w in remaining if metrics(size,w)<=available),None)
+            if word:
+                remaining.remove(word)
+            else:
+                pool=extra if available>size*6 else short
+                candidates=[w for w in pool if metrics(size,w)<=available and w not in recent and w not in row]
+                if not candidates:
+                    break
+                word=rng.choice(candidates)
+                recent=(recent+[word])[-9:]
+            row.append(word)
+            available-=metrics(size,word)+rng.randrange(7,13)
+        if not row:
+            continue
+        if i<2:
+            pair=row[:2]
+            row=row[2:]
+            rng.shuffle(row)
+            row[len(row)//2:len(row)//2]=pair
+        else:
+            rng.shuffle(row)
+        width=sum(metrics(size,w) for w in row)
+        gap=min(12,(right-left-width)/max(1,len(row)-1))
+        x=left+(right-left-width-gap*(len(row)-1))/2
+        for word in row:
+            if right-left<330:
+                ink=G.dim(rng.choice(colors[1:]),rng.uniform(.78,.94))
+            else:
+                ink=G.dim(rng.choice(colors),rng.uniform(.45,.85))
+            if word in focus:
+                ink=G.TEAMB if word in focus[1::2] else G.GREY
+            packed.append((word,x,y,size,ink))
+            x+=metrics(size,word)+gap
+    return packed
+
+
+def plan(pad):
+    height,border=(1707,87) if pad else (2160,97)
+    ratio=height/1080
+    start=round(250*ratio)
+    mask=mask_for(SOURCE_HAN,383 if pad else 444,round(650*ratio/2))
+    for adjust in range(6):
+        slots=flow(mask,height,border,start,adjust)
+        positions=fit(slots)
+        if {v[0] for v in positions}==set(words):
+            break
+    else:
+        raise ValueError('Incomplete roster')
+    coords={}
+    for word,x,y,size,ink in positions:
+        w=pdfmetrics.stringWidth(word,'RM',size)
+        assert x>=border-1 and x+w<=3840-border+1 and y+size<=height-border,(word,x,w,y,size)
+        if word not in coords or coords[word][3]*height<size:
+            coords[word]=[x/3840,y/height,w/3840,size/height]
+    for text,face,pt,top,ink in [(cn,'RM',58,80,G.WHITE),(en,'Mono',22,168,G.dim(G.GREY,.7))]:
+        size=round(pt*ratio)
+        font=ImageFont.truetype(str(G.MONO_B if face=='Mono' else shot.CJK),size)
+        baseline=round(top*ratio)+font.getmetrics()[0]
+        x=(3840-pdfmetrics.stringWidth(text,face,size))/2
+        positions.append((text,x,baseline-.88*size,size,ink))
+    print('size',height,'unique',len(coords),'items',len(positions)-2,'adjust',adjust,flush=True)
+    return height,positions,coords
+
+
+def artwork(pad,h,positions,variant):
+    width,height,b=(900,400,10) if pad else (160,90,3)
+    pw,ph=(width+2*b)*mm,(height+2*b)*mm
+    data=BytesIO()
+    pdf=Canvas(data,pagesize=(pw,ph),pageCompression=1,trimBox=(b*mm,b*mm,pw-b*mm,ph-b*mm),bleedBox=(0,0,pw,ph))
+    pdf.setTitle(f'RM 2027 / 00 / {width} x {height} mm / {variant}')
+    if variant=='Black':
+        pdf.setFillColorRGB(0,0,0)
+        pdf.rect(0,0,pw,ph,stroke=0,fill=1)
+    pdf.translate(b*mm,b*mm)
+    pdf.scale(width*mm/3840,height*mm/h)
+    for word,x,y,size,ink in positions:
+        if variant=='WhiteMask':
+            ink=(0,0,0)
+        pdf.setFillColorRGB(*(c/255 for c in ink))
+        pdf.setFont('Mono' if word==en else 'RM',size)
+        pdf.drawString(x,h-y-size*.88,word)
+    pdf.showPage()
+    pdf.save()
+    return data.getvalue()
+
+
+def export(pad):
+    h,items,coords=plan(pad)
+    label='Pad_900x400' if pad else 'Brick_160x90'
+    name='Pad' if pad else 'Brick'
+    for variant in (['Black'] if pad else ['Black','Clear','WhiteMask']):
+        path=OUT/f'{label}_{variant}.pdf'
+        path.write_bytes(artwork(pad,h,items,variant))
+        with fitz.open(path) as doc:
+            page=doc[0]
+            assert abs(page.trimbox.width/mm-(900 if pad else 160))<.01
+            assert abs(page.trimbox.height/mm-(400 if pad else 90))<.01
+            text=page.get_text().replace('\n','')
+            assert all(w in text for w in words)
+            if variant=='WhiteMask':
+                continue
+            page.set_cropbox(page.trimbox)
+            matrix=fitz.Matrix(3840/page.rect.width-.000001,h/page.rect.height-.000001)
+            img=page.get_pixmap(matrix=matrix,alpha=variant=='Clear')
+            assert (img.width,img.height)==(3840,h)
+            img.save(OUT/f'{name}_3840x{h}.png' if variant=='Black' else OUT/'Blender_Mockups/UV_color.png')
+    return coords
+
+if __name__=='__main__':
+    prepare_fonts()
+    data={'teams':records,'pad':export(True),'brick':export(False)}
+    payload=json.dumps(data,ensure_ascii=False)
+    (SOURCE/'layout.json').write_text(payload,encoding='utf8')
+    template=(SOURCE/'locator.template.html').read_text(encoding='utf-8-sig')
+    (OUT/'index.html').write_text(template.replace('__LAYOUT_JSON__',payload),encoding='utf8')
+
+

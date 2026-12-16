@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="166mm" height="96mm" viewBox="0 0 166 96"
+     version="1.1">
+  <title>RM2027 Acrylic Brick 160x90mm Cutline (166x96mm with 3mm Bleed, R2mm)</title>
+  <desc>Factory die-cut &amp; UV print registration dieline. CutContour is #FF00FF 160x90mm R2mm closed path.</desc>
+
+  <!-- Outer Bleed Reference: 166 x 96 mm (3 mm bleed on all 4 sides) -->
+  <g id="Bleed_166x96mm" fill="none" stroke="#888888" stroke-width="0.2" stroke-dasharray="1.5 1.0">
+    <rect x="0" y="0" width="166" height="96" />
+  </g>
+
+  <!-- Finished Trim Reference: 160 x 90 mm -->
+  <g id="Trim_160x90mm" fill="none" stroke="#00AEEF" stroke-width="0.2" stroke-dasharray="2.0 1.0">
+    <rect x="3" y="3" width="160" height="90" />
+  </g>
+
+  <!-- Safe Area Reference: 152 x 82 mm (4 mm inside finished trim) -->
+  <g id="Safe_152x82mm" fill="none" stroke="#00C853" stroke-width="0.2" stroke-dasharray="1.5 1.5">
+    <rect x="7" y="7" width="152" height="82" />
+  </g>
+
+  <!-- Laser / CNC CutContour: 160 x 90 mm Rounded Rectangle (R=2mm), 100% Magenta #FF00FF -->
+  <g id="CutContour" fill="none" stroke="#FF00FF" stroke-width="0.25" stroke-linejoin="round">
+    <path id="CutContour_R2mm"
+          d="M 5 3 H 161 A 2 2 0 0 1 163 5 V 91 A 2 2 0 0 1 161 93 H 5 A 2 2 0 0 1 3 91 V 5 A 2 2 0 0 1 5 3 Z" />
+  </g>
+</svg>

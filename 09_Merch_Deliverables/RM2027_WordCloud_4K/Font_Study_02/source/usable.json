@@ -1,0 +1,168 @@
+[
+  {
+    "name": "M PLUS 1 Code",
+    "weight": 700,
+    "file": "fonts/MPLUS1Code-700.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=M+PLUS+1+Code%3Awght%40700&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Kosugi",
+    "weight": 400,
+    "file": "fonts/Kosugi-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Kosugi%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Sawarabi Gothic",
+    "weight": 400,
+    "file": "fonts/SawarabiGothic-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Sawarabi+Gothic%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Sawarabi Mincho",
+    "weight": 400,
+    "file": "fonts/SawarabiMincho-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Sawarabi+Mincho%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Klee One",
+    "weight": 600,
+    "file": "fonts/KleeOne-600.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Klee+One%3Awght%40600&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Hina Mincho",
+    "weight": 400,
+    "file": "fonts/HinaMincho-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Hina+Mincho%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Shippori Antique",
+    "weight": 400,
+    "file": "fonts/ShipporiAntique-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Shippori+Antique%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Kiwi Maru",
+    "weight": 500,
+    "file": "fonts/KiwiMaru-500.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Kiwi+Maru%3Awght%40500&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Hachi Maru Pop",
+    "weight": 400,
+    "file": "fonts/HachiMaruPop-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Hachi+Maru+Pop%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Rampart One",
+    "weight": 400,
+    "file": "fonts/RampartOne-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Rampart+One%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Chocolate Classical Sans",
+    "weight": 400,
+    "file": "fonts/ChocolateClassicalSans-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Chocolate+Classical+Sans%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Huninn",
+    "weight": 400,
+    "file": "fonts/Huninn-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Huninn%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "IBM Plex Sans JP",
+    "weight": 700,
+    "file": "fonts/IBMPlexSansJP-700.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP%3Awght%40700&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "BIZ UDPMincho",
+    "weight": 700,
+    "file": "fonts/BIZUDPMincho-700.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=BIZ+UDPMincho%3Awght%40700&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "BIZ UDGothic",
+    "weight": 700,
+    "file": "fonts/BIZUDGothic-700.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=BIZ+UDGothic%3Awght%40700&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "Yomogi",
+    "weight": 400,
+    "file": "fonts/Yomogi-400.ttf",
+    "source": "https://fonts.googleapis.com/css2?family=Yomogi%3Awght%40400&text=%E6%A9%9F%E7%94%B2%E5%A4%A7%E5%B8%AB"
+  },
+  {
+    "name": "DengXian",
+    "file": "C:/Windows/Fonts/Dengb.ttf",
+    "source": "Windows local font"
+  },
+  {
+    "name": "MiSans",
+    "file": "C:/Windows/Fonts/MiSans-Regular.otf",
+    "source": "Windows local font"
+  },
+  {
+    "name": "Microsoft YaHei",
+    "file": "C:/Windows/Fonts/msyhbd.ttc",
+    "source": "Windows local font"
+  },
+  {
+    "name": "Microsoft JhengHei",
+    "file": "C:/Windows/Fonts/msjhbd.ttc",
+    "source": "Windows local font"
+  },
+  {
+    "name": "Meiryo",
+    "file": "C:/Windows/Fonts/meiryob.ttc",
+    "source": "Windows local font"
+  },
+  {
+    "name": "Malgun Gothic",
+    "file": "C:/Windows/Fonts/malgunbd.ttf",
+    "source": "Windows local font"
+  },
+  {
+    "name": "Yu Gothic",
+    "file": "C:/Windows/Fonts/YuGothB.ttc",
+    "source": "Windows local font"
+  },
+  {
+    "name": "Yu Mincho",
+    "file": "C:/Windows/Fonts/yumindb.ttf",
+    "source": "Windows local font"
+  },
+  {
+    "name": "SimHei",
+    "file": "C:/Windows/Fonts/simhei.ttf",
+    "source": "Windows local font"
+  },
+  {
+    "name": "FangSong",
+    "file": "C:/Windows/Fonts/simfang.ttf",
+    "source": "Windows local font"
+  },
+  {
+    "name": "SimSun",
+    "file": "C:/Windows/Fonts/simsun.ttc",
+    "source": "Windows local font"
+  },
+  {
+    "name": "MS Gothic",
+    "file": "C:/Windows/Fonts/msgothic.ttc",
+    "source": "Windows local font"
+  },
+  {
+    "name": "MS Mincho",
+    "file": "C:/Windows/Fonts/msmincho.ttc",
+    "source": "Windows local font"
+  },
+  {
+    "name": "Nanum Gothic",
+    "file": "C:/Windows/Fonts/NanumGothic-Bold.ttf",
+    "source": "Windows local font"
+  }
+]
