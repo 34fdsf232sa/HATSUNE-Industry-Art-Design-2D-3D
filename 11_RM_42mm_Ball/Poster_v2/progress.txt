@@ -1,0 +1,53 @@
+[2026-12-15 12:45:22] 目录已建立: E:\RoboMaster-GoodSmilingRacing-image\11_RM_42mm_Ball\Poster_v2
+[2026-12-15 12:45:22] 已读取参考: ..\Preview 与 ..\Logo, 旧脚本 ..\source\build_rm42_ball.py
+[2026-12-15 12:45:22] 工具: Blender 5.3.1 便携版(Cycles, CPU), Python PIL 可用
+[2026-12-15 12:45:22] 下一步: 编写 build_ball_poster.py, 先跑草稿(_draft), 再出 ball.png 透明图, 然后 .blend / .glb / 预览
+[2026-12-15 12:46:55] [draft] start, subdiv 8, res 1024
+[2026-12-15 12:47:03] [draft] dimples 1002, mean spacing 0.1136, dimple radius 0.0522 (unit sphere)
+[2026-12-15 12:47:04] [draft] mesh built, verts 163842
+[2026-12-15 12:47:59] [draft] hole boolean done, verts 164217
+[2026-12-15 12:47:59] [draft] logo arc width 1.395 R (image 1021x663), wordmark projected width 0.600 of ball width
+[2026-12-15 12:48:00] [draft] print texture saved
+[2026-12-15 12:48:00] [draft] bore faces 449, sharp edges 1074
+[2026-12-15 12:48:00] [draft] hole screen pos x 0.43 z 0.38, facing camera 0.82
+[2026-12-15 12:48:16] [draft] DONE ball.png (transparent) -> E:\RoboMaster-GoodSmilingRacing-image\11_RM_42mm_Ball\Poster_v2\_draft\ball.png  [81s]
+[2026-12-15 12:48:36] [draft] draft closeup done
+[2026-12-15 12:49:38] [draft] start, subdiv 8, res 1024
+[2026-12-15 12:49:45] [draft] dimples 1002, mean spacing 0.1136, dimple radius 0.0522 (unit sphere)
+[2026-12-15 12:49:47] [draft] mesh built, verts 163842
+[2026-12-15 12:50:41] [draft] hole boolean done, verts 164322
+[2026-12-15 12:50:41] [draft] logo arc width 1.395 R (image 1021x663), wordmark projected width 0.600 of ball width
+[2026-12-15 12:50:42] [draft] print texture saved
+[2026-12-15 12:50:42] [draft] bore faces 577, sharp edges 1219
+[2026-12-15 12:50:43] [draft] hole screen pos x 0.43 z 0.38, facing camera 0.82
+[2026-12-15 12:50:43] [draft] render device: OptiX GPU
+[2026-12-15 12:50:44] [draft] DONE ball.png (transparent) -> E:\RoboMaster-GoodSmilingRacing-image\11_RM_42mm_Ball\Poster_v2\_draft\ball.png  [66s]
+[2026-12-15 12:50:45] [draft] draft closeup done
+[2026-12-15 12:50:52] [final] start, subdiv 8, res 2048
+[2026-12-15 12:50:59] [final] dimples 1002, mean spacing 0.1136, dimple radius 0.0522 (unit sphere)
+[2026-12-15 12:51:01] [final] mesh built, verts 163842
+[2026-12-15 12:51:56] [final] hole boolean done, verts 164322
+[2026-12-15 12:51:56] [final] logo arc width 1.395 R (image 1021x663), wordmark projected width 0.600 of ball width
+[2026-12-15 12:51:57] [final] print texture saved
+[2026-12-15 12:51:58] [final] bore faces 577, sharp edges 1219
+[2026-12-15 12:51:58] [final] hole screen pos x 0.43 z 0.38, facing camera 0.82
+[2026-12-15 12:51:58] [final] render device: OptiX GPU
+[2026-12-15 12:52:00] [final] DONE ball.png (transparent) -> E:\RoboMaster-GoodSmilingRacing-image\11_RM_42mm_Ball\Poster_v2\ball.png  [68s]
+[2026-12-15 12:52:00] [final] DONE ball.blend -> E:\RoboMaster-GoodSmilingRacing-image\11_RM_42mm_Ball\Poster_v2\ball.blend
+[2026-12-15 12:52:01] [final] DONE ball.glb -> E:\RoboMaster-GoodSmilingRacing-image\11_RM_42mm_Ball\Poster_v2\ball.glb (11557152 bytes)
+[2026-12-15 12:52:02] [final] DONE closeup raw render, all Blender stages finished [70s]
+[2026-12-15 12:52:47] 修正 GLB 顶点色(孔外顶点置白)后重新生成正式版
+[2026-12-15 12:52:48] [final] start, subdiv 8, res 2048
+[2026-12-15 12:52:55] [final] dimples 1002, mean spacing 0.1136, dimple radius 0.0522 (unit sphere)
+[2026-12-15 12:52:56] [final] mesh built, verts 163842
+[2026-12-15 12:53:52] [final] hole boolean done, verts 164322
+[2026-12-15 12:53:52] [final] logo arc width 1.395 R (image 1021x663), wordmark projected width 0.600 of ball width
+[2026-12-15 12:53:53] [final] print texture saved
+[2026-12-15 12:53:54] [final] bore faces 577, sharp edges 1219
+[2026-12-15 12:53:54] [final] hole screen pos x 0.43 z 0.38, facing camera 0.82
+[2026-12-15 12:53:54] [final] render device: OptiX GPU
+[2026-12-15 12:53:56] [final] DONE ball.png (transparent) -> E:\RoboMaster-GoodSmilingRacing-image\11_RM_42mm_Ball\Poster_v2\ball.png  [68s]
+[2026-12-15 12:53:56] [final] DONE ball.blend -> E:\RoboMaster-GoodSmilingRacing-image\11_RM_42mm_Ball\Poster_v2\ball.blend
+[2026-12-15 12:53:57] [final] DONE ball.glb -> E:\RoboMaster-GoodSmilingRacing-image\11_RM_42mm_Ball\Poster_v2\ball.glb (11557152 bytes)
+[2026-12-15 12:53:58] [final] DONE closeup raw render, all Blender stages finished [71s]
+[2026-12-15 12:54:22] 全部完成: ball.png / ball.blend / ball.glb / 预览图已生成, 草稿文件已清理

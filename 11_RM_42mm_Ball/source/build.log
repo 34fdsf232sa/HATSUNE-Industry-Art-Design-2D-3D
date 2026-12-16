@@ -1,0 +1,26 @@
+E:\RoboMaster-GoodSmilingRacing-image\11_RM_42mm_Ball\source\build_rm42_ball.py:198: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+E:\RoboMaster-GoodSmilingRacing-image\11_RM_42mm_Ball\source\build_rm42_ball.py:218: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat_hole.use_nodes = True
+E:\RoboMaster-GoodSmilingRacing-image\11_RM_42mm_Ball\source\build_rm42_ball.py:312: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w.use_nodes = True
+DIMPLES 362  nn spacing min 3.81 mean 4.00 max 4.28 mm  dimple dia 3.58 mm depth 0.22 mm
+LOGO alpha: size 1021x663, frac partial alpha 0.0126, frac opaque 0.289
+LOGO closing: pixels changed >0.05: 867, filled to opaque: 18
+TEXTURE 2048px over 24.0 mm -> 85.3 px/mm; print 15.0 x 9.74 mm
+BORE faces 196
+MESH verts 163999 tris 327994 radius min 18.293 max 21.250 bbox 42.367 x 42.368 x 42.368 mm
+HOLE_DIRS [(0.0, 1.0, 0.0), (0.772, -0.333, 0.541), (-0.854, -0.333, 0.398), (0.082, -0.333, -0.939)]
+Info: Saved as "RM_42mm_Ball.blend"
+SAVED E:\RoboMaster-GoodSmilingRacing-image\11_RM_42mm_Ball\RM_42mm_Ball.blend
+INFO Draco is available, use library at E:\RoboMaster-GoodSmilingRacing-image\08_Tools_And_MCP\Blender_5.3_Portable\blender-5.3.1-windows-x64\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at E:\RoboMaster-GoodSmilingRacing-image\08_Tools_And_MCP\Blender_5.3_Portable\blender-5.3.1-windows-x64\blender.shared\bf_intern_meshopt_bridge.dll
+11:26:27 | INFO: Starting glTF 2.0 export
+11:26:27 | INFO: Extracting primitive: RM42_ball_mesh.001
+11:26:28 | INFO: Primitives created: 2
+11:26:28 | INFO: Finished glTF 2.0 export in 0.48189449310302734 s
+
+EXPORTED E:\RoboMaster-GoodSmilingRacing-image\11_RM_42mm_Ball\RM_42mm_Ball.glb 9328352 bytes
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit
