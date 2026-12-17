@@ -45,41 +45,41 @@
 | **3. RM2027 周边打样** | [09](09_Merch_Deliverables) · [gallery](docs/gallery) | 420 支参赛校队词云鼠标垫与亚克力砖四版迭代（`RM00_Refined` → `RM00_Soft` → `RM00_108` → `PureFont_v2`）及 A5 机甲贴纸 |
 | **4. 角色与海报定稿** | [10](10_Team_Mascot) – [11](11_RM_42mm_Ball) | 从 2D 线稿到 3D 机械手、织物围裙、42 mm 实寸弹丸与骨骼绑定，输出 4 款风格海报及蓝白网点定稿 **Focus 6F** |
 
-## Focus 6F 与海报系列
+## Focus 6F 与角色立绘
 
-角色完成织物材质与骨骼绑定后，围绕不同视觉语境推进了两组四款海报（赛场图形风 `01 Route` / `02 Overdrive` 与氛围图鉴风 `04 LastShift` / `05 FieldKit`），最终聚焦近景持球构图并转入 **Focus 6B → 6F** 蓝白网点定稿。
+角色完成织物材质与骨骼绑定后，保留工作台氛围海报 **04 LastShift** 与多组精调角色 PNG 成图及立绘，并最终聚焦近景持球构图转入 **Focus 6B → 6F** 蓝白网点定稿。
 
 <table>
   <tr>
     <td align="center" width="50%">
-      <a href="10_Team_Mascot/Mechanical_12_Posters/Posters/01_Route/Preview.png">
-        <img src="10_Team_Mascot/Mechanical_12_Posters/Posters/01_Route/Preview.png" width="380" alt="01 Route PIT MAP 海报预览">
+      <a href="10_Team_Mascot/Mechanical_12_Stella/Posters/04_LastShift/Preview.png">
+        <img src="10_Team_Mascot/Mechanical_12_Stella/Posters/04_LastShift/Preview.png" width="260" alt="04 LastShift 海报预览">
       </a><br>
-      <strong>01 Route · PIT MAP</strong><br>
-      <sub>维修区导视与网格排版（<a href="10_Team_Mascot/Mechanical_12_Posters/Posters">Mechanical_12_Posters</a>）</sub>
+      <strong>04 LastShift · The Last Adjustment</strong><br>
+      <sub>工作台暖光与室内场景氛围海报（<a href="10_Team_Mascot/Mechanical_12_Stella/Posters">Mechanical_12_Stella</a>）</sub>
     </td>
     <td align="center" width="50%">
-      <a href="10_Team_Mascot/Mechanical_12_Posters/Posters/02_Overdrive/Preview.png">
-        <img src="10_Team_Mascot/Mechanical_12_Posters/Posters/02_Overdrive/Preview.png" width="380" alt="02 Overdrive PIT STOP 海报预览">
+      <a href="10_Team_Mascot/Mechanical_13_Rig/Focus_RealScale/Focus_6B_Cradle/Halftone/Color.png">
+        <img src="10_Team_Mascot/Mechanical_13_Rig/Focus_RealScale/Focus_6B_Cradle/Halftone/Color.png" width="350" alt="Focus 近景持球角色彩稿">
       </a><br>
-      <strong>02 Overdrive · PIT STOP</strong><br>
-      <sub>高饱和赛道蓝黄撞色构图（<a href="10_Team_Mascot/Mechanical_12_Posters/Posters">Mechanical_12_Posters</a>）</sub>
+      <strong>Focus · 近景持球角色彩稿</strong><br>
+      <sub>6F 网点定稿前的完整上色渲染图（<a href="10_Team_Mascot/Mechanical_13_Rig/Focus_RealScale/Focus_6B_Cradle/Halftone">Halftone</a>）</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <a href="10_Team_Mascot/Mechanical_12_Stella/Posters/04_LastShift/Preview.png">
-        <img src="10_Team_Mascot/Mechanical_12_Stella/Posters/04_LastShift/Preview.png" width="280" alt="04 LastShift 海报预览">
+      <a href="10_Team_Mascot/Mechanical_11_Textile/Views/Apron.png">
+        <img src="10_Team_Mascot/Mechanical_11_Textile/Views/Apron.png" width="300" alt="Mechanical 11 角色全身立绘">
       </a><br>
-      <strong>04 LastShift · The Last Adjustment</strong><br>
-      <sub>工作台暖光与室内场景氛围（<a href="10_Team_Mascot/Mechanical_12_Stella/Posters">Mechanical_12_Stella</a>）</sub>
+      <strong>11 Textile · 角色全身立绘</strong><br>
+      <sub>针织毛衣与红围裙完整织物细节（<a href="10_Team_Mascot/Mechanical_11_Textile/Views">Views</a>）</sub>
     </td>
     <td align="center" width="50%">
-      <a href="10_Team_Mascot/Mechanical_12_Stella/Posters/05_FieldKit/Preview.png">
-        <img src="10_Team_Mascot/Mechanical_12_Stella/Posters/05_FieldKit/Preview.png" width="280" alt="05 FieldKit 海报预览">
+      <a href="10_Team_Mascot/Mechanical_06/Final/HH_06_Painted.png">
+        <img src="10_Team_Mascot/Mechanical_06/Final/HH_06_Painted.png" width="360" alt="Mechanical 06 角色半身彩绘立绘">
       </a><br>
-      <strong>05 FieldKit · FIELD HELMET</strong><br>
-      <sub>头盔与装备局部特写图鉴排版（<a href="10_Team_Mascot/Mechanical_12_Stella/Posters">Mechanical_12_Stella</a>）</sub>
+      <strong>06 Painted · 角色半身彩绘立绘</strong><br>
+      <sub>精修五官、头盔与机械手明暗质感（<a href="10_Team_Mascot/Mechanical_06/Final">Mechanical_06</a>）</sub>
     </td>
   </tr>
 </table>
